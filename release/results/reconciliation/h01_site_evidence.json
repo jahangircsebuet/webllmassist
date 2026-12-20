@@ -1,0 +1,210 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "CANNOT BE RUN ON THE STORED ARTIFACTS. Sample, codebook and collection specification built; the audit itself is BLOCKED on new passive collection plus human annotation.",
+  "why_it_cannot_be_run": {
+    "what_the_plan_assumed": "passive stored site HTML, scripts/iframes, visible user disclosures, public product/configuration signals",
+    "what_detect_actually_stored": [
+      "script_hosts (max 25)",
+      "iframe_hosts (max 25)",
+      "page_title (max 200 chars)",
+      "widget_present",
+      "provider_candidate",
+      "evidence_level"
+    ],
+    "what_is_missing": "The page HTML, the rendered text, any screenshot, the chat launcher's own markup, and the resource PATHS (only hostnames were kept, so a product/tier signal in a script URL is gone). None of it can be recovered without a new fetch, which would be a different snapshot."
+  },
+  "the_one_site_visible_field_retained": {
+    "field": "page_title",
+    "non_empty": 4575,
+    "of_fetched": 4806,
+    "mentioning_any_AI_term": 92,
+    "pct": 1.91,
+    "mentioning_CHAT_specific_AI_language": 4,
+    "among_widget_positive": "44/839 (5.2%)",
+    "among_predicted_negative": "48/3967 (1.2%)",
+    "WHY_IT_DOES_NOT_ANSWER_H01": "Essentially every AI mention in a page title is about the SITE'S OWN PRODUCT -- 'AI Cybersecurity for All Your Cloud', 'Talent Acquisition Platform - AI-Powered' -- not about its support channel. Only 4 of 4806 titles use chat-specific AI language at all. A title is a marketing headline, and reading it as a deployment disclosure would repeat exactly the vendor-for-site substitution this task exists to stop."
+  },
+  "disclosure_gap_as_far_as_the_data_allow": {
+    "crosstab": "results/h01_disclosure_gap_crosstab.csv",
+    "unidentifiable_fraction": 0.9809,
+    "statement": "For 98.1% of fetched pages there is NO site-level signal of any kind in the stored record -- not a weak one, none. Of the 839 widget-positive pages, 44 carry even a page-title AI mention, and 4 across the whole corpus carry chat-specific AI language. The disclosure gap is therefore not something we measured and found to be large; it is something our instrument cannot see at all.",
+    "what_the_paper_must_say": "The vendor-disclosure axis is fully populated (278 pages carry a vendor whose level we researched) and the site-evidence axis is empty. Any figure that places them side by side would invite the reader to fill the empty one from the full one, which is the error E05's claim C07 corrects."
+  },
+  "sample_built_for_the_real_audit": {
+    "n": 311,
+    "target": 300,
+    "seed": 20261217,
+    "frame": "the 839 widget-positive fetched pages",
+    "strata": [
+      {
+        "stratum": "generic_only | none | body (4-7)",
+        "size": 216,
+        "sampled": 77,
+        "inclusion_probability": 0.35648,
+        "design_weight": 2.8052
+      },
+      {
+        "stratum": "generic_only | none | head (1-3)",
+        "size": 186,
+        "sampled": 67,
+        "inclusion_probability": 0.36022,
+        "design_weight": 2.7761
+      },
+      {
+        "stratum": "generic_only | none | tail (8-10)",
+        "size": 159,
+        "sampled": 57,
+        "inclusion_probability": 0.35849,
+        "design_weight": 2.7895
+      },
+      {
+        "stratum": "vendor | Freshworks/Freshchat | body (4-7)",
+        "size": 8,
+        "sampled": 3,
+        "inclusion_probability": 0.375,
+        "design_weight": 2.6667
+      },
+      {
+        "stratum": "vendor | Freshworks/Freshchat | head (1-3)",
+        "size": 4,
+        "sampled": 3,
+        "inclusion_probability": 0.75,
+        "design_weight": 1.3333
+      },
+      {
+        "stratum": "vendor | Freshworks/Freshchat | tail (8-10)",
+        "size": 4,
+        "sampled": 3,
+        "inclusion_probability": 0.75,
+        "design_weight": 1.3333
+      },
+      {
+        "stratum": "vendor | HubSpot | body (4-7)",
+        "size": 69,
+        "sampled": 25,
+        "inclusion_probability": 0.36232,
+        "design_weight": 2.76
+      },
+      {
+        "stratum": "vendor | HubSpot | head (1-3)",
+        "size": 46,
+        "sampled": 16,
+        "inclusion_probability": 0.34783,
+        "design_weight": 2.875
+      },
+      {
+        "stratum": "vendor | HubSpot | tail (8-10)",
+        "size": 28,
+        "sampled": 10,
+        "inclusion_probability": 0.35714,
+        "design_weight": 2.8
+      },
+      {
+        "stratum": "vendor | Intercom | body (4-7)",
+        "size": 14,
+        "sampled": 5,
+        "inclusion_probability": 0.35714,
+        "design_weight": 2.8
+      },
+      {
+        "stratum": "vendor | Intercom | head (1-3)",
+        "size": 8,
+        "sampled": 3,
+        "inclusion_probability": 0.375,
+        "design_weight": 2.6667
+      },
+      {
+        "stratum": "vendor | Intercom | tail (8-10)",
+        "size": 6,
+        "sampled": 3,
+        "inclusion_probability": 0.5,
+        "design_weight": 2.0
+      },
+      {
+        "stratum": "vendor | LiveChat | body (4-7)",
+        "size": 8,
+        "sampled": 3,
+        "inclusion_probability": 0.375,
+        "design_weight": 2.6667
+      },
+      {
+        "stratum": "vendor | LiveChat | head (1-3)",
+        "size": 4,
+        "sampled": 3,
+        "inclusion_probability": 0.75,
+        "design_weight": 1.3333
+      },
+      {
+        "stratum": "vendor | LiveChat | tail (8-10)",
+        "size": 3,
+        "sampled": 3,
+        "inclusion_probability": 1.0,
+        "design_weight": 1.0
+      },
+      {
+        "stratum": "vendor | Zendesk | body (4-7)",
+        "size": 11,
+        "sampled": 4,
+        "inclusion_probability": 0.36364,
+        "design_weight": 2.75
+      },
+      {
+        "stratum": "vendor | Zendesk | head (1-3)",
+        "size": 7,
+        "sampled": 3,
+        "inclusion_probability": 0.42857,
+        "design_weight": 2.3333
+      },
+      {
+        "stratum": "vendor | Zendesk | tail (8-10)",
+        "size": 4,
+        "sampled": 3,
+        "inclusion_probability": 0.75,
+        "design_weight": 1.3333
+      },
+      {
+        "stratum": "vendor | other vendor | body (4-7)",
+        "size": 24,
+        "sampled": 9,
+        "inclusion_probability": 0.375,
+        "design_weight": 2.6667
+      },
+      {
+        "stratum": "vendor | other vendor | head (1-3)",
+        "size": 14,
+        "sampled": 5,
+        "inclusion_probability": 0.35714,
+        "design_weight": 2.8
+      },
+      {
+        "stratum": "vendor | other vendor | tail (8-10)",
+        "size": 16,
+        "sampled": 6,
+        "inclusion_probability": 0.375,
+        "design_weight": 2.6667
+      }
+    ],
+    "stratification": "detection branch x vendor (top 5 separately, rest pooled) x popularity band; sparse vendor strata collapsed with a floor of 3",
+    "sector_axis": "NOT included -- H03's sector labels are themselves unvalidated. Add it only once sector assignment has been human-checked."
+  },
+  "collection_specification_for_the_audit": {
+    "what_to_collect_passively": [
+      "the rendered landing-page HTML and visible text",
+      "a screenshot at a fixed viewport",
+      "full resource URLs including PATHS, not just hostnames (the tier signal lives in the path: /conversations-embed.js vs /web-interactives-embed.js)",
+      "the chat launcher element's own markup and any visible label",
+      "the privacy-policy and AI-policy URLs if linked from the landing page"
+    ],
+    "what_must_NOT_be_collected": [
+      "anything behind a login, paywall or consent wall",
+      "any response to a message sent into a widget -- the design forbids interaction, and the codebook forbids it again",
+      "user-identifying data of any kind"
+    ],
+    "ethical_position_unchanged": "This is still passive measurement of public landing pages. The addition is storing more of what was already fetched, not fetching more."
+  },
+  "deliverables_when_unblocked": [
+    "annotation/h01_labels_<initials>.csv x2",
+    "annotation/h01_adjudication.csv",
+    "then the weighted vendor-claim x site-evidence cross-tab"
+  ]
+}

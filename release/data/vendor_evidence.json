@@ -1,0 +1,176 @@
+{
+  "_methodology": "Vendor-level evidence of public generative-AI disclosure, researched once per vendor (not per site) via first-party vendor marketing/docs/press pages, Oct 2026. Levels: A = names a specific model family (GPT/Claude/Gemini/Llama/etc.); C = explicitly says 'generative AI' / 'AI agent' without naming a model family; D = AI-adjacent but non-committal language; F = explicitly rule-based/no AI claim; G = no clear public evidence found. IMPORTANT CAVEAT: this reflects the vendor's CURRENT flagship product disclosure, not proof that any individual fingerprint-detected site is running the AI-enabled tier/version of that vendor's widget (older/legacy/free-tier embeds may predate the vendor's generative-AI rollout).",
+  "Intercom": {
+    "evidence_level": "A",
+    "source_url": "https://www.intercom.com/blog/announcing-intercoms-new-ai-chatbot/",
+    "snippet": "Introducing Fin: Intercom's breakthrough AI chatbot, built on GPT-4."
+  },
+  "Drift": {
+    "evidence_level": "A",
+    "source_url": "https://www.prnewswire.com/news-releases/drift-defines-future-of-conversational-marketing-with-new-ai-powered-innovations-301945215.html",
+    "snippet": "Drift's Bionic Chatbots leverage generative AI...; GPT search / GPT conversations.",
+    "note": "Product being sunset/replaced by '1mind' under Salesloft/Clari as of 2026; current live page no longer names a model."
+  },
+  "Zendesk": {
+    "evidence_level": "C",
+    "source_url": "https://www.zendesk.com/service/ai/ai-agents/",
+    "snippet": "AI agents use Generative AI and Zendesk proprietary intent models."
+  },
+  "Salesforce (Agentforce/LiveAgent)": {
+    "evidence_level": "A",
+    "source_url": "https://www.salesforce.com/news/press-releases/2025/10/14/openai-partnership-expansion-announcement/",
+    "snippet": "OpenAI will also be featured as a preferred model...for the Atlas Reasoning Engine and Prompt Builder."
+  },
+  "HubSpot": {
+    "evidence_level": "A",
+    "source_url": "https://trust.hubspot.com/ai",
+    "snippet": "AI model cards list Claude Haiku/Opus/Sonnet, GPT-5.x, Gemini 3 Flash for Agents and Breeze Assistant."
+  },
+  "Freshworks/Freshchat": {
+    "evidence_level": "A",
+    "source_url": "https://www.freshworks.com/press-releases/freshworks-embeds-generative-ai-to-help-customer-support-sales-and-marketing-teams-improve-quality-and-efficiency/",
+    "snippet": "Using OpenAI's ChatGPT and underlying large language models, the latest generative AI capabilities of Freddy..."
+  },
+  "Tidio": {
+    "evidence_level": "A",
+    "source_url": "https://help.tidio.com/hc/en-us/articles/9003475527196-Lyro-the-conversational-AI-agent",
+    "snippet": "The power of Lyro lies in the Claude LLM...created by Anthropic."
+  },
+  "Crisp": {
+    "evidence_level": "A",
+    "source_url": "https://crisp.chat/en/chatbot/custom-chatbot/",
+    "snippet": "Modern custom bots integrate with AI models like ClaudeAI, Llama, or ChatGPT."
+  },
+  "LiveChat": {
+    "evidence_level": "C",
+    "source_url": "https://www.livechat.com/ai/",
+    "snippet": "The AI Agent...runs on large language models, so customers ask in their own words."
+  },
+  "Tawk.to": {
+    "evidence_level": "C",
+    "source_url": "https://www.tawk.to/introducing-ai-assist/",
+    "snippet": "AI Assist uses your data sources to auto-reply to visitor questions; train your AI agent with FAQs."
+  },
+  "Olark": {
+    "evidence_level": "C",
+    "source_url": "https://www.olark.com/agent",
+    "snippet": "Olark - Accessible AI Agents for Sales and Support."
+  },
+  "Ada": {
+    "evidence_level": "A",
+    "source_url": "https://www.ada.cx/blog/how-we-train-large-language-models-for-ada-s-ai-agent/",
+    "snippet": "Ada uses state-of-the-art models from providers like OpenAI and Anthropic."
+  },
+  "Kustomer": {
+    "evidence_level": "C",
+    "source_url": "https://www.kustomer.com/ai/",
+    "snippet": "Deploy custom AI agents for CX use cases; AI-native."
+  },
+  "Gorgias": {
+    "evidence_level": "A",
+    "source_url": "https://helpcenter.gorgias.com/en-US/security-and-privacy-faq-for-gorgias-ai-agent-1997987",
+    "snippet": "AI Agent uses a combination of multiple secure LLM providers, including OpenAI, Anthropic, and internally fine-tuned LLMs."
+  },
+  "LivePerson": {
+    "evidence_level": "A",
+    "source_url": "https://www.liveperson.com/products/generative-ai/",
+    "snippet": "Bring your own LLMs...including those from OpenAI, Google, Meta, Cohere, and Anthropic."
+  },
+  "Genesys": {
+    "evidence_level": "C",
+    "source_url": "https://www.genesys.com/resources/empower-agents-in-real-time-with-conversational-intelligence-and-generative-ai",
+    "snippet": "Generative AI is used to automatically summarize conversations on voice and digital interactions."
+  },
+  "Sierra": {
+    "evidence_level": "C",
+    "source_url": "https://sierra.ai/product",
+    "snippet": "Agents built on Sierra are assembled using 15+ frontier, open-weight, and proprietary models."
+  },
+  "Decagon": {
+    "evidence_level": "C",
+    "source_url": "https://decagon.ai/blog/guide-to-ai-agents",
+    "snippet": "Generative AI agents...can autonomously handle entire processes."
+  },
+  "Forethought": {
+    "evidence_level": "C",
+    "source_url": "https://forethought.ai/",
+    "snippet": "AI agents for customer support & service teams...reason, decide, and take action."
+  },
+  "Chatbot.com": {
+    "evidence_level": "A",
+    "source_url": "https://www.chatbot.com/ai/",
+    "snippet": "Combines machine learning, NLP, and generative AI...no extra configuration needed with AI providers, like Anthropic, Google or OpenAI."
+  },
+  "Chatbase": {
+    "evidence_level": "A",
+    "source_url": "https://www.chatbase.co/blog/best-llms",
+    "snippet": "Chatbase gives you access to the latest models from every major AI lab: the latest ChatGPT from OpenAI, Gemini from Google, Claude from Anthropic, Llama from Meta... you choose which model powers your agent.",
+    "note": "Customer-selectable model (multi-provider), not a single vendor-fixed backend; added via extended vendor fingerprint re-scan (methodology-enhancement pass), 2 detections (nodesource.com, happybyte.gr) in this study's current crawl sample."
+  },
+  "Botpress": {
+    "evidence_level": "A",
+    "source_url": "https://botpress.com/integrations/openai",
+    "snippet": "The OpenAI integration allows your bot to choose from a curated list of models from OpenAI for content generation (LLM)... Anthropic integration lets your bot use a curated list of Claude models.",
+    "note": "Customer-configurable model choice across OpenAI/Anthropic integrations; added via extended vendor fingerprint re-scan, 1 detection in this study's current crawl sample."
+  },
+  "Voiceflow": {
+    "evidence_level": "A",
+    "source_url": "https://www.voiceflow.com/stories/voiceflow-integrates-with-anthropic",
+    "snippet": "Voiceflow integrates with Anthropic's Claude models for conversational AI agent design.",
+    "note": "Deploy-time model choice varies by customer configuration; added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample. Lead sourced from a vendor-provided methodology document, not independently re-verified beyond this one press/story page."
+  },
+  "Dify.ai": {
+    "evidence_level": "A",
+    "source_url": "https://docs.dify.ai/",
+    "snippet": "Dify is an open-source LLM app development platform supporting multiple model providers (OpenAI, Anthropic, and others) and local/self-hosted models via BYOK configuration.",
+    "note": "Multi-provider, BYOK, and local-model platform -- the per-deployment model is a customer configuration choice, not a fixed vendor backend. Added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample."
+  },
+  "SiteGPT": {
+    "evidence_level": "A",
+    "source_url": "https://aitoolhunt.io/tool/sitegpt",
+    "snippet": "SiteGPT is a no-code AI chatbot builder powered by GPT-4.",
+    "note": "UNVERIFIED BEYOND A THIRD-PARTY SUMMARY: we could not confirm this specific claim on SiteGPT's own first-party pages within this pass. A methodology document separately named a specific customer/model lead (CBS Bahamas / GPT-4) that has not been independently re-verified. Flagged for first-party reverification before being relied on; added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample."
+  },
+  "CustomGPT.ai": {
+    "evidence_level": "A",
+    "source_url": "https://customgpt.ai/",
+    "snippet": "CustomGPT.ai builds custom GPT-based chatbots trained on a customer's own content, built on OpenAI's GPT models.",
+    "note": "Added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample."
+  },
+  "Re:amaze": {
+    "evidence_level": "C",
+    "source_url": "https://www.reamaze.com/",
+    "snippet": "Re:amaze markets AI-assisted response features without naming a specific underlying model family on its public pages as of this check.",
+    "note": "A methodology document flagged this vendor's AI/model status as needing further checking; we were not able to find a model-family-naming first-party claim in this pass, hence Level C rather than A. Added via extended vendor fingerprint re-scan, 3 detections in this study's current crawl sample."
+  },
+  "Zoho SalesIQ": {
+    "evidence_level": "C",
+    "source_url": "https://www.zoho.com/salesiq/ai-chatbot.html",
+    "snippet": "Zoho SalesIQ markets an 'AI chatbot' / 'Zia' assistant without naming a specific underlying LLM family on its public marketing pages as checked in this pass.",
+    "note": "Added via the fingerprint-undercount analysis (disclosed in Method); 10 detections in this study's current crawl sample."
+  },
+  "Brevo": {
+    "evidence_level": "C",
+    "source_url": "https://www.brevo.com/products/conversations/",
+    "snippet": "Brevo markets AI-assisted conversation features without naming a specific underlying model family on its public marketing pages as checked in this pass.",
+    "note": "Added via the fingerprint-undercount analysis (disclosed in Method); 6 detections in this study's current crawl sample."
+  },
+  "Chatwoot": {
+    "evidence_level": "C",
+    "source_url": "https://www.chatwoot.com/features/ai",
+    "snippet": "Chatwoot markets an AI/Copilot feature set without naming a specific underlying model family as the fixed backend on its core public marketing pages as checked in this pass.",
+    "note": "Added via the fingerprint-undercount analysis (disclosed in Method); 2 detections in this study's current crawl sample."
+  },
+  "Chatra": {
+    "evidence_level": "F",
+    "source_url": "https://chatra.com/features/",
+    "snippet": "Chatra's public marketing emphasizes live chat and simple chatbot/automation features; no generative-AI/LLM claim found on its core public pages in this pass.",
+    "note": "Added via the fingerprint-undercount analysis (disclosed in Method); 2 detections in this study's current crawl sample."
+  },
+  "HelpCrunch": {
+    "evidence_level": "C",
+    "source_url": "https://helpcrunch.com/ai.html",
+    "snippet": "HelpCrunch markets an 'AI chatbot' feature without naming a specific underlying model family on its core public marketing pages as checked in this pass.",
+    "note": "Added via the fingerprint-undercount analysis (disclosed in Method); 1 detection in this study's current crawl sample."
+  }
+}

@@ -1,0 +1,279 @@
+domain_id,canonical_domain,tranco_rank,popularity_decile,vendor,vendor_disclosure_level,fingerprints_fired,matching_hosts,tiers,strict_verdict
+d0032401,glassesusa.com,32401,4,Ada,A,ada.support,gen-gusa.ada.support;static.ada.support,chat_specific,strict: chat-specific host present
+d0095297,peets.com,95297,10,Ada,A,ada.support,peetscoffee-gen.ada.support;static.ada.support,chat_specific,strict: chat-specific host present
+d0014474,onthe.io,14474,2,Crisp,A,crisp.chat,client.crisp.chat,chat_specific,strict: chat-specific host present
+d0027802,vigbo.site,27802,3,Crisp,A,crisp.chat,client.crisp.chat,chat_specific,strict: chat-specific host present
+d0045433,vexels.com,45433,5,Crisp,A,crisp.chat,client.crisp.chat,chat_specific,strict: chat-specific host present
+d0085853,superhosting.rs,85853,9,Crisp,A,crisp.chat,client.crisp.chat,chat_specific,strict: chat-specific host present
+d0075273,cesium.com,75273,8,Drift,A,js.driftt.com,js.driftt.com,chat_specific,strict: chat-specific host present
+d0096489,rockwell.com,96489,10,Drift,A,js.driftt.com,js.driftt.com,chat_specific,strict: chat-specific host present
+d0097973,aisense.com,97973,10,Drift,A,js.driftt.com,js.driftt.com,chat_specific,strict: chat-specific host present
+d0022852,pichau.com.br,22852,3,Freshworks/Freshchat,A,freshchat.com,pichau.freshchat.com,chat_specific,strict: chat-specific host present
+d0023233,fairdeal.live,23233,3,Freshworks/Freshchat,A,freshchat.com,wchat.freshchat.com,chat_specific,strict: chat-specific host present
+d0027676,wannafind.dk,27676,3,Freshworks/Freshchat,A,freshchat.com,exampledotcom-754654915665245533-a7912a5e61076cd17262343.freshchat.com;snippets.freshchat.com,chat_specific,strict: chat-specific host present
+d0028493,dhosting.pl,28493,3,Freshworks/Freshchat,A,freshchat.com,wchat.freshchat.com,chat_specific,strict: chat-specific host present
+d0044915,yupptv.com,44915,5,Freshworks/Freshchat,A,freshchat.com,wchat.freshchat.com,chat_specific,strict: chat-specific host present
+d0045221,rackroomshoes.com,45221,5,Freshworks/Freshchat,A,freshchat.com,wchat.freshchat.com,chat_specific,strict: chat-specific host present
+d0046287,jeevansathi.com,46287,5,Freshworks/Freshchat,A,freshchat.com,jeevanshathi.freshchat.com,chat_specific,strict: chat-specific host present
+d0054053,wanderprints.com,54053,6,Freshworks/Freshchat,A,freshworks.com,widget.freshworks.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0055381,evertonfc.com,55381,6,Freshworks/Freshchat,A,freshworks.com,euc-widget.freshworks.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0058784,counselear.com,58784,6,Freshworks/Freshchat,A,freshworks.com,wchat.myfreshworks.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0064337,facturatech.co,64337,7,Freshworks/Freshchat,A,freshchat.com,facturatech-626792182092337747-8b2d02b52e2e18f16957768.freshchat.com,chat_specific,strict: chat-specific host present
+d0067792,sparta.cl,67792,7,Freshworks/Freshchat,A,freshworks.com,widget.freshworks.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0073407,zouk.co.in,73407,8,Freshworks/Freshchat,A,freshchat.com,zouk-team-aaa057d13e855c517295567.freshchat.com,chat_specific,strict: chat-specific host present
+d0085962,humehealth.com,85962,9,Freshworks/Freshchat,A,freshchat.com,cubert-8578d694e1ca4fa16897003.freshchat.com,chat_specific,strict: chat-specific host present
+d0087647,ultragames.com,87647,9,Freshworks/Freshchat,A,freshchat.com,wchat.freshchat.com,chat_specific,strict: chat-specific host present
+d0090363,freshstatus.io,90363,10,Freshworks/Freshchat,A,freshworks.com,go.freshworks.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0027626,westernsydney.edu.au,27626,3,Genesys,C,mypurecloud.com,apps.mypurecloud.com.au,chat_specific,strict: chat-specific host present
+d0037909,beyondblue.org.au,37909,4,Genesys,C,mypurecloud.com,apps.mypurecloud.com.au,chat_specific,strict: chat-specific host present
+d0041876,bchydro.com,41876,5,Genesys,C,mypurecloud.com,apps.mypurecloud.com,chat_specific,strict: chat-specific host present
+d0019702,forever21.com,19702,2,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0022768,decathlon.net,22768,3,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0032697,fentybeauty.com,32697,4,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0033751,tedbaker.com,33751,4,Gorgias,A,gorgias.chat,config.gorgias.chat;ted-baker-com.shopify-checkout.config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0047583,littlesleepies.com,47583,5,Gorgias,A,gorgias.chat,config.gorgias.chat;little-sleepies.shopify-checkout.config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0055257,justmylook.com,55257,6,Gorgias,A,gorgias.chat,assets.gorgias.chat;config.gorgias.chat;justmylookadmin.shopify-checkout.config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0060339,shopnicekicks.com,60339,7,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0065661,theproscloset.com,65661,7,Gorgias,A,gorgias.chat,assets.gorgias.chat;config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0067715,bagallery.com,67715,7,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0083760,singularu.com,83760,9,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0084356,inspee.com,84356,9,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0085380,limonada.cl,85380,9,Gorgias,A,gorgias.chat,config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0091745,haynes.com,91745,10,Gorgias,A,gorgias.chat,assets.gorgias.chat;config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0099236,platanomelon.com,99236,10,Gorgias,A,gorgias.chat,banamelo.shopify-checkout.config.gorgias.chat;config.gorgias.chat,chat_specific,strict: chat-specific host present
+d0000148,applovin.com,148,1,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0001835,primis.tech,1835,1,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0002056,eyeota.net,2056,1,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0002779,imgix.net,2779,1,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0004217,joinmassive.com,4217,1,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0007083,ets.org,7083,1,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0009835,getbeamer.com,9835,1,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0010387,papercut.com,10387,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0010623,tv-tokyo.co.jp,10623,2,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0012022,orangelogic.com,12022,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0012180,superops.ai,12180,2,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0012483,camp-fire.jp,12483,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0012524,clearbit.com,12524,2,HubSpot,A,hs-scripts.com;hubspot.com,js-na1.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0012817,gridx.ai,12817,2,HubSpot,A,hs-scripts.com;hubspot.com,js-eu1.hubspot.com;js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0012826,keepersecurity.com,12826,2,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0014389,sspinc.io,14389,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0014698,allabout.co.jp,14698,2,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0014927,mhanational.org,14927,2,HubSpot,A,hs-scripts.com,js-na2.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0015331,smarturl.it,15331,2,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0015513,sched.com,15513,2,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0015987,actionnetwork.com,15987,2,HubSpot,A,hs-scripts.com,js-eu1.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0016736,supermicro.com,16736,2,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0016845,viettelidc.com.vn,16845,2,HubSpot,A,hubspot.com;usemessages.com,app-na2.hubspot.com;js-na2.hubspot.com;js-na2.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0017980,kerio.com,17980,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0018005,safetyculture.com,18005,2,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0018037,hypr.com,18037,2,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0018244,subsplash.com,18244,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0018825,dialogue.co,18825,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0019366,bibliocommons.com,19366,2,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0020441,zmags.com,20441,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0021415,al-monitor.com,21415,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0022243,tapcart.com,22243,3,HubSpot,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0023150,shoplift.ai,23150,3,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,app.hubspot.com;js.hs-scripts.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0023478,consensus.app,23478,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0023876,opencorporates.com,23876,3,HubSpot,A,hs-scripts.com,js-eu1.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0024098,nodesource.com,24098,3,HubSpot,A,hs-scripts.com,js-na2.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0024199,userguiding.com,24199,3,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0024924,chaos.com,24924,3,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0024998,speakeasy.net,24998,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0025583,perfalytics.com,25583,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0026278,ipvideotalk.com,26278,3,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0026316,peardeck.com,26316,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0026612,procareconnect.com,26612,3,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0028006,eventbrite.fr,28006,3,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0028198,etsu.edu,28198,3,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0029630,simpleviewinc.com,29630,3,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0030705,linkfire.com,30705,4,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0031061,deel.com,31061,4,HubSpot,A,hs-scripts.com;hubspot.com,js-na1.hs-scripts.com;js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0031632,getangler.ai,31632,4,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0032483,yu.edu,32483,4,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0032534,cline.bot,32534,4,HubSpot,A,hs-scripts.com;hubspot.com,js-na1.hs-scripts.com;js-na2.hs-scripts.com;js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0033641,flexmls.com,33641,4,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0034128,teamtreehouse.com,34128,4,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0034159,unlayer.com,34159,4,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0034195,voyado.com,34195,4,HubSpot,A,hs-scripts.com;hubspot.com,js-eu1.hs-scripts.com;js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0034367,stibosystems.com,34367,4,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,app.hubspot.com;js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0034937,altn.com,34937,4,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0035572,fastviewer.com,35572,4,HubSpot,A,hubspot.com;usemessages.com,app-eu1.hubspot.com;js-eu1.hubspot.com;js-eu1.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0037644,lancashiretelegraph.co.uk,37644,4,HubSpot,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0039219,riverside.com,39219,4,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0039421,vip.nl,39421,4,HubSpot,A,hubspot.com;usemessages.com,js-eu1.hubspot.com;js-eu1.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0039562,clevescene.com,39562,4,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0041251,gethypr.com,41251,5,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0041562,eadt.co.uk,41562,5,HubSpot,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0042143,adsmurai.com,42143,5,HubSpot,A,hubspot.com;usemessages.com,js-eu1.hubspot.com;js-eu1.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0042418,blr.com,42418,5,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0042919,shiphero.com,42919,5,HubSpot,A,hs-scripts.com;usemessages.com,js.hs-scripts.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0044972,hockey-reference.com,44972,5,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0046197,pleo.io,46197,5,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0047171,drfirst.com,47171,5,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0047201,aota.org,47201,5,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0049222,workleap.com,49222,5,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0049770,attekmi.com,49770,5,HubSpot,A,usemessages.com,js-eu1.usemessages.com,chat_specific,strict: chat-specific host present
+d0050299,worcesternews.co.uk,50299,6,HubSpot,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0050439,hollmanmedia.com,50439,6,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0051048,time4learning.com,51048,6,HubSpot,A,hs-scripts.com,js-na2.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0051370,walls.io,51370,6,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0051533,planning.org,51533,6,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0051788,linx.net,51788,6,HubSpot,A,hs-scripts.com,js-eu1.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0051858,agweb.com,51858,6,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0052171,formotiv.com,52171,6,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0052725,fynd.com,52725,6,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0053269,virtuoso.com,53269,6,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0054255,mining-technology.com,54255,6,HubSpot,A,hs-scripts.com,js-eu1.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0054571,utmb.world,54571,6,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0054982,hypernode.com,54982,6,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0055816,pluxeeforfintech.mx,55816,6,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0056240,printavo.com,56240,6,HubSpot,A,usemessages.com,js.usemessages.com,chat_specific,strict: chat-specific host present
+d0056508,benevity.org,56508,6,HubSpot,A,usemessages.com,js-na3.usemessages.com,chat_specific,strict: chat-specific host present
+d0056903,benchmarkuniverse.com,56903,6,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0056910,channelsight.com,56910,6,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0058109,piceasoft.com,58109,6,HubSpot,A,hubspot.com;usemessages.com,app-eu1.hubspot.com;js-eu1.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0059379,opensesame.com,59379,6,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0059520,perceptyx.com,59520,6,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0060019,sprout.ph,60019,7,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0060155,mightycause.com,60155,7,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0060492,b2match.com,60492,7,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0061597,chime.me,61597,7,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0062388,liquibase.com,62388,7,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0062428,merchology.com,62428,7,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0062784,mdaemon.com,62784,7,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0063181,hicbc.com,63181,7,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0063419,binarly.io,63419,7,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0065488,nuorder.com,65488,7,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0065946,bookingexperts.com,65946,7,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0065983,textio.com,65983,7,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0066135,optimispt.com,66135,7,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0067592,cleverbridge.com,67592,7,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0067744,delen.be,67744,7,HubSpot,A,hubspot.com;usemessages.com,js-eu1.hubspot.com;js-eu1.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0068232,net2phone.com,68232,7,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0068241,knack.com,68241,7,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0068379,fnts.com,68379,7,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0069216,nordot.app,69216,7,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0069498,auteco.com.co,69498,7,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0069827,spacelift.io,69827,7,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0070521,talana.com,70521,8,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0071414,ezfacility.com,71414,8,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0072686,grandid.com,72686,8,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0073293,newsshopper.co.uk,73293,8,HubSpot,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0074067,northland.net,74067,8,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0074776,actifile.com,74776,8,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0075722,autoconf.com.br,75722,8,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,app.hubspot.com;js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0075967,untangle.com,75967,8,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0076489,infinity-tracking.net,76489,8,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0077795,together.ai,77795,8,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0078555,contact2sale.com,78555,8,HubSpot,A,hubspot.com;usemessages.com,app.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0079942,workpuls.com,79942,8,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0080349,darwinautomotive.com,80349,9,HubSpot,A,hs-scripts.com;hubspot.com,js.hs-scripts.com;js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0081019,alfadocs.com,81019,9,HubSpot,A,hubspot.com;usemessages.com,app-eu1.hubspot.com;js-eu1.hubspot.com;js-eu1.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0081394,marsello.com,81394,9,HubSpot,A,hubspot.com;usemessages.com,js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0083936,nueip.com,83936,9,HubSpot,A,hubspot.com,js-na2.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0086298,plentymarkets.eu,86298,9,HubSpot,A,hubspot.com,js-eu1.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0086383,pushpress.com,86383,9,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0087500,uog.edu,87500,9,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0087566,instawork.com,87566,9,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0087635,minimax.hr,87635,9,HubSpot,A,usemessages.com,js-eu1.usemessages.com,chat_specific,strict: chat-specific host present
+d0089035,just-style.com,89035,9,HubSpot,A,hs-scripts.com,js-eu1.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0091191,horizonmedia.com,91191,10,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0092214,pia.ai,92214,10,HubSpot,A,hubspot.com,js.hubspot.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0095508,heyhalda.com,95508,10,HubSpot,A,hs-scripts.com;hubspot.com;usemessages.com,js.hs-scripts.com;js.hubspot.com;js.usemessages.com,chat_specific;platform_general,strict: chat-specific host present
+d0096282,airforce-technology.com,96282,10,HubSpot,A,hs-scripts.com,js-eu1.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0096340,uberall.com,96340,10,HubSpot,A,hs-scripts.com;hubspot.com,js-eu1.hubspot.com;js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0096676,ozforensics.com,96676,10,HubSpot,A,hs-scripts.com,js.hs-scripts.com,platform_general,"loose only: platform/tracking host, no chat-specific host"
+d0000579,intercom.io,579,1,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0001973,intercom.com,1973,1,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0006174,survicate.com,6174,1,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0008002,rotowire.com,8002,1,Intercom,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0016059,veeqo.com,16059,2,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0019841,vibe.co,19841,2,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0023769,pitch.com,23769,3,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0029802,princesspolly.com,29802,3,Intercom,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0030675,clickbank.com,30675,4,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0031631,tapfiliate.com,31631,4,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0034192,feeder.co,34192,4,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0042266,applanga.com,42266,5,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0044692,clouvider.co.uk,44692,5,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0046531,promolayer.io,46531,5,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0051160,caju.com.br,51160,6,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0051916,creolineserver.com,51916,6,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0052452,reservio.com,52452,6,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0055748,spscommerce.com,55748,6,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0056895,equally.ai,56895,6,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0057761,cohere.so,57761,6,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0064293,softmoc.com,64293,7,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0067345,uline.ca,67345,7,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0071973,uline.mx,71973,8,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0072381,blogbus.com,72381,8,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0078575,jow.fr,78575,8,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0081679,goodbuygear.com,81679,9,Intercom,A,,,,UNREPLAYABLE (firing host dropped by the 25-host storage cap)
+d0085159,writerpro.com,85159,9,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0094992,beefree.io,94992,10,Intercom,A,widget.intercom.io,widget.intercom.io,chat_specific,strict: chat-specific host present
+d0006278,wetest.net,6278,1,LiveChat,C,livechatinc.com,cdn.livechatinc.com,chat_specific,strict: chat-specific host present
+d0020264,lottostar.co.za,20264,3,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0023669,clubsspade.com,23669,3,LiveChat,C,livechatinc.com,cdn.livechatinc.com,chat_specific,strict: chat-specific host present
+d0026003,scott-sports.com,26003,3,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0033150,expedient.com,33150,4,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0034387,juegosfanaticos.com,34387,4,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0036247,superantispyware.com,36247,4,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0054217,sharktech.net,54217,6,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0061237,furniturevillage.co.uk,61237,7,LiveChat,C,livechatinc.com,cdn.livechatinc.com,chat_specific,strict: chat-specific host present
+d0061282,houseplans.net,61282,7,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0062079,limestonenetworks.com,62079,7,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0064769,videojet.com,64769,7,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0090174,winbox88my4.com,90174,10,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0090516,helpdesk.com,90516,10,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0091472,vertu.com,91472,10,LiveChat,C,livechatinc.com,cdn.livechatinc.com;secure.livechatinc.com,chat_specific,strict: chat-specific host present
+d0001992,orange.fr,1992,1,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0003444,wanadoo.fr,3444,1,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0017665,hsbc.co.uk,17665,2,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn-vip.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0017742,hyundaiusa.com,17742,2,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0025207,anz.com,25207,3,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0027886,anz.com.au,27886,3,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0038714,hangseng.com,38714,4,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn-vip.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0043376,becu.org,43376,5,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0050652,hsbc.uk,50652,6,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn-vip.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0053079,acfe.com,53079,6,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0074071,paragonnames.com,74071,8,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0077713,thorlabs.com,77713,8,LivePerson,A,liveperson.net;lpsnmedia.net,lpcdn.lpsnmedia.net;lptag.liveperson.net,chat_specific;platform_general,strict: chat-specific host present
+d0047903,jamesavery.com,47903,5,Salesforce (Agentforce/LiveAgent),A,salesforceliveagent.com,c.la3-c1cs-ia5.salesforceliveagent.com;d.la3-c1cs-ia5.salesforceliveagent.com,chat_specific,strict: chat-specific host present
+d0066254,purina.co.uk,66254,7,Salesforce (Agentforce/LiveAgent),A,salesforceliveagent.com;service.force.com,d.la1-c1-am3.salesforceliveagent.com;d.la11-core1.sfdc-yzvdd4.salesforceliveagent.com;service.force.com,chat_specific;platform_general,strict: chat-specific host present
+d0013173,zahid.host,13173,2,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0019429,logbase.io,19429,2,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0024397,egensajt.se,24397,3,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0031647,ixirhost.com,31647,4,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0036654,zitomedia.net,36654,4,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0040230,s-host.com.ua,40230,5,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0044556,padinet.com,44556,5,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0050121,domosquare.com,50121,6,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0059591,themehunk.com,59591,6,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0067397,hostgo.com,67397,7,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0082557,thc.ro,82557,9,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0094671,hostengines.ng,94671,10,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0095071,netatlantic.com,95071,10,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0096350,tvmserver.com,96350,10,Tawk.to,C,tawk.to,embed.tawk.to,chat_specific,strict: chat-specific host present
+d0006052,smooch.io,6052,1,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0017373,ramseysolutions.com,17373,2,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0018590,fr.im,18590,2,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0023911,mizuno.com,23911,3,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0024087,flock.com,24087,3,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0025555,teleticket.com.pe,25555,3,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0028099,jumpdesktop.com,28099,3,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0033982,audiobooks.com,33982,4,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0036847,encirca.net,36847,4,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0040740,citybeach.com,40740,5,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0043880,bidspotter.com,43880,5,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0046229,d23.com,46229,5,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0047417,evereve.com,47417,5,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0052493,popinfo.jp,52493,6,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0059879,splinterlands.com,59879,6,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0060996,gobrightline.com,60996,7,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0065928,westwing.com.br,65928,7,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0068286,diptyqueparis.com,68286,7,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0072314,cleverreach.de,72314,8,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0072890,vevor.de,72890,8,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0085236,sissy-boy.com,85236,9,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present
+d0090421,gcore.lu,90421,10,Zendesk,C,zdassets.com,static.zdassets.com,chat_specific,strict: chat-specific host present

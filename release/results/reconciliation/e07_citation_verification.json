@@ -1,0 +1,369 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "acm_numbering_method": "ACM-Reference-Format sorts alphabetically by first-author surname; this script reproduces that ordering to resolve the reviewer's bracketed numbers to bib keys.",
+  "reviewer_dTak_references": {
+    "11": {
+      "bib_key": "kaya2026prompt",
+      "title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins"
+    },
+    "23": {
+      "bib_key": "pranav2026auditing",
+      "title": "Auditing AI-Washing in German Startups: A Mixed-Methods Study of Marketing Claims and Perceptions"
+    },
+    "25": {
+      "bib_key": "rauh2026companionapps",
+      "title": "Playing Games with My Heart: An Evaluation of AI Companion Apps"
+    }
+  },
+  "summary": {
+    "verified": 6,
+    "verified_but_incomplete": 2,
+    "title_mismatch": 0,
+    "author_mismatch": 8,
+    "not_found": 0,
+    "unverifiable_no_eprint": 15
+  },
+  "rows": [
+    {
+      "ref_number": 1,
+      "bib_key": "amos2021privacypolicies",
+      "entry_type": "inproceedings",
+      "bib_title": "Privacy Policies over Time: Curation and Analysis of a Million-Document Dataset",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 2,
+      "bib_key": "bhardwaj2026passkey",
+      "entry_type": "misc",
+      "bib_title": "State of Passkey Authentication in the Wild: A Census of the Top 100K Sites",
+      "eprint": "2602.15135",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2026-02-16",
+      "arxiv_comment": "To appear in the Proceedings of the Passive and Active Measurement Conference 2026",
+      "problem": "wrong given name(s): bib 'Bhardwaj, Agam' vs arXiv 'Prince Bhardwaj'; bib 'Sastry, Shishir Nagaraja' vs arXiv 'Nishanth Sastry'"
+    },
+    {
+      "ref_number": 3,
+      "bib_key": "cheng2022disclosure",
+      "entry_type": "article",
+      "bib_title": "Exploring Consumers' Response to Text-Based Chatbots in E-Commerce: The Moderating Role of Task Complexity and Chatbot Disclosure",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 4,
+      "bib_key": "demir2022reproducibility",
+      "entry_type": "inproceedings",
+      "bib_title": "Reproducibility and Replicability of Web Measurement Studies",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 5,
+      "bib_key": "deng2023mind2web",
+      "entry_type": "inproceedings",
+      "bib_title": "Mind2Web: Towards a Generalist Agent for the Web",
+      "eprint": "2306.06070",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2023-06-09",
+      "arxiv_comment": "Website: https://osu-nlp-group.github.io/Mind2Web. Updated with supplementary material. NeurIPS'23 Spotlight",
+      "problem": "wrong given name(s): bib 'Stevens, Sam' vs arXiv 'Samuel Stevens'"
+    },
+    {
+      "ref_number": 6,
+      "bib_key": "dimova2026cookiebanners",
+      "entry_type": "misc",
+      "bib_title": "A History of GDPR Cookie Banner Compliance: The Roles of Publishers, Regulators and CMPs",
+      "eprint": "2606.31485",
+      "status": "VERIFIED",
+      "arxiv_published": "2026-06-30",
+      "arxiv_comment": "APF 2026",
+      "problem": ""
+    },
+    {
+      "ref_number": 7,
+      "bib_key": "elhajjar2025aiwashing",
+      "entry_type": "article",
+      "bib_title": "AI washing: A conceptual exploration",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 8,
+      "bib_key": "englehardt2016online",
+      "entry_type": "inproceedings",
+      "bib_title": "Online tracking: A 1-million-site measurement and analysis",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 9,
+      "bib_key": "gyevnar2023transparencygap",
+      "entry_type": "misc",
+      "bib_title": "Bridging the Transparency Gap: What Can Explainable AI Learn From the AI Act?",
+      "eprint": "2302.10766",
+      "status": "VERIFIED",
+      "arxiv_published": "2023-02-21",
+      "arxiv_comment": "Accepted in European Conference on Artificial Intelligence (ECAI) 2023",
+      "problem": ""
+    },
+    {
+      "ref_number": 10,
+      "bib_key": "he2024webvoyager",
+      "entry_type": "inproceedings",
+      "bib_title": "WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models",
+      "eprint": "2401.13919",
+      "status": "VERIFIED",
+      "arxiv_published": "2024-01-25",
+      "arxiv_comment": "Accepted to ACL 2024 (main). Code and data is released at https://github.com/MinorJerry/WebVoyager",
+      "problem": ""
+    },
+    {
+      "ref_number": 11,
+      "bib_key": "kaya2026prompt",
+      "entry_type": "misc",
+      "bib_title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins",
+      "eprint": "2511.05797",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2025-11-08",
+      "arxiv_comment": "At IEEE S&P 2026",
+      "problem": "wrong given name(s): bib 'Kaya, Bars' vs arXiv 'Yigitcan Kaya'; bib 'Landerer, Georg' vs arXiv 'Anton Landerer'; bib 'Zimmermann, Christoph' vs arXiv 'Michelle Zimmermann' | bib year 2026 vs arXiv v1 2025-11-08"
+    },
+    {
+      "ref_number": 12,
+      "bib_key": "kenneally2012menlo",
+      "entry_type": "techreport",
+      "bib_title": "The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 13,
+      "bib_key": "kim2025robotstxt",
+      "entry_type": "misc",
+      "bib_title": "Scrapers Selectively Respect robots.txt Directives: Evidence from a Large-Scale Empirical Study",
+      "eprint": "2505.21733",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2025-05-27",
+      "arxiv_comment": "13 pages",
+      "problem": "wrong given name(s): bib 'Kim, Taeho' vs arXiv 'Taein Kim'; bib 'Bock, Kevin' vs arXiv 'Karstan Bock'; bib 'Luo, Caroline' vs arXiv 'Claire Luo'; bib 'Liswood, Alex' vs arXiv 'Amanda Liswood'"
+    },
+    {
+      "ref_number": 14,
+      "bib_key": "koh2024visualwebarena",
+      "entry_type": "inproceedings",
+      "bib_title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
+      "eprint": "2401.13649",
+      "status": "VERIFIED",
+      "arxiv_published": "2024-01-24",
+      "arxiv_comment": "Accepted to ACL 2024. 24 pages. Project page: https://jykoh.com/vwa",
+      "problem": ""
+    },
+    {
+      "ref_number": 15,
+      "bib_key": "kumar2023thirdparty",
+      "entry_type": "article",
+      "bib_title": "Each at its Own Pace: Third-Party Dependency and Centralization Around the World",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 16,
+      "bib_key": "lauinger2017thou",
+      "entry_type": "inproceedings",
+      "bib_title": "Thou shalt not depend on me: Analysing the use of outdated javascript libraries on the web",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 17,
+      "bib_key": "lepochat2019tranco",
+      "entry_type": "inproceedings",
+      "bib_title": "Tranco: A research-oriented top sites ranking hardened against manipulation",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 18,
+      "bib_key": "liang2024modelcards",
+      "entry_type": "misc",
+      "bib_title": "What's Documented in AI? Systematic Analysis of 32K AI Model Cards",
+      "eprint": "2402.05160",
+      "status": "VERIFIED",
+      "arxiv_published": "2024-02-07",
+      "arxiv_comment": "",
+      "problem": ""
+    },
+    {
+      "ref_number": 19,
+      "bib_key": "martins2024accessibility",
+      "entry_type": "article",
+      "bib_title": "A Large-Scale Web Accessibility Analysis Considering Technology Adoption",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 20,
+      "bib_key": "mathur2019darkpatterns",
+      "entry_type": "inproceedings",
+      "bib_title": "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 21,
+      "bib_key": "nyilasy2025aiwashing",
+      "entry_type": "misc",
+      "bib_title": "AI-Washing: The Asymmetric Effects of Its Two Types on Consumer Moral Judgments",
+      "eprint": "2507.04352",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2025-07-06",
+      "arxiv_comment": "",
+      "problem": "wrong given name(s): bib 'Nyilasy, Gergely' vs arXiv 'Greg Nyilasy'"
+    },
+    {
+      "ref_number": 22,
+      "bib_key": "partridge2016ethics",
+      "entry_type": "misc",
+      "bib_title": "Ethical Considerations in Network Measurement Papers",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 23,
+      "bib_key": "pranav2026auditing",
+      "entry_type": "misc",
+      "bib_title": "Auditing AI-Washing in German Startups: A Mixed-Methods Study of Marketing Claims and Perceptions",
+      "eprint": "2610.11788",
+      "status": "VERIFIED_BUT_INCOMPLETE",
+      "arxiv_published": "2026-10-08",
+      "arxiv_comment": "Accepted at AIES 2026",
+      "problem": "bib abbreviates given names that arXiv spells out: 'Hartmann' -> 'Luke Hartmann'"
+    },
+    {
+      "ref_number": 24,
+      "bib_key": "pushkarna2022datacards",
+      "entry_type": "inproceedings",
+      "bib_title": "Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 25,
+      "bib_key": "rauh2026companionapps",
+      "entry_type": "misc",
+      "bib_title": "Playing Games with My Heart: An Evaluation of AI Companion Apps",
+      "eprint": "2605.08093",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2026-04-08",
+      "arxiv_comment": "",
+      "problem": "wrong given name(s): bib 'Duran, Matilde' vs arXiv 'Matias Duran'; bib \"N'i Dheor'ain, Caoimhe\" vs arXiv 'Caoilfhionn N\u00ed Dheor\u00e1in'; bib 'Enneifer, Shar' vs arXiv 'Syrine Enneifer'"
+    },
+    {
+      "ref_number": 26,
+      "bib_key": "senadheera2025localgov",
+      "entry_type": "article",
+      "bib_title": "Understanding Chatbot Adoption in Local Governments: A Review and Framework",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 27,
+      "bib_key": "urban2020beyond",
+      "entry_type": "inproceedings",
+      "bib_title": "Beyond the front page: Measuring third party dynamics in the field",
+      "eprint": "no eprint field",
+      "status": "UNVERIFIABLE_BY_THIS_SCRIPT",
+      "arxiv_published": "",
+      "arxiv_comment": "",
+      "problem": "venue/journal entry -- must be checked against the publisher record"
+    },
+    {
+      "ref_number": 28,
+      "bib_key": "veale2021euaiact",
+      "entry_type": "misc",
+      "bib_title": "Demystifying the Draft EU Artificial Intelligence Act",
+      "eprint": "2107.03721",
+      "status": "VERIFIED",
+      "arxiv_published": "2021-07-08",
+      "arxiv_comment": "16 pages, 1 table",
+      "problem": ""
+    },
+    {
+      "ref_number": 29,
+      "bib_key": "waheed2022empirical",
+      "entry_type": "misc",
+      "bib_title": "An empirical assessment of security and privacy risks of web-based chatbots",
+      "eprint": "2205.08252",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2022-05-17",
+      "arxiv_comment": "Submitted to WISE 2020 Conference",
+      "problem": "wrong given name(s): bib 'Waheed, Shahzad' vs arXiv 'Nazar Waheed'; bib 'Hashmi, Suranga Seneviratne' vs arXiv 'Saad Sajid Hashmi'"
+    },
+    {
+      "ref_number": 30,
+      "bib_key": "xue2025illusion",
+      "entry_type": "misc",
+      "bib_title": "An Illusion of Progress? Assessing the Current State of Web Agents",
+      "eprint": "2504.01382",
+      "status": "AUTHOR_MISMATCH",
+      "arxiv_published": "2025-04-02",
+      "arxiv_comment": "22 pages, 17 figures, 7 tables",
+      "problem": "wrong given name(s): bib 'Shi, Tianqing' vs arXiv 'Tianneng Shi'"
+    },
+    {
+      "ref_number": 31,
+      "bib_key": "zhou2023webarena",
+      "entry_type": "misc",
+      "bib_title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "eprint": "2307.13854",
+      "status": "VERIFIED_BUT_INCOMPLETE",
+      "arxiv_published": "2023-07-25",
+      "arxiv_comment": "Our code, data, environment reproduction resources, and video demonstrations are publicly available at https://webarena.dev/",
+      "problem": "bib abbreviates given names that arXiv spells out: 'others' -> 'Frank F. Xu' | author COUNT differs: bib 2, arXiv 12"
+    }
+  ]
+}

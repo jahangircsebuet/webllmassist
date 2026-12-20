@@ -1,0 +1,668 @@
+{
+  "registry_version": "1.0",
+  "run_id": "wwwreviews-2026-12-17",
+  "rules": {
+    "VH-001": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "ada.support",
+      "match": "substring (unanchored)",
+      "vendor": "Ada",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-002": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "chatbot.com",
+      "match": "substring (unanchored)",
+      "vendor": "Chatbot.com",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-003": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "crisp.chat",
+      "match": "substring (unanchored)",
+      "vendor": "Crisp",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-004": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "decagon.ai",
+      "match": "substring (unanchored)",
+      "vendor": "Decagon",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-005": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "forethought.ai",
+      "match": "substring (unanchored)",
+      "vendor": "Forethought",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-006": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "freshchat.com",
+      "match": "substring (unanchored)",
+      "vendor": "Freshworks/Freshchat",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-007": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "freshworks.com",
+      "match": "substring (unanchored)",
+      "vendor": "Freshworks/Freshchat",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-008": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "gorgias.chat",
+      "match": "substring (unanchored)",
+      "vendor": "Gorgias",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-009": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "gorgias.com",
+      "match": "substring (unanchored)",
+      "vendor": "Gorgias",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-010": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "hs-scripts.com",
+      "match": "substring (unanchored)",
+      "vendor": "HubSpot",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-011": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "hubspot.com",
+      "match": "substring (unanchored)",
+      "vendor": "HubSpot",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-012": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "intercomcdn.com",
+      "match": "substring (unanchored)",
+      "vendor": "Intercom",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-013": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "js.driftt.com",
+      "match": "substring (unanchored)",
+      "vendor": "Drift",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-014": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "kustomer.com",
+      "match": "substring (unanchored)",
+      "vendor": "Kustomer",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-015": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "kustomerapp.com",
+      "match": "substring (unanchored)",
+      "vendor": "Kustomer",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-016": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "livechatinc.com",
+      "match": "substring (unanchored)",
+      "vendor": "LiveChat",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-017": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "liveperson.net",
+      "match": "substring (unanchored)",
+      "vendor": "LivePerson",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-018": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "lpsnmedia.net",
+      "match": "substring (unanchored)",
+      "vendor": "LivePerson",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-019": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "mypurecloud.com",
+      "match": "substring (unanchored)",
+      "vendor": "Genesys",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-020": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "olark.com",
+      "match": "substring (unanchored)",
+      "vendor": "Olark",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-021": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "salesforceliveagent.com",
+      "match": "substring (unanchored)",
+      "vendor": "Salesforce (Agentforce/LiveAgent)",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-022": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "service.force.com",
+      "match": "substring (unanchored)",
+      "vendor": "Salesforce (Agentforce/LiveAgent)",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-023": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "sierra.ai",
+      "match": "substring (unanchored)",
+      "vendor": "Sierra",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-024": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "tawk.to",
+      "match": "substring (unanchored)",
+      "vendor": "Tawk.to",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-025": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "tidio.co",
+      "match": "substring (unanchored)",
+      "vendor": "Tidio",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-026": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "usemessages.com",
+      "match": "substring (unanchored)",
+      "vendor": "HubSpot",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-027": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "widget.drift.com",
+      "match": "substring (unanchored)",
+      "vendor": "Drift",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-028": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "widget.intercom.io",
+      "match": "substring (unanchored)",
+      "vendor": "Intercom",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-029": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "zdassets.com",
+      "match": "substring (unanchored)",
+      "vendor": "Zendesk",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "VH-030": {
+      "kind": "vendor_hostname_fingerprint",
+      "pattern": "zendesk.com",
+      "match": "substring (unanchored)",
+      "vendor": "Zendesk",
+      "dictionary": "original-20",
+      "fires_on": "script[src] or iframe[src] netloc"
+    },
+    "GS-001": {
+      "kind": "generic_dom_selector",
+      "pattern": "[aria-label*='chat' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-002": {
+      "kind": "generic_dom_selector",
+      "pattern": "[aria-label*='assistant' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-003": {
+      "kind": "generic_dom_selector",
+      "pattern": "[aria-label*='help' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-004": {
+      "kind": "generic_dom_selector",
+      "pattern": "[id*='chat' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-005": {
+      "kind": "generic_dom_selector",
+      "pattern": "[class*='chat-widget' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-006": {
+      "kind": "generic_dom_selector",
+      "pattern": "[class*='chatbot' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-007": {
+      "kind": "generic_dom_selector",
+      "pattern": "iframe[title*='chat' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "GS-008": {
+      "kind": "generic_dom_selector",
+      "pattern": "iframe[title*='assistant' i]",
+      "match": "CSS, case-insensitive",
+      "fires_on": "page.query_selector (existence only, visibility NOT checked)",
+      "firing_recoverable_from_stored_records": false
+    },
+    "XV-001": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "app.chatwoot.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Chatwoot",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-002": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "app.customgpt.ai",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "CustomGPT.ai",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-003": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "bpcontent.cloud",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Botpress",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-004": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "call.chatra.io",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Chatra",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-005": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "cdn.botpress.cloud",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Botpress",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-006": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "cdn.brevo.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Brevo",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-007": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "cdn.chatbase.co",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Chatbase",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-008": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "cdn.customgpt.ai",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "CustomGPT.ai",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-009": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "cdn.reamaze.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Re:amaze",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-010": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "cdn.voiceflow.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Voiceflow",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-011": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "desk.zoho.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-012": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "files.bpcontent.cloud",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Botpress",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-013": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "forms.zoho.in",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-014": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "general-runtime.voiceflow.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Voiceflow",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-015": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "maxnet.widget.helpcrunch.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "HelpCrunch",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-016": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "plugin.brevo.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Brevo",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-017": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "runtime-api.voiceflow.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Voiceflow",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-018": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zoho.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-019": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zoho.in",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-020": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zohopublic.ca",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-021": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zohopublic.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-022": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zohopublic.com.au",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-023": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zohopublic.eu",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-024": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "salesiq.zohopublic.in",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-025": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "sitegpt.ai",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "SiteGPT",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-026": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "static.zohocdn.com",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Zoho SalesIQ",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-027": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "udify.app",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Dify.ai",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "XV-028": {
+      "kind": "extended_vendor_hostname_fingerprint",
+      "pattern": "www.chatbase.co",
+      "match": "exact hostname equality (set membership, not substring)",
+      "vendor": "Chatbase",
+      "dictionary": "extended-12 (post-hoc, offline rescan only)",
+      "fires_on": "stored script_hosts + iframe_hosts"
+    },
+    "FETCH-01": {
+      "kind": "navigation",
+      "rule": "page.goto(f'{scheme}://{domain}/', wait_until='domcontentloaded', timeout=15000)",
+      "note": "One landing page per domain. 'domcontentloaded', not 'load' or 'networkidle', so subresources that hang do not stall the crawl."
+    },
+    "FETCH-02": {
+      "kind": "settle",
+      "rule": "page.wait_for_load_state('networkidle', timeout=5000), exception swallowed",
+      "note": "The ONLY time budget a JS-injected widget gets to appear. A widget that mounts later than ~5 s after DOMContentLoaded is a false negative this design cannot see."
+    },
+    "FETCH-03": {
+      "kind": "scheme precedence",
+      "rule": "robots_allowed() returns the first scheme of ('https','http') whose robots.txt fetch did not raise; the page is then fetched over that same scheme",
+      "note": "A site reachable only over http is crawled over http."
+    },
+    "FETCH-04": {
+      "kind": "watchdog",
+      "rule": "SIGALRM at 25 s per domain; Playwright default timeout 15 s; socket.setdefaulttimeout(10); browser relaunched every 150 domains",
+      "note": "Watchdog firings are recorded as error: hard_watchdog_timeout (7 rows), not as negatives."
+    },
+    "EXTRACT-01": {
+      "kind": "host extraction",
+      "rule": "for el in page.query_selector_all('script[src]'): urlparse(src).netloc if src.startswith('http')",
+      "note": "Only absolute http(s) src attributes. Protocol-relative (//host/x), relative, and dynamically-injected-after-settle scripts are missed."
+    },
+    "EXTRACT-02": {
+      "kind": "host extraction",
+      "rule": "same for iframe[src]",
+      "note": "srcdoc and about:blank iframes populated by JS are invisible."
+    },
+    "STORE-01": {
+      "kind": "serialisation",
+      "rule": "sorted(script_hosts)[:25], sorted(iframe_hosts)[:25]",
+      "note": "DEFECT D2. Truncation is applied to the STORED record, after detection. 171 pages hit the cap; 8 vendor-positive pages cannot have their attribution re-derived from the released record."
+    },
+    "MATCH-01": {
+      "kind": "vendor match",
+      "rule": "for host in script_hosts | iframe_hosts: for fp_host, vendor in VENDOR_HOST_FINGERPRINTS.items(): if fp_host in host: provider_candidate = vendor; break",
+      "note": "DEFECT D1 (set iteration order decides which of several vendors is attributed) and DEFECT D3 (unanchored substring test)."
+    },
+    "MATCH-02": {
+      "kind": "generic match",
+      "rule": "for sel in GENERIC_SELECTORS: if page.query_selector(sel) is not None: generic_hit = True; break",
+      "note": "Existence only -- no visibility, size, or interactivity check, so a display:none element counts. WHICH selector fired is NOT written to the output record, so it is unrecoverable for the 561 generic-only positives."
+    },
+    "LABEL-01": {
+      "kind": "precedence",
+      "rule": "widget_present = bool(provider_candidate) or generic_hit; evidence_level = 'D' if provider_candidate else 'E' if generic_hit else 'F'",
+      "note": "Vendor evidence outranks generic evidence; a page with both is recorded as vendor-only, so 'generic' in the paper means 'generic AND no vendor', not 'generic'."
+    },
+    "CF-001": {
+      "kind": "sampling_frame_exclusion",
+      "pattern": "(porn|sex|xxx|adult|escort|camgirl|onlyfans|bet|casino|poker|gambl|wager|torrent|warez|piracy|crack(ed)?\\.|stream2|xvideos|xnxx|tube|redtube|hentai|nsfw|cam4|chaturbate|livejasmin|fetish)",
+      "match": "re.search, IGNORECASE, unanchored substring over the registrable domain",
+      "applied_in": "01_sample_domains.py / 01b_sample_domains_extended.py",
+      "note": "Excludes candidate domains by name before any fetch."
+    },
+    "IB-001": {
+      "kind": "sampling_frame_exclusion",
+      "pattern": "(cdn|api\\.|aws|amazonaws|azure|akamai|akadns|akam\\.net|cloudflare|doubleclick|googleapis|gstatic|googleusercontent|googlevideo|googlesyndication|googletagmanager|msedge|windowsupdate|microsoftonline|trafficmanager|fastly|workers\\.dev|1e100|edgekey|edgesuite|edgecast|root-servers|in-addr|nic\\.|verisign|markmonitor|domaincontrol|gtld-servers|ripn|gandi|digicert|ntp\\.org|dns\\b|apple-dns|aaplimg|icloud|fbcdn|ytimg|gvt1|gvt2|ggpht|cloudfront|sharepoint|office\\.(com|net)|live\\.com|bing\\.com|skype\\.com)",
+      "match": "re.search, IGNORECASE, unanchored substring over the registrable domain",
+      "applied_in": "01_sample_domains.py / 01b_sample_domains_extended.py",
+      "note": "Excludes infrastructure/CDN/DNS domains that cannot carry a consumer chat widget."
+    }
+  },
+  "vendor_aliases": {
+    "Salesforce (Agentforce/LiveAgent)": [
+      "Salesforce Agentforce",
+      "Salesforce"
+    ],
+    "Freshworks/Freshchat": [
+      "Freshchat",
+      "Freshworks"
+    ],
+    "Tawk.to": [
+      "tawk.to"
+    ],
+    "note": "Table 9 of the submitted paper prints 'Salesforce Agentforce' while the data file and Table 11 print 'Salesforce (Agentforce/LiveAgent)'. Same vendor, same 2 sites."
+  },
+  "normalisation": {
+    "domain": "Tranco's registrable domain, lowercased, used verbatim as the crawl target; no www-stripping or IDN/punycode normalisation is performed anywhere.",
+    "host": "urlparse(src).netloc -- this KEEPS any port and userinfo, and does not lowercase beyond what the page author wrote.",
+    "page": "always https://<domain>/ (or http://) -- no redirect target is recorded, so a domain that redirects to a different site is measured as that other site."
+  },
+  "known_defects": {
+    "D1_order_dependent_vendor_attribution": {
+      "rule": "MATCH-01",
+      "pages_affected": 10,
+      "description": "set iteration order decides which vendor is attributed on a multi-vendor page; the result is not reproducible across interpreter runs.",
+      "vendor_pairs": {
+        "HubSpot + Intercom": 7,
+        "HubSpot + Zendesk": 2,
+        "HubSpot + LiveChat": 1
+      }
+    },
+    "D2_host_list_truncation": {
+      "rule": "STORE-01",
+      "pages_affected": 171,
+      "description": "sorted(...)[:25] can drop the host that fired the rule."
+    },
+    "D3_unanchored_substring_match": {
+      "rule": "MATCH-01",
+      "pages_affected": 3,
+      "description": "`fp_host in host` matches any host containing the fingerprint as a substring, including suffix-attack shapes like zendesk.com.evil.example.",
+      "observed_impact": "All 3 matches in this corpus are benign regional/product variants of the vendor's own infrastructure (apps.mypurecloud.com.au = Genesys, wchat.myfreshworks.com = Freshworks). D3 is therefore a LATENT soundness risk we disclose, not an observed misattribution in these results.",
+      "examples": [
+        {
+          "domain": "westernsydney.edu.au",
+          "host": "apps.mypurecloud.com.au",
+          "fingerprint": "mypurecloud.com",
+          "rule": "VH-019"
+        },
+        {
+          "domain": "beyondblue.org.au",
+          "host": "apps.mypurecloud.com.au",
+          "fingerprint": "mypurecloud.com",
+          "rule": "VH-019"
+        },
+        {
+          "domain": "counselear.com",
+          "host": "wchat.myfreshworks.com",
+          "fingerprint": "freshworks.com",
+          "rule": "VH-007"
+        }
+      ]
+    }
+  },
+  "replay_coverage": {
+    "fetched_pages": 4806,
+    "vendor_positives": 278,
+    "vendor_positives_replayable": 270,
+    "vendor_positives_not_replayable": 8,
+    "generic_only_positives": 561,
+    "generic_only_rule_recoverable": 0,
+    "generic_recoverability_statement": "detect() records only the boolean generic_hit, never which of the 8 selectors matched, and no DOM/screenshot was retained. For all 561 generic-only positives the firing rule is therefore UNRECOVERABLE from the submitted artifacts. It can only be re-established by a fresh fetch, which observes a different (later) page state and must be reported as a separate snapshot. We state this rather than reconstructing it."
+  },
+  "manual_content_filter_correction": {
+    "what_the_paper_says": "Section 5.4 / the sampler docstring describe an exclusion rule for 'categories the team chooses not to probe'.",
+    "what_is_recoverable": "The regex itself is in version control in both samplers and is byte-identical between them, so the rule that ran is known exactly and is reproduced above as CF-001.",
+    "what_is_NOT_recoverable": "Neither sampler logs its per-domain exclusion decisions; only the surviving manifest is written out. There is no stored record of any manual correction to the keyword list, nor of the frame before correction. Whether the list was edited mid-study, and whether any already-sampled domain was removed by hand, cannot be established from the artifacts. We state this as unrecoverable rather than asserting the counts were unaffected.",
+    "what_can_be_bounded": "Re-running CF-001/IB-001 over the pinned Tranco snapshot reproduces an eligible frame of 93,761 domains, and both manifests' 10,500 domains are all inside it, so no sampled domain contradicts the rule as it now stands.",
+    "manifest_domains_violating_current_rules": []
+  }
+}

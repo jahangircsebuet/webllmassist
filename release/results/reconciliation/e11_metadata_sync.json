@@ -1,0 +1,105 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "audit_date": "2026-12-17",
+  "manuscript_versions": {
+    "superseded_draft": {
+      "path": "paper/webllmassist.tex",
+      "scope": "3,000 sampled domains, 1,330 fetched, 1,005 robots-skipped",
+      "headline": "16.8% (95% CI 14.7-18.8%)",
+      "status": "flagged superseded 2026-10-21 (paper/SUPERSEDED.md), retained not deleted",
+      "known_error_also_present_here": "'Independently researching the 20 vendors behind the widgets we detect' -- only 13 of the 20 were ever detected. The 10,500-domain version corrects this to 'the 13 vendors actually behind the widgets we detect (of a 20-vendor fingerprint dictionary)'."
+    },
+    "submitted_baseline": {
+      "path": "writeup/webllmassist.tex",
+      "scope": "10,500 sampled, 10,305 attempted, 4,806 fetched",
+      "headline": "17.5% (95% CI 16.5-18.5%)",
+      "status": "treated as the submission of record for this review response, per the action plan"
+    },
+    "openreview_abstract_discrepancy": {
+      "symptom": "The OpenReview abstract field reportedly describes the earlier 3,000-domain study while the submitted PDF describes the 10,500-domain one.",
+      "what_this_repository_can_establish": "Both versions exist here and the discrepancy is consistent with the abstract having been entered from paper/webllmassist.tex before writeup/webllmassist.tex was finalised. The two differ in every headline quantity (3,000 vs 10,500 sampled; 1,330 vs 4,806 fetched; 16.8% vs 17.5%).",
+      "what_it_CANNOT_establish": "The actual content of the OpenReview record, when it was entered, or whether the venue permits revising it. No OpenReview state was read or modified by this work.",
+      "required_action": "AUTHOR DECISION. Confirm the venue's revision policy, then either update the abstract field to match the revised abstract (tex/e05_abstract_revised.tex) or state the discrepancy explicitly in the response letter. Do not change the record without author authorization."
+    }
+  },
+  "recovered_metadata": {
+    "sampling": {
+      "frame": "Tranco top-100,000 of a 1,000,000-row snapshot downloaded 2026-10-14 02:14 UTC",
+      "eligible_after_filters": 93761,
+      "original_cohort": {
+        "seed": 1337,
+        "per_decile": 300,
+        "n": 3000,
+        "discovery_source": "tranco_top100k_stratified",
+        "manifest_written": "2026-10-14 12:11"
+      },
+      "extension_cohort": {
+        "seed": 4242,
+        "per_decile": 750,
+        "n": 7500,
+        "discovery_source": "tranco_top100k_stratified_extended",
+        "manifest_written": "2026-10-18 17:23",
+        "note": "excludes the original cohort's domains by name"
+      },
+      "combined": {
+        "n": 10500,
+        "per_decile": 1050
+      }
+    },
+    "collection_windows": {
+      "original_crawl": "2026-10-14 to 2026-10-15 07:57 (output/widgets.jsonl mtime)",
+      "extension_crawl": "2026-10-18 to 2026-10-19 16:17",
+      "vendor_registry_research": "October 2026 (registry _methodology field); file last written 2026-10-21 04:14",
+      "robots_stage_1": "2026-10-24 14:12",
+      "robots_stage_2": "2026-10-24 15:51",
+      "robots_stage_3_recrawl": "2026-10-24 17:49 to 18:21",
+      "gap_between_crawl_and_recrawl": "9-10 days -- the re-fetch is a different snapshot and is labelled as such throughout"
+    },
+    "analysis_parameters": {
+      "dedup_policy": "first_ok_wins",
+      "bootstrap": "percentile, B=2,000, seed 0 (B=5,000 for the robots projection)",
+      "robots_audit_sample": "n=300, random.seed(42), drawn after a first_row_wins dedup (the analysis uses first_ok_wins; the two frames differ by 1 domain, 0 of them sampled -- see e02)",
+      "detector_version": "02_detect_widgets.py, 20-vendor dictionary, 8 generic selectors",
+      "extended_rescan": "03_rescan_extended_vendors.py, 12 vendors, offline, exact-hostname"
+    },
+    "placeholder_metadata_in_the_manuscript": {
+      "author_block": "commented out for double-blind submission (correct, leave as is)",
+      "acmart_options": "[sigconf,review,anonymous] -- correct for a review copy; the camera-ready would drop 'review,anonymous'",
+      "printacmref": "disabled via \\settopmatter{printacmref=false} and a redefined copyright footnote -- acceptable in a review copy, must be restored for camera-ready",
+      "action": "No change to the review copy's overlays. These are listed so they are not forgotten at camera-ready."
+    }
+  },
+  "unrecoverable_requires_authors": [
+    {
+      "item": "Tranco list ID",
+      "why_it_matters": "Tranco lists are versioned and change daily; Le Pochat et al. recommend citing the permanent per-list identifier so the frame is reproducible.",
+      "state": "NOT RECORDED anywhere in the repository. data/tranco_full.csv is a bare rank,domain CSV with no header, no list ID and no download log. Its mtime (2026-10-14 02:14 UTC) bounds the download date but does not identify the list.",
+      "action": "Authors must supply the list ID (or the tranco-list.eu permalink) from their download record, or the paper must disclose that the exact list version is unrecoverable."
+    },
+    {
+      "item": "Per-domain exclusion log for CF-001 / IB-001",
+      "why_it_matters": "M08 validates the exclusion filter; without a log the pre-filter frame must be reconstructed by re-running the regexes.",
+      "state": "Neither sampler logs exclusions; only the surviving manifest is written. Re-running the rules over the pinned snapshot reproduces 93,761 eligible domains and no manifest domain violates them, which bounds but does not replace the log.",
+      "action": "Report as a known reproducibility gap; add exclusion logging before any further collection."
+    },
+    {
+      "item": "Which generic selector fired, per positive page",
+      "why_it_matters": "561 of 839 detections come from this branch and reviewers ask what it fires on.",
+      "state": "Never written to the output record, and no DOM or screenshot was retained. Unrecoverable without a fresh fetch, which would be a different snapshot.",
+      "action": "Disclosed in Table tab:ruledefects; the detector is changed to log rule IDs before any future run."
+    },
+    {
+      "item": "Record of any manual edit to the content-exclusion keyword list",
+      "why_it_matters": "Reviewer dTak asks specifically about the manual filter correction.",
+      "state": "The regex in version control is byte-identical in both samplers, so the rule that ran is known. Whether the list was edited mid-study is not recorded.",
+      "action": "State what is known (the rule) and what is not (its edit history)."
+    },
+    {
+      "item": "Playwright / Chromium / CPython versions used for the October crawl",
+      "why_it_matters": "Detector behaviour depends on the browser; H05 compares across collection conditions.",
+      "state": "Not pinned in any lockfile and not recorded in the crawl logs. The audit environment is CPython 3.14.6, which is NOT necessarily the crawl environment.",
+      "action": "Authors supply from their environment history if available; otherwise disclose as unpinned and add a lockfile (M10)."
+    }
+  ],
+  "bibliography": "8 of 16 arXiv-checkable references carry wrong given names and 2 are incomplete (e07_citation_verification.csv). An arXiv-accurate replacement file is emitted at results/e07_refs_corrected.bib; the 15 non-arXiv entries still need a manual check against the publisher record."
+}

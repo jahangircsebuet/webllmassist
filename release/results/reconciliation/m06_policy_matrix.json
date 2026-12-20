@@ -1,0 +1,405 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "parser": "CPython urllib.robotparser",
+  "python_version": "3.14.6",
+  "user_agent_under_test": "Mozilla/5.0 (compatible; ANON-SafetyResearchBot/0.1; passive widget-detection only, no interaction; contact: anon-contact@example.org)",
+  "rfc": "RFC 9309 Sec. 2.3.1 (4xx = unavailable, MAY fetch; 5xx = unreachable, MUST assume complete disallow)",
+  "cases": [
+    {
+      "case": "HTTP 200",
+      "robots_status": 200,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 401",
+      "robots_status": 401,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": true,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": false
+    },
+    {
+      "case": "HTTP 403",
+      "robots_status": 403,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": true,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": false
+    },
+    {
+      "case": "HTTP 404",
+      "robots_status": 404,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": true,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 410",
+      "robots_status": 410,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": true,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 418",
+      "robots_status": 418,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": true,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 429",
+      "robots_status": 429,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": true,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 451",
+      "robots_status": 451,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": true,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "4xx unavailable -> MAY fetch",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 500",
+      "robots_status": 500,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "5xx unreachable -> MUST assume complete disallow",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 502",
+      "robots_status": 502,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "5xx unreachable -> MUST assume complete disallow",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 503",
+      "robots_status": 503,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "5xx unreachable -> MUST assume complete disallow",
+      "conforms": true
+    },
+    {
+      "case": "HTTP 599",
+      "robots_status": 599,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "5xx unreachable -> MUST assume complete disallow",
+      "conforms": true
+    },
+    {
+      "case": "200 + empty file allows everything",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + empty Disallow allows everything",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + blanket disallow",
+      "robots_status": 200,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + landing page not covered",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + Allow wins on equal specificity",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + rule targets a different agent",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + a permissive wildcard group alongside a named group",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + comments only",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + undecodable bytes do not crash the parser",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + CRLF line endings",
+      "robots_status": 200,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + directives are case-insensitive",
+      "robots_status": 200,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + very large file",
+      "robots_status": 200,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "follow the parsed rules",
+      "conforms": true
+    },
+    {
+      "case": "200 + a group naming our bot",
+      "robots_status": 200,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "MUST follow the parseable rules for our agent",
+      "conforms": false
+    },
+    {
+      "case": "200 + a group naming Mozilla",
+      "robots_status": 200,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "rules for a different agent should not apply",
+      "conforms": false
+    },
+    {
+      "case": "302 -> 200 with a blocking rule",
+      "robots_status": 302,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": true,
+        "raised": null
+      },
+      "rfc9309_expectation": "SHOULD follow at least five redirects",
+      "conforms": true
+    },
+    {
+      "case": "redirect loop",
+      "robots_status": 302,
+      "crawl_decision": "SKIP",
+      "parser_state": {
+        "disallow_all": false,
+        "allow_all": false,
+        "last_checked": false,
+        "raised": null
+      },
+      "rfc9309_expectation": "MAY assume unavailable after 5 redirects (-> MAY fetch)",
+      "conforms": false
+    },
+    {
+      "case": "connection refused",
+      "robots_status": null,
+      "crawl_decision": "FETCH",
+      "parser_state": {
+        "raised": "URLError"
+      },
+      "rfc9309_expectation": "unreachable -> MUST assume complete disallow",
+      "conforms": false
+    }
+  ],
+  "non_conformant_cases": [
+    "HTTP 401",
+    "HTTP 403",
+    "200 + a group naming our bot",
+    "200 + a group naming Mozilla",
+    "redirect loop",
+    "connection refused"
+  ],
+  "summary": {
+    "total": 29,
+    "conformant": 23,
+    "non_conformant": 6,
+    "direction": "Every non-conformance except the network-error and redirect-loop cases is in the CONSERVATIVE direction: we exclude pages RFC 9309 would let us fetch. That costs coverage, not politeness, and it is the mechanism behind the 3,412 robots-skipped domains."
+  },
+  "COMPLIANCE_DEFECT_found_by_this_suite": {
+    "what": "urllib.robotparser reduces a User-Agent to the token before the first '/'. The crawl's UA is 'Mozilla/5.0 (compatible; ANON-SafetyResearchBot/0.1; ...)', so the token matched against robots.txt groups was the literal string 'mozilla'.",
+    "consequence": "A publisher writing `User-agent: ANON-SafetyResearchBot` -- the bot name our own UA advertises, next to a contact address inviting exactly that -- was silently ignored. Conversely a group naming `Mozilla` DID apply to us. The crawl honoured `User-agent: *` groups correctly; it was structurally incapable of honouring a group addressed to it by name.",
+    "quantified": "NOT QUANTIFIABLE from the stored records. 06_audit_robots_urllib_replay.jsonl stores each robots.txt's status and category but not its body, so we cannot count how many of the 3,412 skipped domains (or how many of the 4,806 fetched ones) carried a named group. Recovering it needs a re-fetch of robots.txt only, which is cheap and should be done before any resubmission.",
+    "severity": "This is an ethics disclosure, not only a measurement issue. The paper states robots.txt was 'respected not bypassed'; that is true for wildcard groups and false for named groups, and the paper must say so.",
+    "fix": "Pass the bare product token to can_fetch() (test_proposed_fix_restores_named_rule_compliance), and keep the descriptive UA on the wire."
+  },
+  "policy_statement": "We keep the conservative 401/403 behaviour rather than 'fixing' it to match RFC 9309: a 403 is a server refusing us, and fetching the page anyway because the protocol permits it would be the wrong call for a research crawler. What changes is that we now MEASURE and REPORT the coverage cost instead of recording those domains as publisher opt-outs."
+}

@@ -1,0 +1,1604 @@
+%% ---------------------------------------------------------------------
+%% WebLLMAssist -- REVISED manuscript for WWW 2027 (paper 9470).
+%%
+%% Revision of writeup/main.tex following the four reviews. Every number
+%% here is regenerated from the immutable crawl records by the scripts in
+%% wwwreviews/; none is retyped.
+%%
+%% The reviewer-response map is NOT in this document. It lives in the four
+%% per-reviewer letters wwwreviews/author_response_{EEEn,bXTg,dTak,Vm2q}.md,
+%% which cite this paper's section numbers. Renumbering a section here breaks
+%% those citations: re-run wwwreviews/code/section_numbers.py --check.
+%%
+%% LENGTH BUDGET. Body (Sections 1-9) is written to fit 8 pages. Every
+%% number, table and figure of the longer draft is retained; what was cut is
+%% prose. Only eight floats stay in the body -- the ones an argument turns on
+%% -- and the remaining 28 are in Appendices D-G, each still cited from the
+%% section that uses it. Moving a float back into the body costs roughly a
+%% third of a page, so do it by swapping, not adding.
+%% ---------------------------------------------------------------------
+
+%% WWW 2027 research track specifies this exact option list for submission:
+%%   anonymous -- suppresses the author block and prints "Anonymous Author(s)"
+%%   review    -- adds line numbers for reviewers to cite
+%% Both come OFF for camera-ready: \documentclass[sigconf]{acmart}.
+\documentclass[sigconf, anonymous, review]{acmart}
+
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+
+%% Long \texttt{} identifiers and hyphenated compounds are single
+%% unbreakable words by default and run past the column. Let TeX break
+%% them, and relax spacing only on lines it otherwise cannot set.
+\usepackage[htt]{hyphenat}
+\hyphenation{Web-LLM-Assist robots-txt use-messages hs-scripts
+  Hub-Spot Tran-co gener-a-tive dis-clo-sure fin-ger-print
+  de-ploy-ment pre-va-lence}
+\setlength{\emergencystretch}{1.5em}
+
+%% Float placement. Most floats live in the appendix and use [H] (exact
+%% placement, float.sty, loaded by acmart), because queueing that many
+%% through LaTeX's deferral list overflows it -- silently, dropping whole
+%% tables and leaving their references undefined on every run. The body
+%% floats below still use normal placement; these counters just let a body
+%% page carry more than two of them.
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\dbltopfraction}{0.9}
+
+\settopmatter{printacmref=false}
+\pagestyle{plain}
+
+%% Venue/year footer on page 1. \setcopyright{none} makes acmart print the
+%% short conference line and the year only, instead of the full
+%% rights-and-permissions paragraph, which is what a review copy should
+%% carry. Do NOT re-add \renewcommand\footnotetextcopyrightpermission[1]{}:
+%% that suppresses this block entirely and leaves the footer blank.
+%%
+%% For camera-ready, replace \setcopyright{none} with the value from the ACM
+%% rights-confirmation email (e.g. acmlicensed), restore \acmISBN and \acmDOI,
+%% and re-enable the ACM reference block with printacmref=true.
+\copyrightyear{2027}
+\acmYear{2027}
+\setcopyright{none}
+\acmConference[WWW '27]{Proceedings of the ACM Web Conference 2027}{May
+  10--14, 2027}{Dublin, Ireland}
+\acmBooktitle{Proceedings of the ACM Web Conference 2027 (WWW '27), May
+  10--14, 2027, Dublin, Ireland}
+%% Emptying these three suppresses the placeholder
+%% "ACM ISBN 978-x-xxxx-xxxx-x/YY/MM...$15.00" line, leaving the bare year
+%% under the conference line. Restore real values at camera-ready.
+\acmISBN{}
+\acmPrice{}
+\acmDOI{}
+
+\begin{document}
+
+\title{WebLLMAssist: A Passive, Evidence-Grounded Measurement of
+Chat-Widget Prevalence and Generative-AI Disclosure on the Web}
+
+%% Double-blind submission: the author block is withheld. The anonymous
+%% class option makes acmart typeset "Anonymous Author(s)" together with the
+%% submission ID below, so no \author commands belong here until camera-ready.
+\acmSubmissionID{9470}
+
+\begin{abstract}
+Websites increasingly advertise generative, LLM-backed chat assistants, but
+a page cannot be asked what is behind its chat box. We report a passive,
+robots-respecting measurement of what can be observed from outside. Across a
+popularity-stratified sample of 10,500 Tranco top-100k domains (10,305
+attempted, 4,806 fetched), a DOM-and-hostname detector fires on 17.5\% of
+fetched landing pages (839/4,806, 95\% CI 16.5--18.5\%), with no monotone
+association with popularity (OR 0.90 per decade of rank, 95\% CI
+0.77--1.06). We are deliberate about what that number is: the detector is
+not validated against human labels, only 33.1\% of detections carry a vendor
+fingerprint, and 54.2\% of the frame never reached the denominator, so we
+report an observed detector-positive rate, not chat-widget or generative-AI
+prevalence. Three findings survive that scoping. First, 263 of 300 audited
+\texttt{robots.txt} skips (87.7\%) are a 403 that Python's standard parser
+maps to a blanket disallow --- a library default stricter than RFC~9309, not
+a publisher opt-out --- so crawler-policy implementation, not publisher
+intent, controls a third of our coverage; under a conformant policy frame
+coverage would rise from 45.8\% to 74.6\%. Second, vendor identity has
+stopped discriminating: all 20 fingerprinted vendors claim at least generic
+generative-AI capability and 11 name a model family. Third, and against our
+own earlier reading, only 44 of 143 HubSpot attributions carry a
+chat-specific hostname, which halves the Level-A count. Whether a generative
+assistant is deployed remains unknown for every site, and we report that as
+a measured result: 98.1\% of fetched pages carry no site-level signal.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10002951.10003260</concept_id>
+  <concept_desc>Information systems~Web applications</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Information systems~Web applications}
+
+\keywords{Web Measurement, Chat Widgets, Generative AI Disclosure,
+AI-Washing, Web Crawling, Third-Party Fingerprinting}
+
+\maketitle
+
+%% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Two customer-service platforms both say ``AI agent''. One ships a large
+language model; the other ships a decision tree with new copy on the pricing
+page. A buyer cannot tell which from the outside, and neither can a
+regulator checking a disclosure rule nor a researcher sampling ``sites
+running generative assistants''. We measure that gap: what is
+\emph{claimed} about conversational AI on the web against what can be
+\emph{observed}. The stakes are not hypothetical --- deceptive denial of AI
+use draws harsher moral judgment than deceptive
+boasting~\cite{nyilasy2025aiwashing}, audits of startup marketing find
+unsubstantiated capability claims at scale~\cite{pranav2026auditing}, and
+third-party AI chat plugins on more than ten thousand sites fail to isolate
+untrusted content~\cite{kaya2026prompt} --- and each question needs a prior
+answer to ``which sites run one of these, and how would you know?''
+
+A widget cannot be asked what is behind it without interacting with it,
+which a passive study must not do; a crawler sees a script tag, an iframe
+and some DOM attributes. Three things are then routinely collapsed into one:
+whether a chat-shaped UI is present, what the vendor says about its own
+product, and whether this deployment runs a generative model. We build a
+detector for the first, a registry for the second, and no instrument at all
+for the third. Prior work supplies the pieces but not the gap
+(Section~\ref{sec:positioning}).
+
+We draw 1,050 domains per popularity decile from the Tranco top-100k,
+respect \texttt{robots.txt}, fetch one landing page per domain with a
+headless browser, send no message into any widget, and record hostname and
+DOM evidence. The detector fires on 17.5\% of the 4,806 pages fetched. Two
+thirds of those detections come from generic DOM selectors of unmeasured
+precision, 54.2\% of the frame never reached the denominator, and
+site-level deployment is unknown for all 10,500 domains. We define the
+estimands (Section~\ref{sec:estimands}) before any number, because an
+earlier version moved between them and three reviewers reasonably read the
+headline as a claim about generative-AI adoption. It is not one.
+
+%% No subsection here: Section 1 runs straight through. The label stays so
+%% the reviewer responses can cite it; with no sectioning command between
+%% here and \section{Introduction} it resolves to 1.
+\label{sec:rqs}
+\noindent\textbf{RQ1 (detection validity).} Does a passive hostname-and-DOM
+detector of the kind routinely used in web censuses support claims about
+chat-widget prevalence, and what does it cost to find out?
+\textbf{RQ2 (prevalence).} How often does such a detector fire on a
+popularity-stratified top-100k sample, and does the rate vary with
+popularity?
+\textbf{RQ3 (disclosure--deployment gap).} Having detected a widget, can
+vendor-level disclosure tell us whether the site runs a generative
+assistant?
+
+A fourth analysis is \emph{not} a research question, and the submitted
+version was wrong to present it as one: while auditing the
+\texttt{robots.txt} exclusion we found a defect in this paper's own earlier
+audit, and the corrected audit became the submitted ``RQ3''. Nothing here was
+preregistered, so we report it as \textbf{R1, a post-hoc robustness
+analysis}: is the 32.5\% skip rate publisher opt-out, or an artifact of how
+our robots client handles non-200 responses?
+
+\noindent\textbf{Contributions.} Six became four, each tied to the section
+evaluating it. (1)~A measurement-bias result: a scrupulously
+robots-respecting crawler can have a third of its coverage decided by a
+standard-library default stricter than RFC~9309, and we release a portable
+benchmark for measuring that exposure (Section~\ref{sec:policybias}).
+(2)~A disclosure-saturation result: vendor-level AI disclosure is
+near-universal and no longer discriminates between deployments, which makes
+vendor registries structurally unable to answer the disclosure-gap question
+(Sections~\ref{sec:vendordetail}, \ref{sec:disclosuregap}).
+(3)~A three-axis evidence schema separating detection, vendor disclosure and
+site deployment, with the measured statement of what a landing-page crawl
+cannot establish (Sections~\ref{sec:schema}, \ref{sec:estimands},
+\ref{sec:sensitivity}, \ref{sec:disclosuregap}).
+(4)~The artifact: crawler, rule registry with per-page firing records,
+32-vendor disclosure registry, and a suite regenerating every number here
+from the raw records (Appendix~\ref{app:rules}).
+
+\noindent Two claims are withdrawn. We called
+Waheed et al.~\cite{waheed2022empirical} the only prior crawl-based chatbot
+census, but Kaya et al.~\cite{kaya2026prompt} enumerate AI chat plugins
+across more than ten thousand sites; and we claimed scale, where at 4,806
+fetched pages this is the smallest corpus in Table~\ref{tab:relatedcmp}. We
+also no longer call the vendor registry independently researched: one author
+assigned all 32 levels, with no second coder and no agreement statistic.
+
+%% =====================================================================
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Measurement, Chatbots, and AI Claims}
+We build on web-scale script/DOM-signature measurement: OpenWPM tracking
+across one million sites~\cite{englehardt2016online}, vulnerable JavaScript
+libraries~\cite{lauinger2017thou}, third-party inclusion beyond landing
+pages~\cite{urban2020beyond}, dark patterns~\cite{mathur2019darkpatterns},
+privacy policies~\cite{amos2021privacypolicies},
+reproducibility~\cite{demir2022reproducibility},
+centralization~\cite{kumar2023thirdparty},
+accessibility~\cite{martins2024accessibility} and cookie
+banners~\cite{dimova2026cookiebanners}, over the same
+manipulation-resistant ranking~\cite{lepochat2019tranco}. Most closely
+related, Bhardwaj and Sastry~\cite{bhardwaj2026passkey} census passkey
+support across the Tranco top-100K with 43 DOM/API/script heuristics, at
+11.3\% adoption. On chatbots, Waheed et al.~\cite{waheed2022empirical}
+found chatbots on 1.59\% of the Alexa top-1M without classifying generative
+capability, Kaya et al.~\cite{kaya2026prompt} enumerate AI chat plugins on
+over 10,000 sites, and sector studies examine disclosure in
+e-commerce~\cite{cheng2022disclosure} and local
+government~\cite{senadheera2025localgov}.
+
+On claims, prior work taxonomises capability
+inflation~\cite{elhajjar2025aiwashing}, flags roughly a third of 100
+startups for overstatement~\cite{pranav2026auditing}, and finds deceptive
+\emph{denial} of AI use draws harsher judgment than deceptive
+boasting~\cite{nyilasy2025aiwashing} --- inverting the intuition our framing
+had assumed. Documentation frameworks~\cite{pushkarna2022datacards},
+model-card analysis~\cite{liang2024modelcards}, the EU AI
+Act~\cite{veale2021euaiact}, critiques of disclosure
+adequacy~\cite{gyevnar2023transparencygap}, companion-app
+audits~\cite{rauh2026companionapps} and web-agent
+benchmarks~\cite{zhou2023webarena,deng2023mind2web,koh2024visualwebarena,he2024webvoyager}
+with their inflating construction flaws~\cite{xue2025illusion} all motivate
+treating a claim as distinct from a capability.
+
+\subsection{What This Study Adds, and Where It Falls Short}
+\label{sec:positioning}
+
+Table~\ref{tab:relatedcmp} (Appendix~\ref{app:relatedcmp}) places this work
+against the closest prior study on each axis; the two columns we lose on are
+detector validation and site-level evidence. Bhardwaj and
+Sastry~\cite{bhardwaj2026passkey} census the same frame in the same year for
+a comparably binary feature, with 43 heuristics refined on a 1,500-site
+development set, and find adoption rising strongly with popularity. We used
+eight hand-written CSS selectors and twenty hostnames with no development
+set, and found no gradient. We therefore no longer present our flat gradient
+as a finding about the web: it is at least as plausibly a property of a
+detector too coarse to resolve one, and distinguishing the two needs
+validation, not more domains.
+
+What the comparison leaves standing is sharper. Kim et
+al.~\cite{kim2025robotstxt} ask whether scrapers \emph{obey}
+\texttt{robots.txt}; we show that a scraper obeying it scrupulously can
+still have a third of its coverage decided by a standard-library default
+stricter than the protocol requires (Section~\ref{sec:policybias}). And
+where prior work audits firms' claims~\cite{pranav2026auditing} or how
+consumers judge them~\cite{nyilasy2025aiwashing}, we report what disclosure
+saturation does to a measurement instrument.
+%% =====================================================================
+\section{Background and Problem Setup}
+\label{sec:background}
+
+\subsection{Three axes, kept apart}
+\label{sec:schema}
+
+A measurement of ``AI chatbot prevalence'' conflates three independent facts
+if they are not made explicit, and the submitted version recorded two of
+them in one letter namespace: row-level \texttt{evidence\_level} took
+\textsf{D}/\textsf{E}/\textsf{F} for which branch fired while vendor-level
+\texttt{evidence\_level} took \textsf{A}--\textsf{G} for what the vendor
+discloses, so \textsf{D} meant both ``a vendor hostname matched'' and ``the
+vendor is non-committal'' and \textsf{F} both ``no signal'' and ``the vendor
+claims no AI''. \textsf{E} existed only in the row namespace, which is why
+the submitted Section~7's ``Level E'' has no definition --- a reviewer was
+right to flag it.
+
+Three orthogonal fields replace it (codebook: Appendix~\ref{app:codebook}).
+\textsf{detection\_evidence} records what the detector observed:
+\texttt{vendor\_fingerprint} (278 pages), \texttt{generic\_dom\_only} (561),
+\texttt{none} (3,967), \texttt{not\_observed} (5,694 never scanned).
+\textsf{vendor\_disclosure} records what the attributed vendor discloses
+\emph{about itself} and nothing about the site.
+\textsf{deployment\_evidence} records what we know about \emph{this site's}
+deployment: \texttt{unknown} for all 10,500 rows. A value on one axis never
+licenses a value on another; a vendor's disclosure is never propagated to a
+site, and a non-detection is never an observed absence.
+
+\subsection{What we estimate, and what we do not}
+\label{sec:estimands}
+
+Three reviewers read our headline as a statement about generative-AI
+adoption. The fault is ours: the submitted paper moved between four
+quantities without naming them. We name them and use the names throughout.
+
+\noindent\textbf{E1, observed detector-positive prevalence}, is the share of
+\emph{successfully fetched landing pages} on which at least one rule fired:
+839/4,806 $=$ 17.5\% (bootstrap 95\% CI 16.5--18.5\%). It is the only
+quantity we measure directly, and it is neither chat-widget prevalence (the
+detector has no human-validated precision or recall) nor a population
+estimate (54.2\% of the frame was never fetched, and not at random).
+\textbf{E2, the vendor-fingerprint-only rate}, is 278/4,806 $=$ 5.78\%: a
+narrower detector, \emph{not} a validated lower bound on E1's target, since
+it carries its own false positives (Section~\ref{sec:hubspot}) and is blind
+to self-hosted assistants. \textbf{E3, the generic-DOM-only rate}, is
+561/4,806 $=$ 11.67\%, or 66.9\% of detections; on fixtures this branch also
+fires on ``Help'' links, knowledge-base search inputs and element ids merely
+containing \texttt{chat}, and its precision on real pages is unmeasured.
+\textbf{E4, the robots-correction projection}, is $\approx$16.2\%
+(14.6--17.9\%) --- a projection, not an observation, applying a 300-domain
+sample's rates to all 3,412 robots-skipped domains, with an interval
+containing E1.
+
+\noindent\textbf{Population and window.} A Tranco top-100,000 snapshot of
+2026-10-14, reduced to 93,761 eligible domains by two name-based regexes
+(Appendix~\ref{app:rules}), from which 1,050 domains per decile were drawn
+in two passes (seed 1337, $n{=}3{,}000$, crawled 2026-10-14/15; seed 4242,
+$n{=}7{,}500$, crawled 2026-10-18/19). The unit is one landing page per
+registrable domain; we claim nothing about deeper pages, domains outside the
+top-100k, or the domains the regexes removed. Site-level deployment is
+\texttt{unknown} for all 10,500, so no count here should be read as sites
+running generative AI.
+
+%% =====================================================================
+\section{Method}
+\label{sec:method}
+
+Figure~\ref{fig:overview} is the submitted version's pipeline overview,
+moved here from the appendix at reviewers' request. Where a sampled domain
+\emph{leaves} that pipeline is tabulated rather than drawn: the three exit
+routes are the \texttt{robots.txt}, error and no-outcome rows of
+Table~\ref{tab:prevalence}, together 5,694 of 10,500 (54.2\%), and the
+three evidence axes they feed are Table~\ref{tab:schemav2}.
+
+\begin{figure*}[t]
+\centering
+\IfFileExists{webllmassist.png}{%
+  \includegraphics[width=0.95\linewidth]{webllmassist.png}}{%
+  \fbox{\parbox[c][38mm][c]{0.95\linewidth}{\centering\itshape
+    Pipeline overview figure --- upload \texttt{webllmassist.png}
+    alongside this source to render it.}}}
+\caption{Overview of the WebLLMAssist measurement pipeline. We sample
+10,500 Tranco-ranked domains across ten popularity deciles, passively crawl
+10,305 attempted domains, and detect chat widgets using vendor fingerprints
+and generic DOM heuristics. Detected vendors are assessed through a
+public-disclosure evidence hierarchy to distinguish generative-AI claims
+from technical deployment signals. The pipeline analyzes crawl outcomes,
+widget prevalence, vendor distributions, and popularity effects,
+incorporating bootstrap confidence intervals and sensitivity analyses.}
+\label{fig:overview}
+\end{figure*}
+
+\subsection{Domain Sampling}
+\label{sec:domainsampling}
+
+We sample uniformly within each of ten rank deciles of a Tranco top-100,000
+snapshot, using a recorded seed, after excluding infrastructure/CDN/DNS
+domains and filtering adult/gambling/piracy content. Both filters are
+unanchored substring regexes over the registrable domain, and we now report
+their effect rather than calling them best-effort: 6,239 of 100,000 domains
+removed (3,570 infrastructure, 2,651 content, 18 both), leaving 93,761
+eligible.
+
+Three disclosures the submitted version did not make. The exclusion is not
+neutral: at least 97 removals are indefensible from the name alone, and one
+pattern is systematic --- \texttt{nic.}, intended for registry and DNS
+hosts, matches inside \texttt{clinic.<tld>}, so every \texttt{*clinic.*}
+domain in the top-100k (Mayo Clinic, Cleveland Clinic and 14 others) was
+removed before any crawl, under-representing healthcare by construction
+(Section~\ref{sec:sector}). Neither sampler logs its per-domain decisions,
+so while the rule that ran is known exactly (Appendix~\ref{app:rules}), its
+edit history is not. And the Tranco list identifier was not recorded: the
+submitted version said it appears in the released artifact, and it does not.
+Our stored list ranks \texttt{gtld-servers.net} second where every standard
+list ranks it in the thirties, so it was custom-configured and is not
+reproducible from the citation --- an open reproducibility defect.
+
+\subsection{Passive Widget Detection}
+\label{sec:widgetdetection}
+
+Following Internet-measurement
+ethics~\cite{kenneally2012menlo,partridge2016ethics}, we use passive,
+rate-limited Playwright/Chromium crawling, visiting only public landing
+pages and sending no message into any widget. Detection matches extracted
+\texttt{<script src>} and \texttt{<iframe src>} hostnames against 20
+commercial vendor fingerprints, falling back to generic DOM heuristics (ARIA
+labels, chat-related IDs/classes); every rule carries an identifier and the
+per-page records say which fired (Appendix~\ref{app:rules}).
+
+Three detector defects are reported rather than silently corrected, because
+fixing them would change the numbers this paper reports.
+\textbf{Order-dependent attribution}: the vendor loop iterates a \emph{set}
+and breaks on first match, so a two-vendor page is attributed by iteration
+order --- 10 pages, not reproducible across interpreter runs.
+\textbf{Host-list truncation}: stored lists cap at 25 entries; 171 pages hit
+the cap and on 8 the attribution cannot be re-derived.
+\textbf{Unanchored matching}: fingerprints are substring tests, though all
+three matches here are benign regional variants of the vendor's own
+infrastructure, so this is a latent risk rather than an observed
+misattribution. A fourth item is a logging gap with the same consequence:
+\texttt{detect()} records only \emph{that} a generic selector matched and no
+DOM was retained, so for all 561 generic-only positives the firing rule is
+unrecoverable.
+
+\subsection{Robots Handling, and What a Skip Means}
+\label{sec:robotsmethod}
+
+Our crawl classified 3,412/10,500 domains (32.5\%) as disallowed; auditing
+that exclusion is Section~\ref{sec:policybias}, the mechanism belongs here.
+Table~\ref{tab:robotssemantics} reports what
+\texttt{skipped\_robots\_disallow} encodes, verified by running the crawl's
+own code path against a local server rather than read off documentation.
+Three mechanisms produce one recorded status and only the first is a
+publisher opt-out. A 200 with a matching \texttt{Disallow} rule is a genuine
+exclusion. A 401 or 403 sets \texttt{disallow\_all} regardless of file
+content --- stricter than RFC~9309~\S2.3.1.3, which places 4xx in the class
+a crawler \emph{may} fetch. A 5xx sets neither flag and never sets
+\texttt{last\_checked}, so \texttt{can\_fetch()} fails closed via its
+guard; that is conformant with \S2.3.1.4, so we withdraw the submitted
+version's description of it as a second conflation and its attribution of
+the behaviour to \texttt{disallow\_all}.
+
+\begin{table}[t]
+\centering
+\caption{What \texttt{skipped\_robots\_disallow} encodes, verified against
+the crawl's own code path. Three mechanisms produce one recorded status and
+only the first is publisher intent. 429 and 404 are \emph{fetched}, and the
+5xx path runs through \texttt{can\_fetch()}'s \texttt{last\_checked} guard,
+not \texttt{disallow\_all}.}
+\label{tab:robotssemantics}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\texttt{robots.txt} & Decision & Opt-out? & vs.\ RFC~9309 \\
+\midrule
+200 $+$ blocking rule & SKIP & yes, genuine & conformant \\
+200 $+$ permissive & FETCH & n/a & conformant \\
+401 / 403 & SKIP & no, access control & stricter (4xx: MAY fetch) \\
+404 / 410 / 418 & FETCH & n/a & conformant \\
+429 & FETCH & no, rate limit & conformant but impolite \\
+5xx & SKIP & no, server fault & conformant (MUST disallow) \\
+302 $\rightarrow$ 200 & FETCH & n/a & conformant \\
+DNS / TLS / timeout & ALLOW (default) & no, unreachable & more permissive \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A compliance defect found during this revision must also be disclosed.
+\texttt{urllib.robotparser} reduces a User-Agent to the token before the
+first \texttt{/}; ours is \texttt{Mozilla/5.0 (compatible;
+ANON-SafetyResearchBot/0.1; \ldots)}, so the token matched was the
+literal string \texttt{mozilla}. A publisher writing a group naming the bot
+we advertise --- which the contact address in that string invites --- was
+silently ignored, while a group naming \texttt{Mozilla} applied. The crawl
+honoured wildcard groups correctly and was structurally incapable of
+honouring a named one. It is not quantifiable on the original corpus, since
+robots bodies were never stored; on the 300-domain recovery cohort
+(Section~\ref{sec:recovery}), which used a corrected client, 179 domains
+served a parseable file and none named our crawler.
+
+\subsection{Vendor-Level Evidence Collection}
+\label{sec:vendorevidence}
+
+For each of the original 20 vendors we examine public product pages,
+documentation, help centers and press releases using the hierarchy of
+Section~\ref{sec:schema}, establishing whether generative capability is
+\emph{publicly claimed}, not whether any embedded widget runs a generative
+model. One correction: the registry was researched once, by a single author,
+in October 2026, with no second coder, no agreement statistic and no
+codebook --- ``independently researched'' meant independent \emph{of the
+sample's detections}, not independently coded --- and 31 of 32 records carry
+no date. Every record does carry a source URL and a quoted snippet, so a
+second coder can adjudicate the same material; that re-annotation is
+outstanding.
+
+%% =====================================================================
+\section{Experimental Setup}
+\label{sec:expsetup}
+
+We sampled 10,500 domains across ten deciles (1,050 each), combining a
+3,000-domain pilot with a disjoint 7,500-domain extension. An initial
+Chromium hang stalled crawling for about nine hours; we hardened the crawler
+with per-domain append-and-flush writes, an independent watchdog, and
+\texttt{domcontentloaded} instead of full-page \texttt{load} waits. During
+the extension, two concurrent crawler processes duplicated 928 domains over
+roughly two hours; we deduplicate preferring \texttt{ok} outcomes, 903 of
+928 duplicates agree on fetch status and 901 also on detection, and the
+policy moves the headline by under 0.3 points
+(Appendix~\ref{app:runintegrity}). A duplicate-inflated termination check
+then declared completion while 195 unique domains had never been dequeued;
+because the manifest is decile-sorted these are exactly its last 195 rows,
+so the truncation is perfectly confounded with decile~10, also the
+lowest-prevalence stratum (recovery: Section~\ref{sec:recovery}).
+
+The submitted version called the crawl environment unrecorded. It is
+determinable: Playwright 1.64.0 and Chromium build 1248 (version
+156.0.8078.4) were installed on 2026-10-14, both crawls completed after that
+date, and no later build exists on the machine --- closing an attribution
+gap between the two October cohorts, though not against later re-fetches.
+
+%% =====================================================================
+\section{Results}
+\label{sec:results}
+
+The detector fires on 839 of 4,806 successfully fetched landing pages ---
+estimand E1, 17.5\% (95\% CI 16.5--18.5\%). Table~\ref{tab:prevalence} gives
+the cohort flow. Of the 13 vendors detected, HubSpot alone supplies 143 of
+839 detections, which is why Section~\ref{sec:hubspot} examines it.
+
+\begin{table}[t]
+\centering
+\caption{Cohort flow and the headline rate. The four fetch outcomes are
+given before the detector rows, because 54.2\% of the frame never reached
+the denominator. The Level~A/C rows of the submitted version have moved to
+Table~\ref{tab:evidencesplit}: they count \emph{vendors} attributed to
+pages, not sites running generative AI.}
+\label{tab:prevalence}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & $N$ & \% / 95\% CI \\
+\midrule
+Candidate domains & 10,500 & -- \\
+Fetched successfully & 4,806 & 45.8\% \\
+Skipped (robots.txt) & 3,412 & 32.5\% \\
+Errored (DNS/timeout/crash) & 2,087 & 19.9\% \\
+No recorded outcome\textsuperscript{*} & 195 & 1.9\% \\
+\midrule
+Detector positive, of fetched (E1) & 839 & 17.5 [16.5, 18.5] \\
+\quad vendor fingerprint (E2) & 278 & 5.8 [5.1, 6.4] \\
+\quad generic DOM only (E3) & 561 & 11.7 [10.8, 12.6] \\
+Predicted negative & 3,967 & 82.5 \\
+\midrule
+\multicolumn{3}{p{0.92\linewidth}}{\footnotesize\textsuperscript{*}A
+termination check counted duplicated output lines as progress and stopped
+195 unique domains short. All 195 fall in decile~10. All have since been
+attempted (Section~\ref{sec:recovery}).} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Crawl Coverage and Missingness}
+\label{sec:denominators}
+
+The 17.5\% rests on a denominator only 45.8\% of the frame reached. Fetch
+success is broadly stable across deciles (36.8--50.4\%), but its
+\emph{composition} is not: robots-skips rise from 28.5\% of decile~1 to
+40.3\% of decile~9 while errors fall, so the reason a domain is missing
+shifts systematically with popularity even though the rate of being missing
+does not. Table~\ref{tab:fetchxdecile} gives the full cross-tab. Of 2,087 errors, generic DNS/TLS/connection failures
+account for 1,570 (75.2\%), spread evenly across strata; the 105
+browser-target crashes are the one exception and fall entirely in decile~2,
+a contiguous crawler failure rather than a property of those domains
+(Table~\ref{tab:errortypes}).
+Appendix~\ref{app:sampling} confirms the strata are contiguous and
+equal-sized, so the flat prevalence pattern is not a stratification artifact.
+
+\subsection{Which signal carries the estimate}
+\label{sec:whichsignal}
+
+Only 278 of 839 detections (33.1\%) carry a vendor fingerprint, and that
+share swings between 15.6\% (decile~1) and 43.8\% (decile~2) --- a wider
+relative spread than the prevalence estimate itself
+(Table~\ref{tab:detmethod}). The headline
+rests mostly on the weaker signal, and any decile-to-decile reading assumes
+the DOM heuristic behaves comparably across strata, which we can check only
+indirectly. On hand-built fixtures run through the shipped detector in a
+real browser, four of ten clear negatives are false positives, every one
+from the generic branch: a ``Help'' link, a knowledge-base search input, a
+WhatsApp deep link, and an element whose id merely contains \texttt{chat}.
+Fixtures are not the web; they give the \emph{shape} of the failures, not a
+precision figure. A human-labelled evaluation is the prerequisite for that
+figure and our most important piece of future work
+(Section~\ref{sec:outstanding}).
+
+\subsection{Are the HubSpot detections chat detections?}
+\label{sec:hubspot}
+
+Largely not, and a reviewer was right to ask. HubSpot supplies 143 of our
+278 vendor-fingerprint detections, so what is true of it is substantially
+true of that branch. By which hostname fired: 58 pages matched the bare
+\texttt{hubspot.com} fingerprint alone (\texttt{js.}/\texttt{app.}), which
+serves forms, CTAs, web-interactives and the app UI with no chat-specific
+meaning; 44 carry \texttt{js.usemessages.com}, the Conversations embed and
+the one host named for the chat product; 94 in total (66\%) carry only a
+platform or tracking hostname; and on 5 the firing host was dropped by the
+25-host cap. The tracking host \texttt{js.hs-scripts.com} cannot close the
+gap: HubSpot's documentation states the chat widget ``is not included
+automatically'' and lists live chat as a feature that merely \emph{depends
+on} the tracking code --- necessary, not sufficient.
+
+We therefore tier every fingerprint as chat-specific or platform-general
+(Appendix~\ref{app:rules}) and re-run a strict pass
+(Table~\ref{tab:strictfp}). The consequence runs past the headline: Level~A
+attributions fall from 224 to 117 while Level~C is unchanged, because
+HubSpot is a Level~A vendor and supplies nearly all the loss. The
+disclosure-level mix we reported is substantially an artifact of one
+vendor's marketing tag --- the clearest illustration of why our claims now
+stop at detector output.
+
+\begin{table}[t]
+\centering
+\caption{Strict versus loose fingerprinting. The strict pass requires a
+chat-specific hostname. It is an alternative detector configuration, not a
+correction: neither pass has been validated against human labels. It can
+only \emph{subtract} --- the detector discarded the generic-DOM result
+whenever a vendor matched, so a demoted page cannot be rescued and the
+strict combined figure is a lower bound.}
+\label{tab:strictfp}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Detector configuration & $k$ & \% of 4,806 & 95\% CI \\
+\midrule
+Vendor branch, loose (as submitted) & 278 & 5.78 & [5.1, 6.4] \\
+Vendor branch, strict & 171 & 3.56 & [3.1, 4.1] \\
+\addlinespace[2pt]
+Combined, loose (the headline, E1) & 839 & 17.46 & [16.4, 18.6] \\
+Combined, strict & 732 & 15.23 & [14.2, 16.3] \\
+\addlinespace[2pt]
+HubSpot attributions, loose & 143 & 2.98 & -- \\
+HubSpot attributions, strict & 44 & 0.92 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The \texttt{bzrcdn.openai.com} host, resolved}
+\label{sec:hostname}
+
+Two reviewers asked what this host is. The submitted version reported it on
+121 of 4,806 fetched domains and declined to classify it; the stored records
+are in fact sufficient.
+
+It appears as a \texttt{<script src>} on all 121 pages and as an iframe
+source on none, where chat widgets in this corpus are overwhelmingly
+iframe-delivered. Its rate is stable across the two independent crawls
+(2.63\% and 2.47\%, four days apart) and its hits span both runs, so it is
+neither a transient nor a collection artifact. Its company settles the
+class: of the fifteen hosts with the highest co-occurrence lift, all fifteen
+are advertising or conversion-tracking pixels (Spotify, Mountain, Reddit,
+Bing UET, TikTok, Twitter, LinkedIn Insight, Pinterest, Criteo, ZoomInfo,
+Microsoft Clarity) and none is a chat vendor; its co-occurrence profile has
+cosine similarity 0.881 to ad/analytics hosts against 0.674 to chat-vendor
+hosts.
+
+The figure that looked alarming --- these pages detect a widget 48.8\% of
+the time against a 17.5\% base rate --- is confounding. They run 5.9 ad
+pixels on average against 1.5 across all fetched pages, and the detection
+odds ratio collapses from 4.76 (95\% CI 3.31--6.86) on the host indicator
+alone to 1.14 (0.75--1.72) once ad-pixel count and third-party host count
+are controlled. Sites that buy a lot of advertising run many pixels
+\emph{and} buy chat widgets; the host is a passenger. We classify it as an
+unrelated advertising/conversion-tracking resource and withdraw the
+suggestion that it might be an undetected assistant. We do \emph{not} claim
+to know what OpenAI uses it for: that needs the request-initiator chain from
+a fresh fetch. Excluding it changes the headline by at most 0.8 points
+(Table~\ref{tab:sensitivity}). Table~\ref{tab:tophosts} gives the corpus-wide
+host ranking, where the first chat-vendor hostname places fifteenth: raw
+frequency cannot stand in for a curated fingerprint.
+
+\subsection{Recovering the domains the crawler never reached}
+\label{sec:recovery}
+
+Reviewers asked why 195 sampled domains had no recorded outcome and why the
+105 lost to the crash burst were never retried. We have now attempted all
+300, as a separate dated cohort rather than folded into the October
+snapshot. Of the 300, 197 were fetched (65.7\%); the rest stay
+\texttt{not\_observed} with a recorded reason (80 unreachable, 9 explicit
+\texttt{Disallow}, 8 access-denied, 3 5xx, 3 page errors) and are negatives
+in no table. The pass used the corrected \texttt{robots.txt} client of
+Section~\ref{sec:robotsmethod}, so its exclusions are not one-for-one
+comparable with October's; detection is byte-identical, the same
+\texttt{detect()} function imported rather than reimplemented.
+
+The detector fired on 44 of 197 recovered pages (22.3\%, 95\% CI
+16.8--27.9\%), which must \emph{not} be set against the pooled 17.5\%: this
+cohort is the decile-10 truncation tail plus the decile-2 crash burst, a
+different stratum mix. Decile to decile the intervals overlap in both strata
+(decile~2: 16.8\% [13.6, 20.2] against 26.9\% [16.4, 37.3]; decile~10:
+15.5\% [12.2, 19.2] against 20.0\% [13.8, 26.9]), and we read no difference
+either way --- the cohorts are two months and one browser build apart, and
+this one is small.
+
+What the recovery establishes is coverage. All 10,500 sampled domains now
+have a documented outcome, retiring the ``no recorded outcome'' row of
+Table~\ref{tab:prevalence}, and fetch coverage rises from 45.8\% to 47.7\%
+where it was needed: decile~10 from 36.8\% to 49.1\%, decile~2 from 41.4\%
+to 47.8\%. The stratum whose truncation was perfectly confounded with its
+being the lowest-prevalence one is no longer incompletely sampled by
+construction.
+
+\subsection{Sensitivity}
+\label{sec:sensitivity}
+
+Table~\ref{tab:sensitivity} reports every rate the stored records support,
+each with its own numerator and denominator. The robustness rows are
+sensitivity analyses --- none is offered as a better estimate than the
+baseline and we do not select among them --- and the headline is stable to
+within 0.6 points across all of them. The two bound rows are the only honest
+statement about the full frame: without assumptions about the 5,694 domains
+never observed, the frame-level rate lies anywhere in $[7.99, 62.22]\%$,
+which is why we report a complete-case rate and no population estimate.
+
+\begin{table}[t]
+\centering
+\caption{Every rate the stored records support. CIs are percentile bootstrap
+($B{=}2{,}000$, seed~0), matching the submitted tables.}
+\label{tab:sensitivity}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Configuration & $k$ & $n$ & \% [95\% CI] \\
+\midrule
+\textit{Baseline} & & & \\
+Headline detector (E1) & 839 & 4,806 & 17.46 [16.4, 18.6] \\
+\addlinespace[2pt]
+\textit{Detector branch} & & & \\
+Vendor fingerprint only (E2) & 278 & 4,806 & 5.78 [5.1, 6.4] \\
+Generic DOM only (E3) & 561 & 4,806 & 11.67 [10.8, 12.6] \\
+\addlinespace[2pt]
+\textit{Robustness checks} & & & \\
+Excl.\ 27 anomalous-host generic-only & 812 & 4,806 & 16.90 [15.9, 18.0] \\
+Excl.\ all 121 anomalous-host domains & 780 & 4,685 & 16.65 [15.6, 17.7] \\
+$+$ extended 12-vendor rescan & 854 & 4,806 & 17.77 [16.7, 18.9] \\
+Strict fingerprinting (Sec.~\ref{sec:hubspot}) & 732 & 4,806 & 15.23 [14.2, 16.3] \\
+Dedup: last-ok-wins & 837 & 4,806 & 17.42 [16.3, 18.5] \\
+Excl.\ deciles 2 and 10 & 706 & 3,985 & 17.72 [16.6, 18.9] \\
+\addlinespace[2pt]
+\textit{Non-identified bounds} & & & \\
+All non-fetched are negative & 839 & 10,500 & 7.99 \\
+All non-fetched are positive & 6,533 & 10,500 & 62.22 \\
+\addlinespace[2pt]
+\textit{Projection} & & & \\
+Robots-correction (E4) & 1,271 & 7,831 & 16.23 [14.6, 17.9] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Popularity and missingness, as effect sizes}
+\label{sec:missingness}
+
+The submitted version argued ``no popularity effect'' from overlapping
+intervals. A logistic fit of detection on $\log_{10}$(Tranco rank) over the
+4,806 fetched pages gives an odds ratio of 0.902 per decade (95\% CI
+0.769--1.057, $p=0.20$); a quadratic term does not improve fit ($\chi^2_1 =
+0.43$, $p=0.51$) and a linear decile trend is flat (OR 0.983, [0.957,
+1.009]). We read the interval, not the $p$-value: it excludes effects larger
+than roughly 23\% change in odds per decade. That bounds a hidden effect
+rather than showing none exists --- and against a contemporaneous top-100k
+census whose validated 43-heuristic detector \emph{does} find a
+gradient~\cite{bhardwaj2026passkey}, detector resolution stays a live
+explanation. Table~\ref{tab:decile} gives the per-decile rates and
+Figure~\ref{fig:rankwidget} the continuous-rank view; the first two
+log-spaced rank bins differ (5.9\% versus 31.2\%) but are too small to
+establish a trend.
+
+Missingness is not ignorable, and our covariates cannot say how far from
+ignorable. Inverse-probability weighting on rank and cohort moves the
+estimate from 17.457\% to 17.423\% --- 0.034 points --- with a Kish
+effective $n$ of 4,797 against an actual 4,806, and the fetch-success model's
+AUC is 0.52. We report this not because it licenses a population claim but
+because it shows why we cannot make one: the covariates that plausibly drive
+missingness (WAF configuration, CDN vendor, hosting region, security
+posture) are not in our data, so IPW has nothing to reweight and its null is
+uninformative rather than reassuring. For the frame-level rate to be 12.5\%
+rather than 17.5\%, the unobserved domains would need to carry widgets at
+8.3\%, which is entirely plausible; the one direct observation points that
+way, since the corrected robots re-fetch detected at 14.3\%.
+
+\subsection{Vendor detail and registry coverage}
+\label{sec:vendordetail}
+
+Researching all 20 vendors in the dictionary, independently of this sample's
+detections, every one discloses at least Level~C and 11 reach Level~A by
+naming a model family; none registered at D, F or G
+(Table~\ref{tab:vendors}). The claim is scoped to those 20: of the 12 added
+by the post-hoc rescan, Chatra rates Level~F
+(Table~\ref{tab:rescan}). This near-universal result is the paper's second
+substantive finding, and its consequence is uncomfortable for our own
+instrument --- if every vendor claims generative capability, vendor identity
+carries almost no information about an individual deployment, and the
+registry we built to answer the disclosure-gap question cannot answer it.
+The detected mix is also concentrated (HubSpot alone is 143 of 278
+fingerprinted detections, the bottom five together 14) and disclosure
+strength predicts deployment share poorly, Level~A holding HubSpot alongside
+Ada and Salesforce at 2 sites each, so vendor-weighted and site-weighted
+views disagree (Table~\ref{tab:vendorfull}).
+
+Table~\ref{tab:evidencesplit} corrects a denominator error in the submitted
+version, which paired a 32-vendor numerator with the 278-site count from the
+20-vendor dictionary alone: 21 distinct vendors are detected across both,
+not ``13 of 32''. Adding the 12 extended fingerprints reclassifies 15
+previously-negative domains, giving 854/4,806 $=$ 17.77\% ($+0.31$ points)
+--- a sensitivity analysis, not a revised headline, since it measures our
+dictionary's incompleteness and a hostname dictionary of any size stays
+blind to self-hosted assistants.
+
+\begin{table*}[t]
+\centering
+\caption{Disclosure evidence level, reported separately for the three vendor
+sets the submitted version conflated. Only the original 20-vendor dictionary
+ran inside the crawl, so only its column has a site count belonging in the
+prevalence estimate; the extended 12 were matched offline and contributed no
+site to the headline. ``Hits'' for the extended set is hostname-level and
+exceeds its domain count because one vendor can ship many regional
+hostnames.}
+\label{tab:evidencesplit}
+\footnotesize
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Original 20 (in-crawl)} & \multicolumn{3}{c}{Extended 12 (offline rescan)} & \multicolumn{2}{c}{Combined 32} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}
+Level & Meaning & Vend. & Det. & Sites & Vend. & Det. & Hits & Vend. & Det. \\
+\midrule
+A & names a specific model family & 11 & 9 & 224 & 6 & 2 & 4 & 17 & 11 \\
+C & generic ``generative AI''/``AI agent'' & 9 & 4 & 54 & 5 & 5 & 33 & 14 & 9 \\
+F & explicitly rule-based / no AI claim & 0 & 0 & 0 & 1 & 1 & 2 & 1 & 1 \\
+\midrule
+All & -- & 20 & 13 & 278 & 12 & 8 & 39 & 32 & 21 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{The disclosure gap we cannot measure}
+\label{sec:disclosuregap}
+
+Three reviewers asked for site-specific evidence that a detected widget runs
+a generative assistant. We cannot supply it, and the reason is worth stating
+precisely. Our crawler stored per page the script and iframe hostnames, a
+200-character title and the verdict --- no HTML, no rendered text, no
+screenshot, no launcher markup, not even the resource \emph{paths}. The
+product-tier signal a site-level audit would reach for lives in the path
+(\texttt{/conversations-embed.js} against
+\texttt{/web-interactives-embed.js}), and we discarded it at collection
+time. The one site-visible field we kept, the page title, mentions any AI
+term on 92 of 4,806 fetched pages (1.9\%) and chat-specific AI language on
+four, and those mentions are overwhelmingly about the \emph{site's own
+product} --- ``AI Cybersecurity for All Your Cloud'' --- saying nothing about
+the support channel. Reading them as deployment evidence would repeat the
+vendor-for-site substitution this section exists to prevent.
+
+So the honest statement is this. Our vendor axis is fully populated: 278
+pages carry a vendor whose disclosure we researched, and all 20 claim
+generative capability. Our site axis is empty: for 98.1\% of fetched pages
+there is no site-level signal in the record at all. The gap between what
+vendors claim and what sites show is not something we measured and found
+large --- it is something our instrument cannot see. We release the sampling
+design, codebook and collection specification for the audit that would close
+it (Section~\ref{sec:outstanding}), and resist filling the empty axis from
+the full one.
+
+\subsection{Sector: what we can and cannot say}
+\label{sec:sector}
+
+A reviewer asked for sector-specific adoption and user-facing transparency.
+We report sector \emph{coverage} and decline to report sector \emph{adoption
+rates}, for two reasons that are themselves findings.
+
+First, the frame is not sector-neutral: \texttt{nic.} deleted every
+\texttt{*clinic.*} domain before any crawl
+(Section~\ref{sec:domainsampling}), and weighting cannot repair a frame.
+Second, our first automatic sector labeller read the stored page title
+alongside the domain name --- but a page title exists only for a fetched
+page, so having a label and having been fetched were the same event. All
+eight assigned sectors then sat above \texttt{unknown} on fetch rate (8/8, an
+$n$-weighted gap of 40.7 points), which reads as ``some sectors are more
+crawlable'' and is an artifact of the instrument. Labelling from the domain
+name and TLD alone --- available for all 10,500 domains whatever their
+outcome --- removes it (4/8 above, gap 0.4 points) but classifies only 661
+domains (6.3\%), leaving cells of five and ten that support no rate. The
+question therefore needs a validated frame, human-checked labels covering
+unfetched domains, a detector with measured precision, and the site-level
+axis Section~\ref{sec:disclosuregap} shows we lack. We have built the
+instruments for all four and report none of the rates.
+
+%% =====================================================================
+\section{Crawler Policy as a Measurement Instrument}
+\label{sec:policybias}
+
+The exclusion we audited is a property of our client, not of the web, which
+generalises past this paper. Three things are routinely merged in
+web-measurement work, and separating them is most of the finding: the
+\emph{protocol outcome} is what the \texttt{robots.txt} request returned,
+the \emph{collection-policy decision} is what your client did with it ---
+your choice, not the publisher's --- and \emph{publisher intent} is
+observable only when a file was actually parsed, which in our 300-domain
+audit was 21 domains (7.0\%). For the other 279 we have no information about
+intent in either direction, and neither does any study that reads a 403 as
+an opt-out.
+
+Replaying the exact request our crawler issues --- a bare
+\texttt{urllib.request.urlopen} with no custom header, which is what
+\texttt{RobotFileParser.read()} sends --- over a 300-domain random sample of
+the 3,412 skips gives 263 (87.7\%) HTTP 403, 21 (7.0\%) genuine
+\texttt{Disallow} directives, 10 (3.3\%) now permitted, and 6 (2.0\%) 5xx;
+every 401/403-category outcome was a 403, and 7 of the 21 disallows were
+served over plain HTTP (Table~\ref{tab:robotsaudit}). An earlier audit used
+the crawler's declared
+header through a different HTTP library and therefore measured how WAFs
+treat our research agent rather than how the crawl was excluded; it is
+superseded. Re-fetching the 273 judged fetchable, 266 succeeded and 38
+(14.3\%, 95\% CI 10.2--18.4\%) carried a detectable widget --- below, not
+above, the 17.5\% of the originally-fetched population, and 14.5\% within
+the WAF group alone (Table~\ref{tab:recrawl}).
+One domain was re-classified between the replay and the re-fetch 2.5 hours
+later, which is the entire source of the 263/10 versus 262/11 difference
+between two submitted tables; the 273 fetchable, 266 re-fetched and 38
+detections are identical under either stage's categorisation.
+
+\begin{table}[t]
+\centering
+\caption{Four robots policies scored against a portable 14-case benchmark of
+access-result outcomes, and projected onto this study's 3,412 skipped
+domains. Coverage and rate columns are counterfactual projections from the
+300-domain audit, not observations; the single observation is that the 266
+domains we did re-fetch detected at 14.3\%.}
+\label{tab:policycf}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & RFC cases & Frame coverage & Proj.\ rate \\
+\midrule
+\texttt{urllib.robotparser} (as run) & 8/14 & 45.8\% & 17.46\% \\
+RFC 9309 reference & 14/14 & 74.6\% & 16.23\% \\
+Fetch only on a parsed 200 & 9/14 & 46.8\% & 17.39\% \\
+Skip only on explicit \texttt{Disallow} & 10/14 & 75.2\% & 16.22\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:policycf} scores four policies against a benchmark we release
+and projects each onto our frame. Our client agrees with RFC~9309 on 8 of 14
+cases, deviating in \emph{both} directions: stricter on 401/403 and on
+redirect loops, more permissive on network failures, and --- the case we did
+not anticipate --- unable to honour a group naming our own crawler. Had we
+followed RFC~9309 rather than our library's defaults, frame coverage would
+have risen from 45.8\% to 74.6\%.
+
+We keep the conservative 401/403 behaviour rather than ``fixing'' it: a 403
+is a server refusing us, and fetching anyway because the protocol permits it
+is the wrong call for a research crawler. What changes is that we
+\emph{measure and report} the coverage cost instead of recording those
+domains as publisher opt-outs. Four recommendations follow, the first nearly
+free. (1)~Record the \texttt{robots.txt} HTTP \emph{status} beside the
+allow/deny decision; neither \texttt{urllib.robotparser} nor most wrappers
+expose it, and without it a 403 and a \texttt{Disallow: /} are
+indistinguishable in your data forever --- this one change would have made
+our entire R1 analysis unnecessary. (2)~Report exclusions by
+\emph{mechanism}, not as one ``robots-skipped'' count: ours mixed an
+explicit opt-out, an access-control response and a server fault at roughly
+7:88:2. (3)~Pass your crawler's \emph{product token} to the rule matcher,
+not a browser-shaped User-Agent string. (4)~Treat robots-excluded domains as
+unobserved, never as negatives.
+
+%% =====================================================================
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\subsection{Ethical Considerations}
+\label{sec:ethics}
+
+Our identifying, rate-limited crawler visits only public landing pages
+without interacting with widgets or collecting private data. Five
+deviations. Concurrent crawling duplicated 928 domains over roughly two
+hours, violating intended pacing. The post-hoc \texttt{robots.txt} audit
+rechecked 300 skipped domains and fetched 273 permitted pages, and the
+recovery crawl of Section~\ref{sec:recovery} is a second bounded exception
+to the exclusion policy. A duplicate-inflated termination check omitted 195
+domains, since recovered. Most seriously
+(Section~\ref{sec:robotsmethod}), a \texttt{robots.txt} group naming our
+crawler by the name our own User-Agent advertises was silently ignored for
+the entire original crawl: ``\texttt{robots.txt} was respected'' is true for
+wildcard groups and false for named ones, and we correct it here rather than
+leave it standing. Finally, the crawler fetched through HTTP 429 responses;
+the corrected client does not.
+
+\subsection{Limitations}
+\label{sec:limitations}
+
+\textbf{The detector is not validated.} No human-labelled sample exists, so
+we report no precision, recall or $F_1$, and E1 is a detector-positive rate
+rather than a prevalence estimate; two thirds of detections come from eight
+CSS selectors that, on fixtures, also fire on navigation links and search
+inputs. \textbf{Most of the frame was never observed}: 5,694 of 10,500
+domains produced no measurement, the frame-level rate is non-identified
+across $[7.99, 62.22]\%$, and IPW on our covariates cannot narrow it.
+\textbf{Site-level deployment is unknown everywhere}; we never interact with
+a widget, so nothing distinguishes a generative assistant from a rule-based
+live-chat box shipped a decade ago. \textbf{The vendor registry is
+single-coder}, assigned by one author in October 2026 with no agreement
+statistic, 31 of 32 records undated. \textbf{The frame is narrower than ``the
+web''} and not neutral: a regex removed every \texttt{*clinic.*} domain, and
+the Tranco list is custom-configured and not reproducible from the citation.
+\textbf{Three detector defects we found but did not fix}, so the numbers
+remain those of the pipeline as run (Section~\ref{sec:widgetdetection}), and
+\textbf{the strict-fingerprint result can only subtract}, so 732/4,806 is a
+lower bound. \textbf{Provenance gaps}: no Tranco list identifier, no logged
+exclusion decisions, no record of which generic selector fired. The analysis
+from the raw records forward is reproducible from a single entrypoint.
+
+\subsection{What remains outstanding}
+\label{sec:outstanding}
+
+For each item the instrument is built, tested and released; the missing
+input is named. \textbf{Detector precision and recall}: a 500-domain
+stratified blinded sample across nine strata with design weights, an
+annotation codebook, and a design-weighted estimator with stratified
+bootstrap, needing two human annotators --- until those labels exist, no
+precision, recall, $F_1$ or error-adjusted prevalence appears anywhere here.
+\textbf{An independently coded vendor registry}: codebook, blinded
+worksheets and an agreement scorer (percent agreement, unweighted and
+linearly weighted $\kappa$), needing two assessors. \textbf{Site-level
+evidence}: new passive collection storing rendered HTML, text, a screenshot
+and resource paths --- an addition to what is stored, not to what is fetched
+--- plus human annotation. \textbf{Recovery of the robots-skipped and errored
+strata}: a 5,394-domain queue and collection protocol are prepared; the crawl
+has not been run. \textbf{Validation of the exclusion filter}: a blinded
+200-domain sample and codebook are released, needing two human reviewers ---
+we deliberately did not automate this, since judging a name-based rule with
+another name-based rule is circular.
+
+%% =====================================================================
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+Our passive, popularity-stratified pipeline fires on 17.5\% of
+successfully fetched landing pages. We report that as an observed
+detector-positive rate, not as chat-widget or generative-AI prevalence,
+because the detector is unvalidated, two thirds of its detections come from
+its weaker branch, and 54.2\% of the frame never reached the denominator.
+
+Two results survive that scoping. A third of our coverage was decided not by
+publishers and not by the Robots Exclusion Protocol but by a
+standard-library default: 263 of 300 audited exclusions are a 403 that
+Python's parser maps to a blanket disallow, where RFC~9309 would permit
+fetching. Any census built on the same library inherits the bias, and we
+release a benchmark that measures it. And vendor-level disclosure has
+saturated --- all 20 fingerprinted vendors claim at least generic generative
+capability --- so vendor identity no longer discriminates between
+deployments, and the registry we built to answer the disclosure-gap question
+cannot answer it. What would answer it is site-level evidence, and this
+study shows how far that is from what a landing-page crawl stores: 98.1\% of
+fetched pages carry no site-level signal at all. The next version should
+store rendered text, a screenshot and resource paths, and be validated
+against human labels before any rate is reported --- additions to what is
+recorded and checked, not to what is fetched, which keeps them inside the
+same ethical envelope.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+%% =====================================================================
+\appendix
+%% Appendix floats are reference material: one size down, tighter column
+%% separation, and minimal space between consecutive floats, so a page
+%% carries several instead of one or two.
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{2pt}
+
+
+\section{Detection Rule Registry}
+\label{app:rules}
+
+The rule set is released as a machine-readable registry in which every rule
+carries an identifier, and the per-page records state which fired. It holds
+30 vendor hostname fingerprints across the original 20 vendors
+(\textsc{vh-001}--\textsc{vh-030}), 8 generic DOM selectors
+(\textsc{gs-001}--\textsc{gs-008}), 28 extended-dictionary fingerprints used
+only in the offline rescan (\textsc{xv-}), 10 pipeline rules covering
+navigation, settle time, scheme precedence, watchdog, host extraction,
+storage and label precedence, and the two frame filters \textsc{cf-001}
+(content) and \textsc{ib-001} (infrastructure).
+
+Vendor rules are unanchored substring tests against the \texttt{netloc} of
+every absolute \texttt{script[src]} and \texttt{iframe[src]}; generic rules
+are CSS existence tests with no visibility check. Vendor evidence outranks
+generic, so ``generic'' in every table means \emph{generic and no vendor
+fingerprint}. For the strict pass of Section~\ref{sec:hubspot} each
+fingerprint is additionally tiered chat-specific or platform-general with its
+basis and confidence recorded; the uncertain tiers are named so a reader can
+re-tier and re-run. Replay coverage: 270 of 278 vendor attributions are
+reproducible from the released records, 8 are not because the firing host was
+dropped by the 25-host cap, and 0 of 561 generic firings are recoverable
+because the selector was never logged.
+
+\section{Evidence Schema Codebook}
+\label{app:codebook}
+
+\begin{table}[H]
+\centering
+\caption{Evidence schema. The three axes are independent by construction: a
+value on one never licenses a value on another.}
+\label{tab:schemav2}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Axis & Value & $N$ \\
+\midrule
+\textsf{detection\_evidence} & \texttt{vendor\_fingerprint} & 278 \\
+ & \texttt{generic\_dom\_only} & 561 \\
+ & \texttt{none} (predicted negative) & 3,967 \\
+ & \texttt{not\_observed} & 5,694 \\
+\midrule
+\textsf{vendor\_disclosure} & \texttt{model\_family\_named} (legacy A) & 224 \\
+ & \texttt{generative\_claim} (legacy C) & 54 \\
+ & \texttt{not\_applicable} & 10,222 \\
+\midrule
+\textsf{deployment\_evidence} & \texttt{unknown} & 10,500 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{sloppypar}\noindent
+Legacy migration: row-level \textsf{D}$\to$\texttt{vendor\_fingerprint},
+\textsf{E}$\to$\texttt{generic\_dom\_only}, \textsf{F}$\to$\texttt{none},
+absent$\to$\texttt{not\_observed}. Vendor-level
+\textsf{A}$\to$\texttt{model\_family\_named},
+\textsf{C}$\to$\texttt{generative\_claim},
+\textsf{D}$\to$\texttt{non\_committal},
+\textsf{F}$\to$\texttt{no\_ai\_claim},
+\textsf{G}$\to$\texttt{no\_evidence\_\allowbreak found}. Row-level
+\textsf{E} was never a vendor-hierarchy level, which is why the submitted
+version's ``Level E'' had no definition.
+\end{sloppypar}
+
+\section{Comparison with Prior Studies}
+\label{app:relatedcmp}
+
+Table~\ref{tab:relatedcmp} is the full comparison behind
+Section~\ref{sec:positioning}, with each cell taken from that paper's own
+abstract.
+
+\begin{table*}[tbp]
+\centering
+\caption{Where this work sits among the closest prior studies. Cells are
+taken from each paper's own abstract. The two columns we lose on ---
+detector validation and site-level evidence --- are the two the reviews
+identified.}
+\label{tab:relatedcmp}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.17\linewidth}p{0.17\linewidth}p{0.24\linewidth}p{0.13\linewidth}p{0.21\linewidth}@{}}
+\toprule
+Work & Sample & Detector validation & Vendor disclosure & Site-level evidence \\
+\midrule
+Kaya et al.~\cite{kaya2026prompt} & $>$10,000 websites & per-product, 23 named plugins & no & yes (live plugin behaviour) \\
+Bhardwaj \& Sastry~\cite{bhardwaj2026passkey} & Tranco top-100,000 & 43 heuristics, 1,500-site dev set & no & yes (WebAuthn API calls) \\
+Waheed et al.~\cite{waheed2022empirical} & Alexa top-1M & not reported & no & yes (embed security) \\
+Pranav et al.~\cite{pranav2026auditing} & 100 startups $+$ 63 interviews & 7-dimension codebook & \textbf{yes} & firm-level claim vs capability \\
+Rauh et al.~\cite{rauh2026companionapps} & 5 apps & systematic manual coding & partly & yes (hands-on) \\
+Kim et al.~\cite{kim2025robotstxt} & 130 bots, 40 days of logs & controlled experiments & no & n/a \\
+Dimova et al.~\cite{dimova2026cookiebanners} & 11,364 sites, 30 countries & banner/option detection & CMP-level & yes (the banner shown) \\
+Englehardt \& Narayanan~\cite{englehardt2016online} & 1,000,000 sites & not assessed here & no & yes (script behaviour) \\
+\midrule
+\textbf{This work} & 4,806 fetched of 10,500 sampled & \textbf{none yet} (8 selectors, 20 hosts) & yes, 32-vendor, single-coder & \textbf{none} (deployment unknown) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Coverage, Missingness and Detection Signal}
+\label{app:coverage}
+
+Table~\ref{tab:fetchxdecile} gives the outcome $\times$ decile cross-tab
+behind Section~\ref{sec:denominators}: the
+rate of being missing is broadly flat while its composition shifts with
+popularity. Table~\ref{tab:errortypes} resolves the 2,087 errors by the
+exact recorded status; generic navigation
+failures dominate at 1,570 (75.2\%) and spread evenly, which is the expected
+shape for DNS, TLS and connection-refused errors, while the 105
+browser-target crashes fall entirely in decile~2 and are a contiguous
+crawler failure, not a property of those domains. All 105 were re-attempted
+in the recovery cohort of Section~\ref{sec:recovery}.
+
+Table~\ref{tab:detmethod} gives the per-decile detection-method split
+behind Section~\ref{sec:whichsignal}:
+generic DOM matches dominate every decile and the vendor-attributable share
+varies more than the prevalence estimate does.
+
+\begin{table}[H]
+\centering
+\caption{Fetch-outcome $\times$ popularity-decile cross-tab over all 10,500
+sampled domains, the denominator breakdown behind Table~\ref{tab:decile}.}
+\label{tab:fetchxdecile}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Decile & Fetched & Robots-skip & Errored & No outcome & Total \\
+\midrule
+1 & 529 & 299 & 222 & 0 & 1050 \\
+2 & 435 & 323 & 292 & 0 & 1050 \\
+3 & 487 & 334 & 229 & 0 & 1050 \\
+4 & 494 & 335 & 221 & 0 & 1050 \\
+5 & 496 & 346 & 208 & 0 & 1050 \\
+6 & 524 & 328 & 198 & 0 & 1050 \\
+7 & 511 & 340 & 199 & 0 & 1050 \\
+8 & 501 & 390 & 159 & 0 & 1050 \\
+9 & 443 & 423 & 184 & 0 & 1050 \\
+10 & 386 & 294 & 175 & 195 & 1050 \\
+\midrule
+All & 4806 & 3412 & 2087 & 195 & 10500 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[tbp]
+\centering
+\caption{The 2,087 errored domains by the exact \texttt{fetch\_status}
+string recorded and by popularity decile.}
+\label{tab:errortypes}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+Error type & \multicolumn{10}{c}{Popularity decile} & All \\
+\cmidrule(lr){2-11}
+ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & \\
+\midrule
+Generic navigation error (DNS/TLS/refused) & 172 & 148 & 181 & 172 & 166 & 160 & 162 & 130 & 144 & 135 & 1570 \\
+Page-load timeout (15\,s) & 50 & 36 & 46 & 46 & 39 & 37 & 36 & 28 & 39 & 39 & 396 \\
+Browser target crashed & 0 & 105 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 105 \\
+Permanent hang, auto-skipped & 0 & 0 & 2 & 3 & 3 & 0 & 0 & 0 & 0 & 0 & 8 \\
+Hard per-domain watchdog (25\,s) & 0 & 1 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1 & 6 \\
+Other uncaught exception & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\
+Permanent hang, manually skipped & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\
+\midrule
+All errored & 222 & 292 & 229 & 221 & 208 & 198 & 199 & 159 & 184 & 175 & 2087 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[H]
+\centering
+\caption{Widget-detection method by popularity decile, among fetched
+domains. ``Generic'' means a DOM-selector match with no vendor fingerprint.}
+\label{tab:detmethod}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Decile & Fetched & Vendor & Generic & Any & Vendor \% of any \\
+\midrule
+1 & 529 & 15 & 81 & 96 & 15.6 \\
+2 & 435 & 32 & 41 & 73 & 43.8 \\
+3 & 487 & 36 & 64 & 100 & 36.0 \\
+4 & 494 & 31 & 60 & 91 & 34.1 \\
+5 & 496 & 28 & 50 & 78 & 35.9 \\
+6 & 524 & 38 & 53 & 91 & 41.8 \\
+7 & 511 & 37 & 53 & 90 & 41.1 \\
+8 & 501 & 21 & 67 & 88 & 23.9 \\
+9 & 443 & 20 & 52 & 72 & 27.8 \\
+10 & 386 & 20 & 40 & 60 & 33.3 \\
+\midrule
+All & 4806 & 278 & 561 & 839 & 33.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Popularity, Hosts and Sampling Frame}
+\label{app:sampling}
+
+Table~\ref{tab:decile} and Figure~\ref{fig:rankwidget} are the per-decile
+and continuous-rank views behind Section~\ref{sec:missingness}; decile~10
+sits at the low end and was the incompletely-sampled stratum until the
+recovery of Section~\ref{sec:recovery}. Table~\ref{tab:trancodecile} and
+Figure~\ref{fig:trancobox} show the strata contiguous, non-overlapping and
+exactly 1,050 domains each at the expected 10,000-rank boundaries, which
+rules out mis-stratification as the explanation for the flat gradient: a
+null is then a property of the detector or of the web, not of the draw.
+Table~\ref{tab:tophosts} ranks the top hosts across the 839 detections, the
+context for Section~\ref{sec:hostname}.
+
+\begin{table}[H]
+\centering
+\caption{Detector-positive rate by Tranco popularity decile (bootstrap 95\%
+CI). Decile 10 is the smallest stratum, 386 of an intended 1,050.}
+\label{tab:decile}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Decile (1=most popular) & $N$ fetched & \% [95\% CI] \\
+\midrule
+1 & 529 & 18.1 [15.1, 21.6] \\
+2 & 435 & 16.8 [13.3, 20.5] \\
+3 & 487 & 20.5 [17.2, 24.2] \\
+4 & 494 & 18.4 [15.0, 21.9] \\
+5 & 496 & 15.7 [12.5, 19.0] \\
+6 & 524 & 17.4 [14.1, 20.6] \\
+7 & 511 & 17.6 [14.5, 20.7] \\
+8 & 501 & 17.6 [14.2, 21.0] \\
+9 & 443 & 16.3 [13.1, 19.6] \\
+10 & 386 & 15.5 [11.9, 19.4] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_rank_vs_widget.pdf}
+\caption{Widget presence against Tranco rank on a continuous log axis
+across all 4,806 fetched domains. Grey points are individual domains
+(jittered); the line is the rate in 20 log-spaced bins with a bootstrap
+95\% band. Bins with fewer than 30 domains are omitted.}
+\label{fig:rankwidget}
+\end{figure}
+\begin{table}[H]
+\centering
+\caption{Stratification check: the Tranco ranks actually sampled in each
+popularity decile.}
+\label{tab:trancodecile}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Decile & $N$ sampled & Min rank & Median rank & Max rank \\
+\midrule
+1 & 1,050 & 3 & 5,065 & 9,992 \\
+2 & 1,050 & 10,013 & 15,080 & 19,994 \\
+3 & 1,050 & 20,002 & 25,141 & 29,998 \\
+4 & 1,050 & 30,013 & 34,890 & 39,999 \\
+5 & 1,050 & 40,038 & 45,223 & 49,994 \\
+6 & 1,050 & 50,001 & 54,687 & 59,978 \\
+7 & 1,050 & 60,003 & 65,105 & 69,986 \\
+8 & 1,050 & 70,006 & 74,877 & 79,994 \\
+9 & 1,050 & 80,049 & 84,881 & 89,997 \\
+10 & 1,050 & 90,001 & 95,071 & 99,981 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_tranco_decile_box.pdf}
+\caption{Distribution of sampled Tranco ranks within each popularity decile
+(log scale). The strata tile the top-100k frame without gaps or overlap, as
+Table~\ref{tab:trancodecile} reports numerically.}
+\label{fig:trancobox}
+\end{figure}
+\begin{table}[H]
+\centering
+\caption{Top 15 hosts across the 839 detections; the first chat-vendor host
+ranks 15th. The OpenAI anomaly of Section~\ref{sec:hostname} is also
+shown.}
+\label{tab:tophosts}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Host & Pages & \% of 839 & Vendor attribution \\
+\midrule
+\texttt{www.googletagmanager.com} & 592 & 70.6 & -- \\
+\texttt{connect.facebook.net} & 328 & 39.1 & -- \\
+\texttt{googleads.g.doubleclick.net} & 280 & 33.4 & -- \\
+\texttt{scripts.clarity.ms} & 162 & 19.3 & -- \\
+\texttt{www.clarity.ms} & 154 & 18.4 & -- \\
+\texttt{snap.licdn.com} & 151 & 18.0 & -- \\
+\texttt{www.google.com} & 147 & 17.5 & -- \\
+\texttt{cdn.jsdelivr.net} & 142 & 16.9 & -- \\
+\texttt{bat.bing.com} & 135 & 16.1 & -- \\
+\texttt{js.hs-banner.com} & 104 & 12.4 & -- \\
+\texttt{js.hs-analytics.net} & 102 & 12.2 & -- \\
+\texttt{cdn.cookielaw.org} & 99 & 11.8 & -- \\
+\texttt{www.gstatic.com} & 99 & 11.8 & -- \\
+\texttt{cdnjs.cloudflare.com} & 83 & 9.9 & -- \\
+\texttt{js.hubspot.com} & 83 & 9.9 & HubSpot \\
+\midrule
+\texttt{bzrcdn.openai.com} & 59 & 7.0 & ad/conversion pixel (Sec.~\ref{sec:hostname}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Vendor Detail and Robots Audit}
+\label{app:vendordetail}
+
+Table~\ref{tab:vendors} lists the 13 vendors detected with the disclosure
+level researched for each, Table~\ref{tab:vendorfull} the full ranking with
+shares, and Table~\ref{tab:rescan} the extended rescan hit by hit. Together
+they carry the divergence between vendor-weighted and site-weighted views
+that Section~\ref{sec:vendordetail} reports; the 32-vendor level split is
+the ``Combined 32'' block of Table~\ref{tab:evidencesplit}.
+
+Table~\ref{tab:robotsaudit} breaks the 300-domain replay audit of
+Section~\ref{sec:policybias} down by the exact status and scheme observed,
+and Table~\ref{tab:recrawl} gives the re-fetch outcome by replay
+category.
+
+\begin{table}[H]
+\centering
+\caption{The 13 vendors detected of the 20 in the dictionary (Chatbot.com,
+Tidio, Olark, Kustomer, Sierra, Decagon and Forethought had none), with the
+disclosure level researched for each.}
+\label{tab:vendors}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Vendor & Evidence & Sites \\
+\midrule
+HubSpot & A (names Claude/GPT/Gemini) & 143 \\
+Intercom & A (names GPT-4) & 28 \\
+Zendesk & C (``Generative AI'', no model named) & 22 \\
+Freshworks/Freshchat & A (names ChatGPT) & 16 \\
+LiveChat & C (``runs on LLMs'') & 15 \\
+Tawk.to & C (``AI Agent/Assist'') & 14 \\
+Gorgias & A (names OpenAI, Anthropic) & 14 \\
+LivePerson & A (names 5 model families) & 12 \\
+Crisp & A (names Claude/Llama/ChatGPT) & 4 \\
+Genesys & C (``generative AI'') & 3 \\
+Drift & A (names GPT; product being sunset) & 3 \\
+Ada & A (names OpenAI, Anthropic) & 2 \\
+Salesforce Agentforce & A (names OpenAI, Gemini) & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\caption{The 13 fingerprinted vendors by site count, share of fetched sites,
+share of the 839 detections, and disclosure level.}
+\label{tab:vendorfull}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Vendor & Sites & \% fetched & \% of detections & Evidence \\
+\midrule
+HubSpot & 143 & 2.98 & 17.0 & A \\
+Intercom & 28 & 0.58 & 3.3 & A \\
+Zendesk & 22 & 0.46 & 2.6 & C \\
+Freshworks/Freshchat & 16 & 0.33 & 1.9 & A \\
+LiveChat & 15 & 0.31 & 1.8 & C \\
+Tawk.to & 14 & 0.29 & 1.7 & C \\
+Gorgias & 14 & 0.29 & 1.7 & A \\
+LivePerson & 12 & 0.25 & 1.4 & A \\
+Crisp & 4 & 0.08 & 0.5 & A \\
+Genesys & 3 & 0.06 & 0.4 & C \\
+Drift & 3 & 0.06 & 0.4 & A \\
+Ada & 2 & 0.04 & 0.2 & A \\
+Salesforce (Agentforce/LiveAgent) & 2 & 0.04 & 0.2 & A \\
+\midrule
+All fingerprinted & 278 & 5.78 & 33.1 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\caption{Post-hoc rescan of 12 additional vendors: 39 hostname hits across
+27 domains, reclassifying 15 (Section~\ref{sec:widgetdetection}).}
+\label{tab:rescan}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Vendor & Hits & Hosts & Domains & Reclass. & Evidence \\
+\midrule
+Zoho SalesIQ & 21 & 10 & 10 & 4 & C \\
+Brevo & 6 & 2 & 6 & 5 & C \\
+Re:amaze & 3 & 1 & 3 & 2 & C \\
+Chatbase & 2 & 1 & 2 & 0 & A \\
+Chatwoot & 2 & 1 & 2 & 0 & C \\
+Botpress & 2 & 2 & 1 & 1 & A \\
+Chatra & 2 & 1 & 2 & 2 & F \\
+HelpCrunch & 1 & 1 & 1 & 1 & C \\
+\midrule
+All & 39 & 19 & 27 & 15 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[tbp]
+\centering
+\caption{Replay audit over a 300-domain random sample of the 3,412
+robots-skipped domains, by outcome category and by the HTTP status and
+scheme the replay observed. A 200 means the file was re-parsed, so the 21
+disallows and 10 now-allowed domains are separated by content, not status.}
+\label{tab:robotsaudit}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Category & Status & Scheme & $N$ & \% of 300 \\
+\midrule
+WAF/CDN 401/403 (conflated as disallow) & 403 & https & 261 & 87.0 \\
+ & 403 & http & 2 & 0.7 \\
+Genuine \texttt{Disallow} directive & 200 & https & 14 & 4.7 \\
+ & 200 & http & 7 & 2.3 \\
+Now allowed (robots.txt changed) & 200 & https & 10 & 3.3 \\
+Other 4xx/5xx & 503 & https & 2 & 0.7 \\
+ & 500 & https & 1 & 0.3 \\
+ & 502 & https & 1 & 0.3 \\
+ & 503 & http & 1 & 0.3 \\
+ & 513 & https & 1 & 0.3 \\
+\midrule
+All & -- & -- & 300 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[H]
+\centering
+\caption{Re-fetch of the 300-domain robots-skip sample by replay category.
+The 27 judged genuinely disallowed or 5xx were never re-fetched, by
+design.}
+\label{tab:recrawl}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Replay category & $N$ & Re-fetched & Widget & Widget \% \\
+\midrule
+WAF/CDN 401/403 (conflated as disallow) & 262 & 256 & 37 & 14.5 \\
+Genuine \texttt{Disallow} directive & 21 & 0 & 0 & -- \\
+Now allowed (robots.txt changed) & 11 & 10 & 1 & 10.0 \\
+Other 4xx/5xx & 6 & 0 & 0 & -- \\
+\midrule
+All & 300 & 266 & 38 & 14.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Run Integrity}
+\label{app:runintegrity}
+
+Table~\ref{tab:dupagree} resolves the duplicate-row disclosure of Section~\ref{sec:expsetup}. Across the 928
+duplicated domains, 903 recorded an identical \texttt{fetch\_status} on both
+passes and 901 also agreed on \texttt{widget\_present}; the 27 disagreements
+are dominated by error-type churn (10 generic-error/timeout pairs) rather
+than by anything touching a detection. Only two domains were fetched
+successfully twice and disagreed about a widget, which is the entire
+exposure of the first-ok-wins tie-break.
+
+Figure~\ref{fig:cumdrift} checks the complementary worry, that detection
+behaviour drifted over a run long enough to span a crawler restart and a
+concurrency incident. The cumulative rate in both runs settles within
+roughly the first thousand fetched pages and stays flat, and the two runs
+converge to 16.8\% and 18.1\%, bracketing the pooled 17.5\%. The
+sliding-window trace shows sampling noise rather than a trend, which is the
+evidence that the duplicated span did not bias detection in either
+direction.
+
+\begin{table}[H]
+\centering
+\caption{Duplicate-crawl agreement across the 928 duplicated domains
+(Section~\ref{sec:expsetup}).}
+\label{tab:dupagree}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Outcome across duplicate rows & Domains & \% \\
+\midrule
+Agree on status and widget & 901 & 97.1 \\
+Disagree: error vs.\ timeout & 10 & 1.1 \\
+Disagree: error vs.\ \texttt{ok} & 8 & 0.9 \\
+Disagree: \texttt{ok} vs.\ robots-skip & 2 & 0.2 \\
+Disagree: \texttt{ok}/\texttt{ok}, widget differs & 2 & 0.2 \\
+Disagree: timeout vs.\ \texttt{ok} & 2 & 0.2 \\
+Disagree: timeout vs.\ hang-skip & 1 & 0.1 \\
+Disagree: error vs.\ robots-skip & 1 & 0.1 \\
+Disagree: timeout vs.\ robots-skip & 1 & 0.1 \\
+\midrule
+All duplicated domains & 928 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_cumulative_drift.pdf}
+\caption{Cumulative (bold) and 250-row sliding-window (faint)
+widget-detection rate against position in crawl order, for the pilot and
+extension runs separately. Both stabilise early; neither drifts.}
+\label{fig:cumdrift}
+\end{figure}
+
+\end{document}

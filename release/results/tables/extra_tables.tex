@@ -1,0 +1,339 @@
+% ---- T1
+\begin{table}[t]
+\centering
+\caption{Full hit-count ranking of the 13 vendors actually fingerprinted
+among the 4,806 successfully fetched domains, with each vendor's share of
+the fetched population, its share of the 839 widget detections, and its
+independently-researched disclosure evidence level
+(Section~\ref{sec:vendorevidence}). This is the detailed form of the
+summary in Table~\ref{tab:vendors}.}
+\label{tab:vendorfull}
+\footnotesize
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Vendor & Sites & \% fetched & \% of detections & Evidence \\
+\midrule
+HubSpot & 143 & 2.98 & 17.0 & A \\
+Intercom & 28 & 0.58 & 3.3 & A \\
+Zendesk & 22 & 0.46 & 2.6 & C \\
+Freshworks/Freshchat & 16 & 0.33 & 1.9 & A \\
+LiveChat & 15 & 0.31 & 1.8 & C \\
+Tawk.to & 14 & 0.29 & 1.7 & C \\
+Gorgias & 14 & 0.29 & 1.7 & A \\
+LivePerson & 12 & 0.25 & 1.4 & A \\
+Crisp & 4 & 0.08 & 0.5 & A \\
+Genesys & 3 & 0.06 & 0.4 & C \\
+Drift & 3 & 0.06 & 0.4 & A \\
+Ada & 2 & 0.04 & 0.2 & A \\
+Salesforce (Agentforce/LiveAgent) & 2 & 0.04 & 0.2 & A \\
+\midrule
+All fingerprinted & 278 & 5.78 & 33.1 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T2
+\begin{table}[t]
+\centering
+\caption{Disclosure evidence level across the \emph{full} 32-vendor
+registry (the original 20-vendor dictionary plus the 12 vendors added by
+the post-hoc rescans, Section~\ref{sec:widgetdetection}), not only the 20
+summarised in Section~\ref{sec:results}. ``Detected'' counts vendors with
+at least one fingerprint hit in the crawl; ``Sites'' sums their hits.}
+\label{tab:evidencedist}
+\footnotesize
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Level & Meaning & Vendors & Detected & Sites \\
+\midrule
+A & names a specific model family & 17 & 9 & 224 \\
+C & generic ``generative AI''/``AI agent'' & 14 & 4 & 54 \\
+F & explicitly rule-based / no AI claim & 1 & 0 & 0 \\
+\midrule
+All & -- & 32 & 13 & 278 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T3
+\begin{table}[t]
+\centering
+\caption{Full fetch-outcome $\times$ popularity-decile cross-tab over all
+10,500 sampled domains -- the denominator breakdown behind
+Table~\ref{tab:decile}. Each decile was sampled to an equal 1,050 domains;
+the 195 rows with no recorded outcome fall entirely in decile 10, for the
+reason given in Table~\ref{tab:prevalence}.}
+\label{tab:fetchxdecile}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Decile & Fetched & Robots-skip & Errored & No outcome & Total \\
+\midrule
+1 & 529 & 299 & 222 & 0 & 1050 \\
+2 & 435 & 323 & 292 & 0 & 1050 \\
+3 & 487 & 334 & 229 & 0 & 1050 \\
+4 & 494 & 335 & 221 & 0 & 1050 \\
+5 & 496 & 346 & 208 & 0 & 1050 \\
+6 & 524 & 328 & 198 & 0 & 1050 \\
+7 & 511 & 340 & 199 & 0 & 1050 \\
+8 & 501 & 390 & 159 & 0 & 1050 \\
+9 & 443 & 423 & 184 & 0 & 1050 \\
+10 & 386 & 294 & 175 & 195 & 1050 \\
+\midrule
+All & 4806 & 3412 & 2087 & 195 & 10500 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T4
+\begin{table}[t]
+\centering
+\caption{RQ3 robots.txt replay audit over a 300-domain random sample of
+the 3,412 robots-skipped domains, split by outcome category and by the
+HTTP status and scheme the replay actually observed. A status of 200 means
+the \texttt{robots.txt} fetch succeeded and the file itself was re-parsed,
+so the 21 genuine disallows and the 10 now-allowed domains are separated
+by what the re-parsed file said, not by its status code. Every domain in
+the 401/403 bucket -- the conflation bug of
+Section~\ref{sec:widgetdetection}, and 87.7\% of the sample -- returned
+403 specifically; no 401 was observed.}
+\label{tab:robotsaudit}
+\footnotesize
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Category & Status & Scheme & $N$ & \% of 300 \\
+\midrule
+WAF/CDN 401/403 (conflated as disallow) & 403 & https & 261 & 87.0 \\
+ & 403 & http & 2 & 0.7 \\
+Genuine \texttt{Disallow} directive & 200 & https & 14 & 4.7 \\
+ & 200 & http & 7 & 2.3 \\
+Now allowed (robots.txt changed) & 200 & https & 10 & 3.3 \\
+Other 4xx/5xx & 503 & https & 2 & 0.7 \\
+ & 500 & https & 1 & 0.3 \\
+ & 502 & https & 1 & 0.3 \\
+ & 503 & http & 1 & 0.3 \\
+ & 513 & https & 1 & 0.3 \\
+\midrule
+All & -- & -- & 300 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T5
+\begin{table}[t]
+\centering
+\caption{Widget-detection method by popularity decile, among fetched
+domains. ``Vendor'' counts pages matching a vendor hostname fingerprint;
+``Generic'' counts pages flagged only by the DOM-selector heuristic with
+no vendor fingerprint. Detection is majority-generic in every decile, and
+the vendor-attributable share varies more than the overall prevalence does
+(15.6--43.8\%, lowest in decile 1). The headline prevalence is therefore
+carried mostly by the weaker of our two signals, and any decile-to-decile
+reading of it depends on the DOM heuristic behaving comparably across
+strata -- an assumption we can check only indirectly
+(Figure~\ref{fig:detmethoddecile}).}
+\label{tab:detmethod}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Decile & Fetched & Vendor & Generic & Any & Vendor \% of any \\
+\midrule
+1 & 529 & 15 & 81 & 96 & 15.6 \\
+2 & 435 & 32 & 41 & 73 & 43.8 \\
+3 & 487 & 36 & 64 & 100 & 36.0 \\
+4 & 494 & 31 & 60 & 91 & 34.1 \\
+5 & 496 & 28 & 50 & 78 & 35.9 \\
+6 & 524 & 38 & 53 & 91 & 41.8 \\
+7 & 511 & 37 & 53 & 90 & 41.1 \\
+8 & 501 & 21 & 67 & 88 & 23.9 \\
+9 & 443 & 20 & 52 & 72 & 27.8 \\
+10 & 386 & 20 & 40 & 60 & 33.3 \\
+\midrule
+All & 4806 & 278 & 561 & 839 & 33.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T6
+\begin{table}[t]
+\centering
+\caption{Outcome agreement among the 928 domains that the duplicate-row bug
+(Section~\ref{sec:expsetup}) caused to be crawled more than once. 903 of them
+recorded the identical \texttt{fetch\_status} on every row, and 901 of those
+also agreed on \texttt{widget\_present}; the remaining 27 disagree. The
+disagreements are what the first-ok-wins tie-break of
+Section~\ref{sec:expsetup} has to resolve. At 2.9\% of duplicated domains
+they are too few to move the headline estimate, but the two
+\texttt{ok}/\texttt{ok} rows that differ on \texttt{widget\_present} are
+genuine same-page non-determinism, not a dedup artefact.}
+\label{tab:dupagree}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Outcome across a domain's duplicate rows & Domains & \% of duplicated \\
+\midrule
+Agree on status \emph{and} \texttt{widget\_present} & 901 & 97.1 \\
+\quad Disagree: generic error vs.\ timeout & 10 & 1.1 \\
+\quad Disagree: generic error vs.\ \texttt{ok} & 8 & 0.9 \\
+\quad Disagree: \texttt{ok} vs.\ robots-skip & 2 & 0.2 \\
+\quad Disagree: \texttt{ok}/\texttt{ok}, \texttt{widget\_present} differs & 2 & 0.2 \\
+\quad Disagree: timeout vs.\ \texttt{ok} & 2 & 0.2 \\
+\quad Disagree: timeout vs.\ manual hang-skip & 1 & 0.1 \\
+\quad Disagree: generic error vs.\ robots-skip & 1 & 0.1 \\
+\quad Disagree: timeout vs.\ robots-skip & 1 & 0.1 \\
+\midrule
+All duplicated domains & 928 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T7
+\begin{table}[t]
+\centering
+\caption{Per-vendor breakdown of the 39 hostname-level hits the post-hoc
+rescan (Section~\ref{sec:widgetdetection}) finds for the 12
+extended-dictionary vendors, over the same 4,806 fetched domains and with
+no new crawling. The 39 hits fall on 27 distinct domains, because one page
+can carry several hostnames for the same vendor (``Hosts'' counts the
+distinct matching hostnames). ``Reclass.'' counts domains the main
+pipeline coded as carrying no widget that this match would reclassify;
+these sum to 15 unique domains across vendors. Only 8 of the 12 extended
+vendors register any hit at all.}
+\label{tab:rescan}
+\footnotesize
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Vendor & Hits & Hosts & Domains & Reclass. & Evidence \\
+\midrule
+Zoho SalesIQ & 21 & 10 & 10 & 4 & C \\
+Brevo & 6 & 2 & 6 & 5 & C \\
+Re:amaze & 3 & 1 & 3 & 2 & C \\
+Chatbase & 2 & 1 & 2 & 0 & A \\
+Chatwoot & 2 & 1 & 2 & 0 & C \\
+Botpress & 2 & 2 & 1 & 1 & A \\
+Chatra & 2 & 1 & 2 & 2 & F \\
+HelpCrunch & 1 & 1 & 1 & 1 & C \\
+\midrule
+All & 39 & 19 & 27 & 15 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T8
+\begin{table}[t]
+\centering
+\caption{The 15 most frequent script/iframe hostnames across the 839 fetched
+domains coded \texttt{widget\_present}, independent of whether the host
+matched a vendor fingerprint. The head of the ranking is almost entirely
+generic analytics and tag-management infrastructure rather than chat
+vendors, which is why a hostname-frequency ranking cannot substitute for a
+curated fingerprint dictionary: the first host our dictionary attributes
+to a chat vendor appears only at rank 15, and the two HubSpot-operated
+analytics hosts above it (\texttt{js.hs-banner.com},
+\texttt{js.hs-analytics.net}) are deliberately \emph{not} in the dictionary
+because they ship with HubSpot's marketing tag whether or not the chat
+product is enabled. The last row adds, out of rank order, the
+\texttt{bzrcdn.openai.com} anomaly discussed in Section~\ref{sec:results}
+(rank 22 on widget-present pages; it appears on 121 of all 4,806 fetched
+domains).}
+\label{tab:tophosts}
+\footnotesize
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Host & Pages & \% of 839 & Vendor attribution \\
+\midrule
+\texttt{www.googletagmanager.com} & 592 & 70.6 & -- \\
+\texttt{connect.facebook.net} & 328 & 39.1 & -- \\
+\texttt{googleads.g.doubleclick.net} & 280 & 33.4 & -- \\
+\texttt{scripts.clarity.ms} & 162 & 19.3 & -- \\
+\texttt{www.clarity.ms} & 154 & 18.4 & -- \\
+\texttt{snap.licdn.com} & 151 & 18.0 & -- \\
+\texttt{www.google.com} & 147 & 17.5 & -- \\
+\texttt{cdn.jsdelivr.net} & 142 & 16.9 & -- \\
+\texttt{bat.bing.com} & 135 & 16.1 & -- \\
+\texttt{js.hs-banner.com} & 104 & 12.4 & -- \\
+\texttt{js.hs-analytics.net} & 102 & 12.2 & -- \\
+\texttt{cdn.cookielaw.org} & 99 & 11.8 & -- \\
+\texttt{www.gstatic.com} & 99 & 11.8 & -- \\
+\texttt{cdnjs.cloudflare.com} & 83 & 9.9 & -- \\
+\texttt{js.hubspot.com} & 83 & 9.9 & HubSpot \\
+\midrule
+\texttt{bzrcdn.openai.com} & 59 & 7.0 & unexplained (Section~\ref{sec:results}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T9
+\begin{table}[t]
+\centering
+\caption{Stratification sanity check: the Tranco ranks actually sampled in
+each popularity decile. The strata are contiguous and non-overlapping and
+each holds exactly 1,050 domains, confirming the decile assignment of
+Section~\ref{sec:domainsampling} behaved as intended; decile boundaries fall
+at the expected 10,000-rank multiples of the top-100k frame.}
+\label{tab:trancodecile}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Decile & $N$ sampled & Min rank & Median rank & Max rank \\
+\midrule
+1 & 1,050 & 3 & 5,065 & 9,992 \\
+2 & 1,050 & 10,013 & 15,080 & 19,994 \\
+3 & 1,050 & 20,002 & 25,141 & 29,998 \\
+4 & 1,050 & 30,013 & 34,890 & 39,999 \\
+5 & 1,050 & 40,038 & 45,223 & 49,994 \\
+6 & 1,050 & 50,001 & 54,687 & 59,978 \\
+7 & 1,050 & 60,003 & 65,105 & 69,986 \\
+8 & 1,050 & 70,006 & 74,877 & 79,994 \\
+9 & 1,050 & 80,049 & 84,881 & 89,997 \\
+10 & 1,050 & 90,001 & 95,071 & 99,981 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T10
+\begin{table}[t]
+\centering
+\caption{The 2,087 errored domains broken down by the exact
+\texttt{fetch\_status} string recorded by the crawler and by popularity
+decile. Generic navigation errors (DNS, TLS, and connection-refused
+failures) account for 1,570 of 2,087 (75.2\%) and are spread broadly evenly
+across deciles rather than concentrating in the tail. The one clear
+exception is the 105 browser-target crashes, every one of them in decile 2:
+these are a contiguous crawler failure during one stretch of the run, not a
+property of those domains, and they are the sole reason decile 2 has the
+highest error count of any stratum.}
+\label{tab:errortypes}
+\scriptsize
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+Error type & \multicolumn{10}{c}{Popularity decile} & All \\
+\cmidrule(lr){2-11}
+ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & \\
+\midrule
+Generic navigation error (DNS/TLS/refused) & 172 & 148 & 181 & 172 & 166 & 160 & 162 & 130 & 144 & 135 & 1570 \\
+Page-load timeout (15\,s) & 50 & 36 & 46 & 46 & 39 & 37 & 36 & 28 & 39 & 39 & 396 \\
+Browser target crashed & 0 & 105 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 105 \\
+Permanent hang, auto-skipped & 0 & 0 & 2 & 3 & 3 & 0 & 0 & 0 & 0 & 0 & 8 \\
+Hard per-domain watchdog (25\,s) & 0 & 1 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1 & 6 \\
+Other uncaught exception & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\
+Permanent hang, manually skipped & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\
+\midrule
+All errored & 222 & 292 & 229 & 221 & 208 & 198 & 199 & 159 & 184 & 175 & 2087 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ---- T11
+\begin{table}[t]
+\centering
+\caption{Corrected re-fetch of the 300-domain robots-skip audit sample,
+by replay category. 266 of 300 were re-fetched successfully and 38 of those
+carry a detectable widget (14.3\%), below the 17.5\% measured on the
+originally-fetched population. The 27 domains the replay judged genuinely
+disallowed or 5xx were never re-fetched, by design.}
+\label{tab:recrawl}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Replay category & $N$ & Re-fetched & Widget & Widget \% \\
+\midrule
+WAF/CDN 401/403 (conflated as disallow) & 262 & 256 & 37 & 14.5 \\
+Genuine \texttt{Disallow} directive & 21 & 0 & 0 & -- \\
+Now allowed (robots.txt changed) & 11 & 10 & 1 & 10.0 \\
+Other 4xx/5xx & 6 & 0 & 0 & -- \\
+\midrule
+All & 300 & 266 & 38 & 14.3 \\
+\bottomrule
+\end{tabular}
+\end{table}

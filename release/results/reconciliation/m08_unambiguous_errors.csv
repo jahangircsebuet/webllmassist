@@ -1,0 +1,98 @@
+tranco_rank,domain,filter,matched_keyword,pattern,why_its_wrong
+8,youtube.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+244,youtube-nocookie.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+517,rutube.ru,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+812,mayoclinic.org,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+1893,clevelandclinic.org,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+2993,panasonic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+3395,tubemogul.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+3789,theiconic.com.au,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+4978,medtronic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+5953,betterhelp.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+6308,saasexch.com,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+6484,betterstackdata.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+7516,dnsexit.com,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+8672,diabetes.org,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+11159,rutubelist.ru,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+11423,betterttv.net,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+11848,returnyoutubedislikeapi.com,both,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+12527,panasonic.jp,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+13301,saasexch.info,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+13713,sonic.net,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+13993,diabetesjournals.org,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+14844,blog.youtube,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+15738,sussex.ac.uk,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+15971,adobetag.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+16402,betterstack.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+17082,betanews.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+17280,essex.ac.uk,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+17326,iclinic.com.br,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+17615,tastesbetterfromscratch.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+17812,mayoclinic.com,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+17960,pokerogue.net,content,poker,poker inside pokerogue,a Pokemon fan game
+18766,saasexch.co,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+19386,hamrah-mechanic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+21994,viewsonic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+22887,writesonic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+23116,youtubeeducation.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+26073,betterup.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+26183,youtubekids.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+26443,ssyoutube.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+26581,thelondonneurocognitiveclinic.co.uk,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+27432,advertronic.io,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+28138,sun-clinic.co.il,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+28975,panasonic.co.jp,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+29430,flussonic.cloud,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+30055,betterme.world,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+31455,betterworldbooks.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+31755,diabetes.org.uk,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+32312,adblock-for-youtube.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+32825,betterplace.org,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+33832,saasexch.io,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+34013,thebetterindia.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+34074,sussexexpress.co.uk,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+34650,saasexch.cc,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+36941,about.youtube,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+37141,smclinic.ru,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+37231,panasonic.biz,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+38307,betterment.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+39471,optibet.lv,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+42008,diabetes.co.uk,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+42106,digitaltibetan.win,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+42805,panasonic.eu,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+44430,youtubers.me,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+44602,panasonic.net,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+47030,betterhelporg.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+48847,popmechanic.ru,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+48953,youtube.de,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+49072,premium-clinic.com,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+50264,essexlive.news,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+50952,tandemdiabetes.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+51363,repairclinic.com,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+54643,theclinic.cl,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+55081,carilionclinic.org,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+59472,flussonic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+61670,youtube.ru,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+63254,www.youtube,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+64509,wessex.cloud,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+67392,onclinic.ua,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+69565,youtubetotranscript.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+71513,ssyoutube.rip,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+73123,ottoclinic.ru,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+73811,vitibet.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+75174,delta-clinic.ru,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+76803,supportclinic.com.br,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+77665,alphabet.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+77671,betteruptime.com,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+79362,yourmechanic.com,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+81581,diabetes.ca,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+81811,youtube.com.br,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+82163,youtube-thumbnail-grabber.com,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+83851,youtubemp3.ltd,content,tube,tube inside youtube/rutube,"a mainstream video platform or ad-tech vendor, not adult content"
+84728,betterhelp.co.il,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+85644,eclinic.id,infra,nic.,nic. inside clinic,a medical clinic is not DNS/registry infrastructure
+88855,tibet.cn,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word
+91471,paramountpressexpress.com,content,sex,sex inside an unrelated word,'sex' inside a place name or a compound
+91499,electronic.us,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+94507,theiconic.co.nz,infra,nic.,nic. inside a brand,a brand name ending in -nic is not registry infrastructure
+98016,betterworld.org,content,bet,bet inside a non-gambling word,'bet' inside an unrelated word

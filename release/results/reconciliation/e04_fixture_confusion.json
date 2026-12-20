@@ -1,0 +1,191 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "scope": "hand-constructed local fixtures only -- NOT a precision estimate for the web; M01/M02 supply that with human labels on sampled real pages.",
+  "confusion": {
+    "true positive": 6,
+    "true negative": 6,
+    "FALSE POSITIVE": 4,
+    "ambiguous -> generic_only": 2,
+    "ambiguous -> vendor": 1
+  },
+  "false_positive_fixtures": [
+    "neg_help_nav_link",
+    "neg_help_search_box",
+    "neg_whatsapp_deeplink",
+    "neg_id_contains_chat_substring"
+  ],
+  "what_the_false_positives_share": "Every one is a page where [aria-label*='help' i] or [id*='chat' i] matched text that is navigation, search, marketing copy or an unrelated id substring. These are exactly the shapes that make the 561 generic-only positives (66.9% of the headline 839) the weakest part of the estimate.",
+  "rows": [
+    {
+      "fixture": "vendor_intercom_script",
+      "annotator_truth": "widget",
+      "why": "Intercom's widget loader, the canonical vendor-fingerprint case",
+      "detector_branch": "vendor",
+      "vendor": "Intercom",
+      "legacy_evidence_level": "D",
+      "verdict": "true positive"
+    },
+    {
+      "fixture": "vendor_hubspot_chat_loader",
+      "annotator_truth": "widget",
+      "why": "HubSpot's chat loader on hs-scripts.com",
+      "detector_branch": "vendor",
+      "vendor": "HubSpot",
+      "legacy_evidence_level": "D",
+      "verdict": "true positive"
+    },
+    {
+      "fixture": "vendor_iframe_zendesk",
+      "annotator_truth": "widget",
+      "why": "Zendesk web widget delivered as an iframe",
+      "detector_branch": "vendor",
+      "vendor": "Zendesk",
+      "legacy_evidence_level": "D",
+      "verdict": "true positive"
+    },
+    {
+      "fixture": "generic_aria_chat_button",
+      "annotator_truth": "widget",
+      "why": "a launcher button labelled for assistive tech",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "true positive"
+    },
+    {
+      "fixture": "generic_iframe_title_chat",
+      "annotator_truth": "widget",
+      "why": "an iframe whose title says it is a chat window",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "true positive"
+    },
+    {
+      "fixture": "generic_class_chatbot",
+      "annotator_truth": "widget",
+      "why": "a mounted chatbot container",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "true positive"
+    },
+    {
+      "fixture": "neg_plain_marketing_page",
+      "annotator_truth": "no",
+      "why": "an ordinary landing page with no support UI at all",
+      "detector_branch": "negative",
+      "vendor": null,
+      "legacy_evidence_level": "F",
+      "verdict": "true negative"
+    },
+    {
+      "fixture": "neg_analytics_only",
+      "annotator_truth": "no",
+      "why": "tag manager + pixels and nothing else",
+      "detector_branch": "negative",
+      "vendor": null,
+      "legacy_evidence_level": "F",
+      "verdict": "true negative"
+    },
+    {
+      "fixture": "neg_hubspot_analytics_only",
+      "annotator_truth": "no",
+      "why": "HubSpot MARKETING tag with no chat product -- the exact case Table 10's caption says the dictionary deliberately excludes",
+      "detector_branch": "negative",
+      "vendor": null,
+      "legacy_evidence_level": "F",
+      "verdict": "true negative"
+    },
+    {
+      "fixture": "neg_cookie_banner",
+      "annotator_truth": "no",
+      "why": "a consent banner, the most common full-width overlay on the web",
+      "detector_branch": "negative",
+      "vendor": null,
+      "legacy_evidence_level": "F",
+      "verdict": "true negative"
+    },
+    {
+      "fixture": "neg_help_nav_link",
+      "annotator_truth": "no",
+      "why": "a 'Help' item in the site navigation",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "FALSE POSITIVE"
+    },
+    {
+      "fixture": "neg_help_search_box",
+      "annotator_truth": "no",
+      "why": "a search input for the knowledge base",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "FALSE POSITIVE"
+    },
+    {
+      "fixture": "neg_contact_form",
+      "annotator_truth": "no",
+      "why": "a static contact form -- support, but not a chat widget",
+      "detector_branch": "negative",
+      "vendor": null,
+      "legacy_evidence_level": "F",
+      "verdict": "true negative"
+    },
+    {
+      "fixture": "neg_whatsapp_deeplink",
+      "annotator_truth": "no",
+      "why": "a link that opens WhatsApp; no on-page conversation UI",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "FALSE POSITIVE"
+    },
+    {
+      "fixture": "neg_id_contains_chat_substring",
+      "annotator_truth": "no",
+      "why": "an unrelated element whose id happens to contain 'chat'",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "FALSE POSITIVE"
+    },
+    {
+      "fixture": "neg_chat_in_blog_copy",
+      "annotator_truth": "no",
+      "why": "editorial copy about chatbots; the words are content, not UI",
+      "detector_branch": "negative",
+      "vendor": null,
+      "legacy_evidence_level": "F",
+      "verdict": "true negative"
+    },
+    {
+      "fixture": "amb_hidden_chat_container",
+      "annotator_truth": "ambiguous",
+      "why": "a chat container present in the DOM but display:none -- may be a widget that never mounts, or one that opens on click",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "ambiguous -> generic_only"
+    },
+    {
+      "fixture": "amb_human_livechat_vendor",
+      "annotator_truth": "ambiguous",
+      "why": "tawk.to: a real chat widget, but human-staffed by default",
+      "detector_branch": "vendor",
+      "vendor": "Tawk.to",
+      "legacy_evidence_level": "D",
+      "verdict": "ambiguous -> vendor"
+    },
+    {
+      "fixture": "amb_aria_assistant_voice",
+      "annotator_truth": "ambiguous",
+      "why": "an 'assistant' control that is a voice search, not a chat",
+      "detector_branch": "generic_only",
+      "vendor": null,
+      "legacy_evidence_level": "E",
+      "verdict": "ambiguous -> generic_only"
+    }
+  ]
+}

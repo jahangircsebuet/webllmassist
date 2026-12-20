@@ -1,0 +1,16 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "BLOCKED",
+  "blocker": "requires two independent human annotators (M01)",
+  "label_files_found": [],
+  "estimator": "implemented and self-validated; see results/m02_selftest.json",
+  "what_will_be_reported_when_unblocked": [
+    "Cohen's kappa and percent agreement before adjudication, overall and by stratum",
+    "design-weighted confusion matrix over the 4,806-page frame",
+    "precision for the vendor branch and PPV for the generic-only branch",
+    "recall, specificity, FPR/FNR, F1 with stratified bootstrap CIs",
+    "error-adjusted prevalence by stratum-specific gold-positive fractions",
+    "error taxonomy by rule ID, vendor, decile and snapshot drift"
+  ],
+  "explicitly_not_reported": "No precision, recall, F1 or corrected prevalence appears anywhere in this paper until these labels exist."
+}

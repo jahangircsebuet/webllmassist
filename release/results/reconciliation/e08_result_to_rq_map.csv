@@ -1,0 +1,16 @@
+question,table_or_figure,what_it_shows
+RQ1 detection validity,tab:rulereg,the complete rule set with IDs
+RQ1 detection validity,tab:ruledefects,replayability and the three detector defects
+RQ1 detection validity,tab:sensitivity,branch rates with their own denominators
+RQ1 detection validity,fig:detmethoddecile,the generic branch dominates everywhere
+RQ2 prevalence/distribution,tab:prevalence,cohort flow and headline rate
+RQ2 prevalence/distribution,tab:fetchxdecile,"what the denominator excludes, by decile"
+RQ2 prevalence/distribution,tab:sensitivity,stability across every analysis choice
+RQ2 prevalence/distribution,fig:rankwidget,no gradient on a continuous rank axis
+RQ2 prevalence/distribution,fig:fetchheat,missingness composition shifts with rank
+RQ3 disclosure gap,tab:evidencesplit,"disclosure by vendor set, denominators separated"
+RQ3 disclosure gap,tab:vendorfull,deployment share is head-heavy
+RQ3 disclosure gap,tab:schemav2,"deployment unknown for all 10,500 rows"
+R1 robustness (post hoc),tab:robotsstages,"three dated audit stages, one table"
+R1 robustness (post hoc),tab:robotssemantics,what skipped_robots_disallow encodes
+R1 robustness (post hoc),tab:sensitivity,"the 16.2% projection, labelled as such"

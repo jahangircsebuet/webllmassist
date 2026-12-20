@@ -1,0 +1,38 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "WHAT_THIS_IS": "A SELF-TEST OF THE ESTIMATOR ON SYNTHETIC LABELS. These are NOT results about the detector, the corpus or the web, and must never be cited as such. Real precision/recall remain BLOCKED on M01.",
+  "design": "the real 9 strata and design weights from M01, with gold labels planted at known per-branch rates",
+  "replicates": 40,
+  "planted_branch_positive_rates": {
+    "vendor": 0.9,
+    "generic_only": 0.45,
+    "negative": 0.04
+  },
+  "planted_truth": {
+    "precision": 0.5991,
+    "recall": 0.7601,
+    "prevalence": 0.1376
+  },
+  "mean_recovered": {
+    "precision": 0.5992,
+    "recall": 0.7604,
+    "prevalence": 0.1382
+  },
+  "bias": {
+    "precision": 0.0001,
+    "recall": 0.0003,
+    "prevalence": 0.0006
+  },
+  "sampling_sd_across_replicates": {
+    "precision": 0.0228,
+    "recall": 0.0519,
+    "prevalence": 0.0105
+  },
+  "ci_coverage_of_planted_prevalence": 1.0,
+  "verdict_criteria": {
+    "abs bias < 1 sampling SD": true,
+    "CI coverage in [0.88, 1.0]": true
+  },
+  "power_note": "Recall carries the largest sampling SD because it depends on the few false negatives inside the heavily down-weighted negative stratum (SD 0.052 across replicates). The real M01 sample will inherit that, so recall must be reported with its interval and not as a point estimate.",
+  "estimator_validated": true
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "python": "3.14.6",
+  "platform": "Linux-5.14.0-687.56.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.1",
+    "playwright": "unknown",
+    "pytest": "9.1.1",
+    "requests": "2.34.2"
+  },
+  "chromium_version_now": "156.0.8078.4",
+  "CRAWL_ENVIRONMENT_WAS_NOT_PINNED": {
+    "problem": "No lockfile, container or version log exists for the October 2026 crawl. The versions above are THIS machine on 2026-12-17 and are not evidence of what produced output/widgets*.jsonl.",
+    "why_it_matters": "The detector's generic branch runs CSS selectors in a real browser; a different Chromium can resolve a selector differently. H05's between-snapshot drift analysis cannot separate browser drift from site drift without this.",
+    "action": "Disclosed as a limitation. Future runs use the lockfile below."
+  },
+  "lockfile": "results/m10_requirements.lock"
+}

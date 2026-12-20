@@ -1,0 +1,10 @@
+sector,sampled,pct_of_frame,fetched,fetch_rate_pct,robots_skipped,errored,detections,detection_rate_pct,ci_lo,ci_hi,multi_sector_matches
+ecommerce,22,0.21,10,45.45,7,5,0,0.0,0.0,0.0,1
+education,119,1.13,76,63.87,30,11,19,25.0,15.79,35.53,1
+finance,10,0.1,2,20.0,6,2,0,0.0,0.0,0.0,1
+government,197,1.88,85,43.15,38,74,10,11.76,5.88,18.82,0
+healthcare,5,0.05,4,80.0,0,1,0,0.0,0.0,0.0,0
+media_news,83,0.79,42,50.6,21,19,4,9.52,2.38,19.05,0
+technology,216,2.06,81,37.5,57,72,17,20.99,12.35,29.63,0
+travel_hospitality,9,0.09,5,55.56,2,1,0,0.0,0.0,0.0,0
+unknown,9839,93.7,4501,45.75,3251,1902,789,17.53,16.46,18.71,0

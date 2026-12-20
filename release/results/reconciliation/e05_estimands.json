@@ -1,0 +1,40 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "estimands": {
+    "E1_detector_positive_prevalence": {
+      "name": "Observed detector-positive prevalence",
+      "definition": "The proportion of successfully fetched landing pages on which the WebLLMAssist detector (rules VH-001..VH-030 and GS-001..GS-008, E04) fired at least once.",
+      "estimate": "839/4806 = 17.5% (bootstrap 95% CI 16.5-18.5%)",
+      "analysis_unit": "one landing page per registrable domain, deduplicated first-ok-wins",
+      "population": "Tranco top-100,000 snapshot domains surviving the CF-001 content and IB-001 infrastructure name filters (93,761 eligible), sampled 1,050 per popularity decile across two draws (seed 1337, n=3,000; seed 4242, n=7,500)",
+      "measurement_window": "2026-10-14/2026-10-15 (original cohort) and 2026-10-18/2026-10-19 (extension cohort)",
+      "denominator_excludes": "3,412 robots-skipped, 2,087 errored and 195 never-attempted domains -- 54.2% of the sampled frame",
+      "what_it_is_NOT": "It is not the prevalence of chat widgets (the detector is not validated against human labels), not the prevalence of generative-AI assistants (no site-level capability evidence was collected), and not a population estimate for the top-100k (the missing 54.2% are not missing at random).",
+      "validated": false,
+      "blocking_task": "M01/M02 -- requires human gold labels before precision/recall, and therefore before any error-adjusted prevalence, can be stated."
+    },
+    "E2_vendor_fingerprint_rate": {
+      "name": "Vendor-fingerprint-only positive rate",
+      "definition": "The proportion of successfully fetched landing pages carrying a hostname from the original 20-vendor dictionary.",
+      "estimate": "278/4806 = 5.78%",
+      "what_it_is_NOT": "NOT a validated lower bound on widget prevalence. It is the output of a second, narrower unvalidated detector. Calling it a lower bound would assume the generic branch has perfect recall over the vendor branch's complement and that the dictionary itself has no false positives; E04 shows the dictionary matches analytics-adjacent hosts (the HubSpot case, M03) and misses self-hosted widgets entirely. Its relation to the true rate is unknown in both directions.",
+      "validated": false
+    },
+    "E3_generic_only_rate": {
+      "name": "Generic-DOM-only positive rate",
+      "definition": "The proportion of successfully fetched landing pages where a generic CSS selector matched and no vendor hostname did.",
+      "estimate": "561/4806 = 11.67% (66.9% of all positives)",
+      "what_it_is_NOT": "This branch carries two thirds of the headline. On hand-built fixtures it fires on 'Help' navigation links, knowledge-base search inputs, WhatsApp deep links and unrelated ids containing the substring 'chat' (4 of 10 clear negatives; e04_fixture_confusion.json). Its PPV on real pages is unmeasured.",
+      "validated": false
+    },
+    "E4_robots_corrected_prevalence": {
+      "name": "Robots-correction-extrapolated prevalence",
+      "definition": "A projection, not an observation: (839 + 432)/(4,806 + 3,025) formed by applying a 300-domain sample's re-fetch rate (266/300) and widget rate (38/266) to all 3,412 robots-skipped domains.",
+      "estimate": "1,271/7,831 ~= 16.2% (bootstrap 95% CI 14.6-17.9%)",
+      "what_it_is_NOT": "Not a replacement headline and not a corrected measurement. It compounds two separately-estimated rates, is computed from a re-fetch 9-10 days after the original snapshot, and its interval contains the uncorrected 17.5%, so the two are not distinguishable at this sample size. It also leaves the 2,087 errored and 195 never-attempted domains entirely unaddressed.",
+      "validated": false,
+      "snapshot_mismatch": "original crawl 2026-10-14/19 vs re-fetch 2026-10-24"
+    }
+  },
+  "n_claim_changes": 12
+}

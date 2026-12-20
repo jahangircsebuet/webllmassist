@@ -1,0 +1,354 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "BLOCKED -- requires two independent human assessors for all 32 vendors.",
+  "registry_size": 32,
+  "stored_methodology": "Vendor-level evidence of public generative-AI disclosure, researched once per vendor (not per site) via first-party vendor marketing/docs/press pages, Oct 2026. Levels: A = names a specific model family (GPT/Claude/Gemini/Llama/etc.); C = explicitly says 'generative AI' / 'AI agent' without naming a model family; D = AI-adjacent but non-committal language; F = explicitly rule-based/no AI claim; G = no clear public evidence found. IMPORTANT CAVEAT: this reflects the vendor's CURRENT flagship product disclosure, not proof that any individual fingerprint-detected site is running the AI-enabled tier/version of that vendor's widget (older/legacy/free-tier embeds may predate the vendor's generative-AI rollout).",
+  "how_it_was_actually_produced": {
+    "coders": 1,
+    "who": "one author (the submitted paper's phrase 'independently-researched' means independent OF THE SAMPLE's detections, not independently coded)",
+    "when": "October 2026; data/vendor_evidence.json last written 2026-10-21",
+    "second_coder": false,
+    "agreement_statistic": null,
+    "codebook_at_the_time": "the four-line level definition in the _methodology field; no separate codebook, no worked examples, no adjudication rules",
+    "disclosure_required": "The paper must say a single author assigned all 32 levels. That is the honest reading and it is what E06 now states."
+  },
+  "what_IS_well_documented": "Every vendor record carries a source_url and a quoted snippet, so a second coder can adjudicate against the same material rather than re-researching from scratch. That is the part of this registry worth keeping.",
+  "record_level_issues": [
+    {
+      "vendor": "Ada",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Botpress",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Customer-configurable model choice across OpenAI/Anthropic integrations; added via extende"
+      ]
+    },
+    {
+      "vendor": "Brevo",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Added via the fingerprint-undercount analysis (disclosed in Method); 6 detections in this "
+      ]
+    },
+    {
+      "vendor": "Chatbase",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Customer-selectable model (multi-provider), not a single vendor-fixed backend; added via e"
+      ]
+    },
+    {
+      "vendor": "Chatbot.com",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Chatra",
+      "level": "F",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Added via the fingerprint-undercount analysis (disclosed in Method); 2 detections in this "
+      ]
+    },
+    {
+      "vendor": "Chatwoot",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Added via the fingerprint-undercount analysis (disclosed in Method); 2 detections in this "
+      ]
+    },
+    {
+      "vendor": "Crisp",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "CustomGPT.ai",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl "
+      ]
+    },
+    {
+      "vendor": "Decagon",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Dify.ai",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Multi-provider, BYOK, and local-model platform -- the per-deployment model is a customer c"
+      ]
+    },
+    {
+      "vendor": "Drift",
+      "level": "A",
+      "problems": [
+        "carries a hedging note: Product being sunset/replaced by '1mind' under Salesloft/Clari as of 2026; current live pa"
+      ]
+    },
+    {
+      "vendor": "Forethought",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Freshworks/Freshchat",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Genesys",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Gorgias",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "HelpCrunch",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Added via the fingerprint-undercount analysis (disclosed in Method); 1 detection in this s"
+      ]
+    },
+    {
+      "vendor": "HubSpot",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Intercom",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Kustomer",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "LiveChat",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "LivePerson",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Olark",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Re:amaze",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: A methodology document flagged this vendor's AI/model status as needing further checking; "
+      ]
+    },
+    {
+      "vendor": "Sierra",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "SiteGPT",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: UNVERIFIED BEYOND A THIRD-PARTY SUMMARY: we could not confirm this specific claim on SiteG"
+      ]
+    },
+    {
+      "vendor": "Tawk.to",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Tidio",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Voiceflow",
+      "level": "A",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Deploy-time model choice varies by customer configuration; added via extended vendor finge"
+      ]
+    },
+    {
+      "vendor": "Zendesk",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record"
+      ]
+    },
+    {
+      "vendor": "Zoho SalesIQ",
+      "level": "C",
+      "problems": [
+        "no date anywhere in the record",
+        "carries a hedging note: Added via the fingerprint-undercount analysis (disclosed in Method); 10 detections in this"
+      ]
+    }
+  ],
+  "n_records_with_issues": 31,
+  "level_distribution": {
+    "A": 17,
+    "C": 14,
+    "F": 1
+  },
+  "consequential_vendors": [
+    {
+      "vendor": "HubSpot",
+      "level": "A",
+      "sites": 143,
+      "share_of_vendor_detections": 51.4
+    },
+    {
+      "vendor": "Intercom",
+      "level": "A",
+      "sites": 28,
+      "share_of_vendor_detections": 10.1
+    },
+    {
+      "vendor": "Zendesk",
+      "level": "C",
+      "sites": 22,
+      "share_of_vendor_detections": 7.9
+    },
+    {
+      "vendor": "Freshworks/Freshchat",
+      "level": "A",
+      "sites": 16,
+      "share_of_vendor_detections": 5.8
+    },
+    {
+      "vendor": "LiveChat",
+      "level": "C",
+      "sites": 15,
+      "share_of_vendor_detections": 5.4
+    },
+    {
+      "vendor": "Tawk.to",
+      "level": "C",
+      "sites": 14,
+      "share_of_vendor_detections": 5.0
+    },
+    {
+      "vendor": "Gorgias",
+      "level": "A",
+      "sites": 14,
+      "share_of_vendor_detections": 5.0
+    },
+    {
+      "vendor": "LivePerson",
+      "level": "A",
+      "sites": 12,
+      "share_of_vendor_detections": 4.3
+    },
+    {
+      "vendor": "Crisp",
+      "level": "A",
+      "sites": 4,
+      "share_of_vendor_detections": 1.4
+    },
+    {
+      "vendor": "Drift",
+      "level": "A",
+      "sites": 3,
+      "share_of_vendor_detections": 1.1
+    },
+    {
+      "vendor": "Genesys",
+      "level": "C",
+      "sites": 3,
+      "share_of_vendor_detections": 1.1
+    },
+    {
+      "vendor": "Salesforce (Agentforce/LiveAgent)",
+      "level": "A",
+      "sites": 2,
+      "share_of_vendor_detections": 0.7
+    },
+    {
+      "vendor": "Ada",
+      "level": "A",
+      "sites": 2,
+      "share_of_vendor_detections": 0.7
+    }
+  ],
+  "where_a_re_coding_would_bite": "HubSpot alone carries 143 of 278 vendor detections and is coded Level A. If a second coder moved HubSpot to C, Level A attributions would fall from 224 to 81 -- more than the entire strict-fingerprint effect of M03. The registry's single-coder status is therefore not a formality.",
+  "stale_evidence_flagged_in_the_registry": {
+    "Drift": "Product being sunset/replaced by '1mind' under Salesloft/Clari as of 2026; current live page no longer names a model.",
+    "Chatbase": "Customer-selectable model (multi-provider), not a single vendor-fixed backend; added via extended vendor fingerprint re-scan (methodology-enhancement pass), 2 detections (nodesource.com, happybyte.gr) in this study's current crawl sample.",
+    "Botpress": "Customer-configurable model choice across OpenAI/Anthropic integrations; added via extended vendor fingerprint re-scan, 1 detection in this study's current crawl sample.",
+    "Voiceflow": "Deploy-time model choice varies by customer configuration; added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample. Lead sourced from a vendor-provided methodology document, not independently re-verified beyond this one press/story page.",
+    "Dify.ai": "Multi-provider, BYOK, and local-model platform -- the per-deployment model is a customer configuration choice, not a fixed vendor backend. Added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample.",
+    "SiteGPT": "UNVERIFIED BEYOND A THIRD-PARTY SUMMARY: we could not confirm this specific claim on SiteGPT's own first-party pages within this pass. A methodology document separately named a specific customer/model lead (CBS Bahamas / GPT-4) that has not been independently re-verified. Flagged for first-party reverification before being relied on; added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample.",
+    "CustomGPT.ai": "Added via extended vendor fingerprint re-scan, 0 detections in this study's current crawl sample.",
+    "Re:amaze": "A methodology document flagged this vendor's AI/model status as needing further checking; we were not able to find a model-family-naming first-party claim in this pass, hence Level C rather than A. Added via extended vendor fingerprint re-scan, 3 detections in this study's current crawl sample.",
+    "Zoho SalesIQ": "Added via the fingerprint-undercount analysis (disclosed in Method); 10 detections in this study's current crawl sample.",
+    "Brevo": "Added via the fingerprint-undercount analysis (disclosed in Method); 6 detections in this study's current crawl sample.",
+    "Chatwoot": "Added via the fingerprint-undercount analysis (disclosed in Method); 2 detections in this study's current crawl sample.",
+    "Chatra": "Added via the fingerprint-undercount analysis (disclosed in Method); 2 detections in this study's current crawl sample.",
+    "HelpCrunch": "Added via the fingerprint-undercount analysis (disclosed in Method); 1 detection in this study's current crawl sample."
+  },
+  "deliverables_when_unblocked": [
+    "annotation/m07_labels_<initials>.csv x2 (raw, independent, all 32 vendors)",
+    "annotation/m07_adjudication.csv with a reason per resolved disagreement",
+    "then: python3 wwwreviews/code/m07_vendor_annotation.py --score"
+  ]
+}

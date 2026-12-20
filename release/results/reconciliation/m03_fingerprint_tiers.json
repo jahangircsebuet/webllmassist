@@ -1,0 +1,350 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "fingerprint_tiers": {
+    "ada.support": {
+      "vendor": "Ada",
+      "tier": "chat_specific",
+      "basis": "Ada is a chat-only vendor.",
+      "confidence": "high"
+    },
+    "chatbot.com": {
+      "vendor": "Chatbot.com",
+      "tier": "chat_specific",
+      "basis": "Chatbot.com is a chat-only vendor.",
+      "confidence": "high"
+    },
+    "crisp.chat": {
+      "vendor": "Crisp",
+      "tier": "chat_specific",
+      "basis": "Crisp's chat host.",
+      "confidence": "high"
+    },
+    "decagon.ai": {
+      "vendor": "Decagon",
+      "tier": "chat_specific",
+      "basis": "Decagon is a conversational-AI-only vendor.",
+      "confidence": "high"
+    },
+    "forethought.ai": {
+      "vendor": "Forethought",
+      "tier": "chat_specific",
+      "basis": "Forethought is a support-AI-only vendor.",
+      "confidence": "high"
+    },
+    "freshchat.com": {
+      "vendor": "Freshworks/Freshchat",
+      "tier": "chat_specific",
+      "basis": "Freshchat is the chat product.",
+      "confidence": "high"
+    },
+    "freshworks.com": {
+      "vendor": "Freshworks/Freshchat",
+      "tier": "platform_general",
+      "basis": "Freshworks' general platform host across all their products.",
+      "confidence": "high"
+    },
+    "gorgias.chat": {
+      "vendor": "Gorgias",
+      "tier": "chat_specific",
+      "basis": "Gorgias' chat host, named for the product.",
+      "confidence": "high"
+    },
+    "gorgias.com": {
+      "vendor": "Gorgias",
+      "tier": "platform_general",
+      "basis": "Gorgias' general platform host.",
+      "confidence": "high"
+    },
+    "hs-scripts.com": {
+      "vendor": "HubSpot",
+      "tier": "platform_general",
+      "basis": "HubSpot tracking code. HubSpot's own docs (fetched 2026-12-17) state the chat widget 'is not included automatically' and that chat merely 'depends on' this code. Necessary, not sufficient.",
+      "confidence": "high (vendor doc)"
+    },
+    "hubspot.com": {
+      "vendor": "HubSpot",
+      "tier": "platform_general",
+      "basis": "js.hubspot.com / app.hubspot.com / js-eu1.hubspot.com serve forms, CTAs, web-interactives and the HubSpot app UI. No chat-specific meaning.",
+      "confidence": "high"
+    },
+    "intercomcdn.com": {
+      "vendor": "Intercom",
+      "tier": "platform_general",
+      "basis": "Intercom's general asset CDN; also serves Articles/Help Center.",
+      "confidence": "medium"
+    },
+    "js.driftt.com": {
+      "vendor": "Drift",
+      "tier": "chat_specific",
+      "basis": "Drift's widget loader.",
+      "confidence": "medium-high"
+    },
+    "kustomer.com": {
+      "vendor": "Kustomer",
+      "tier": "platform_general",
+      "basis": "Kustomer's general platform host.",
+      "confidence": "medium"
+    },
+    "kustomerapp.com": {
+      "vendor": "Kustomer",
+      "tier": "chat_specific",
+      "basis": "Kustomer's widget app host.",
+      "confidence": "medium-high"
+    },
+    "livechatinc.com": {
+      "vendor": "LiveChat",
+      "tier": "chat_specific",
+      "basis": "LiveChat's widget host.",
+      "confidence": "high"
+    },
+    "liveperson.net": {
+      "vendor": "LivePerson",
+      "tier": "platform_general",
+      "basis": "LivePerson's general platform host.",
+      "confidence": "medium"
+    },
+    "lpsnmedia.net": {
+      "vendor": "LivePerson",
+      "tier": "chat_specific",
+      "basis": "LivePerson's messaging media host.",
+      "confidence": "medium-high"
+    },
+    "mypurecloud.com": {
+      "vendor": "Genesys",
+      "tier": "chat_specific",
+      "basis": "Genesys Cloud; apps.mypurecloud.* serves the web messenger.",
+      "confidence": "medium"
+    },
+    "olark.com": {
+      "vendor": "Olark",
+      "tier": "chat_specific",
+      "basis": "Olark is a chat-only vendor.",
+      "confidence": "high"
+    },
+    "salesforceliveagent.com": {
+      "vendor": "Salesforce (Agentforce/LiveAgent)",
+      "tier": "chat_specific",
+      "basis": "Salesforce Live Agent chat host.",
+      "confidence": "high"
+    },
+    "service.force.com": {
+      "vendor": "Salesforce (Agentforce/LiveAgent)",
+      "tier": "platform_general",
+      "basis": "Salesforce Service Cloud generally, not chat-specific.",
+      "confidence": "medium"
+    },
+    "sierra.ai": {
+      "vendor": "Sierra",
+      "tier": "chat_specific",
+      "basis": "Sierra is a conversational-AI-only vendor.",
+      "confidence": "high"
+    },
+    "tawk.to": {
+      "vendor": "Tawk.to",
+      "tier": "chat_specific",
+      "basis": "tawk.to is a chat-only vendor.",
+      "confidence": "high"
+    },
+    "tidio.co": {
+      "vendor": "Tidio",
+      "tier": "chat_specific",
+      "basis": "Tidio is a chat-only vendor.",
+      "confidence": "high"
+    },
+    "usemessages.com": {
+      "vendor": "HubSpot",
+      "tier": "chat_specific",
+      "basis": "HubSpot's Conversations/Messages embed host; the product this host is named for IS the chat product. In this corpus it appears without any HubSpot tracking host on only 5 of 45 pages, consistent with being the chat layer loaded on top of the tracking code.",
+      "confidence": "medium-high"
+    },
+    "widget.drift.com": {
+      "vendor": "Drift",
+      "tier": "chat_specific",
+      "basis": "Drift's widget host.",
+      "confidence": "high"
+    },
+    "widget.intercom.io": {
+      "vendor": "Intercom",
+      "tier": "chat_specific",
+      "basis": "Intercom's Messenger widget host.",
+      "confidence": "high"
+    },
+    "zdassets.com": {
+      "vendor": "Zendesk",
+      "tier": "chat_specific",
+      "basis": "Zendesk's static.zdassets.com serves the Web Widget snippet. It also serves Help Center theme assets, so this tier is the least certain of the chat_specific set.",
+      "confidence": "medium"
+    },
+    "zendesk.com": {
+      "vendor": "Zendesk",
+      "tier": "platform_general",
+      "basis": "Zendesk's general platform/Help Center hostnames.",
+      "confidence": "high"
+    }
+  },
+  "hubspot": {
+    "attributions": 143,
+    "by_fingerprint_combination": {
+      "hubspot.com": 58,
+      "hubspot.com+usemessages.com": 31,
+      "hs-scripts.com": 19,
+      "hs-scripts.com+hubspot.com": 17,
+      "hs-scripts.com+hubspot.com+usemessages.com": 8,
+      "(none stored)": 5,
+      "usemessages.com": 4,
+      "hs-scripts.com+usemessages.com": 1
+    },
+    "strict_chat_specific": 44,
+    "loose_platform_only": 94,
+    "unreplayable": 5,
+    "headline": "94 of 143 HubSpot attributions (66%) rest on a HubSpot platform or tracking hostname with no chat-specific host present. Only 44 (31%) carry js.usemessages.com.",
+    "the_58": "58 pages matched on the bare `hubspot.com` fingerprint alone -- js.hubspot.com / app.hubspot.com / js-eu1.hubspot.com, which serve forms, CTAs, web-interactives and the app UI. On the stored evidence these are HubSpot-customer detections, not chat detections.",
+    "vendor_doc_basis": "HubSpot knowledge base, 'Install the HubSpot tracking code' (fetched 2026-12-17): the chat widget 'is not included automatically', and chat is listed as a feature that merely 'depends on' the tracking code.",
+    "usemessages_consistency_check": {
+      "pages_with_usemessages": 45,
+      "of_those_without_any_hubspot_tracking_host": 5,
+      "examples": [
+        "attekmi.com",
+        "benevity.org",
+        "limestonenetworks.com",
+        "minimax.hr",
+        "printavo.com"
+      ],
+      "reading": "js.usemessages.com appears without any HubSpot tracking host on only 5 of 45 pages (11%), and one of those 5 hit the 25-host storage cap. That is what you would expect of a chat layer loaded on top of the tracking code, and is why we treat it, rather than hs-scripts.com, as the chat-specific signal.",
+      "attribution_race_observed": "45 pages carry js.usemessages.com but only 44 are attributed to HubSpot. limestonenetworks.com carries both HubSpot and LiveChat hosts and detect()'s set-iteration order handed it to LiveChat -- defect D1 of E04, observed in the wild."
+    }
+  },
+  "per_vendor": {
+    "Ada": {
+      "strict": 2
+    },
+    "Crisp": {
+      "strict": 4
+    },
+    "Drift": {
+      "strict": 3
+    },
+    "Freshworks/Freshchat": {
+      "strict": 11,
+      "loose only": 5
+    },
+    "Genesys": {
+      "strict": 3
+    },
+    "Gorgias": {
+      "strict": 14
+    },
+    "HubSpot": {
+      "loose only": 94,
+      "strict": 44,
+      "UNREPLAYABLE (firing host dropped by the 25-host storage cap)": 5
+    },
+    "Intercom": {
+      "strict": 25,
+      "UNREPLAYABLE (firing host dropped by the 25-host storage cap)": 3
+    },
+    "LiveChat": {
+      "strict": 15
+    },
+    "LivePerson": {
+      "strict": 12
+    },
+    "Salesforce (Agentforce/LiveAgent)": {
+      "strict": 2
+    },
+    "Tawk.to": {
+      "strict": 14
+    },
+    "Zendesk": {
+      "strict": 22
+    }
+  },
+  "vendor_counts": {
+    "loose": {
+      "HubSpot": 143,
+      "Intercom": 28,
+      "Zendesk": 22,
+      "Freshworks/Freshchat": 16,
+      "LiveChat": 15,
+      "Tawk.to": 14,
+      "Gorgias": 14,
+      "LivePerson": 12,
+      "Crisp": 4,
+      "Genesys": 3,
+      "Drift": 3,
+      "Ada": 2,
+      "Salesforce (Agentforce/LiveAgent)": 2
+    },
+    "strict": {
+      "HubSpot": 44,
+      "Intercom": 25,
+      "Zendesk": 22,
+      "LiveChat": 15,
+      "Tawk.to": 14,
+      "Gorgias": 14,
+      "LivePerson": 12,
+      "Freshworks/Freshchat": 11,
+      "Crisp": 4,
+      "Genesys": 3,
+      "Drift": 3,
+      "Ada": 2,
+      "Salesforce (Agentforce/LiveAgent)": 2
+    }
+  },
+  "rates": {
+    "vendor_branch_loose": {
+      "k": 278,
+      "n": 4806,
+      "pct": 5.78,
+      "ci": [
+        5.12,
+        6.43
+      ]
+    },
+    "vendor_branch_strict": {
+      "k": 171,
+      "n": 4806,
+      "pct": 3.56,
+      "ci": [
+        3.04,
+        4.08
+      ]
+    },
+    "combined_loose": {
+      "k": 839,
+      "n": 4806,
+      "pct": 17.46,
+      "ci": [
+        16.38,
+        18.58
+      ]
+    },
+    "combined_strict": {
+      "k": 732,
+      "n": 4806,
+      "pct": 15.23,
+      "ci": [
+        14.27,
+        16.27
+      ]
+    },
+    "note": "The combined strict figure keeps the generic branch untouched. It is an ALTERNATIVE detector configuration, not a corrected estimate: the strict pass has not been validated against human labels any more than the loose one has."
+  },
+  "evidence_level_mix": {
+    "loose": {
+      "A": 224,
+      "C": 54
+    },
+    "strict": {
+      "A": 117,
+      "C": 54
+    },
+    "effect": "Level A falls from 224 to 117 attributions, because HubSpot -- a Level A vendor -- supplies most of the loss. The disclosure-level mix in Table 1 is therefore substantially an artifact of one vendor's marketing tag."
+  },
+  "limits": [
+    "The strict pass can only subtract. detect() computes generic_hit and then discards it whenever a provider matched, so a page demoted here cannot be rescued by the DOM branch even if that branch would have fired. The true strict-combined figure is therefore a LOWER bound on what the same pipeline with full logging would produce.",
+    "Only hostnames were stored, not paths, so js.hubspot.com/web-interactives-embed.js is indistinguishable from any other js.hubspot.com resource.",
+    "8 attributions across all vendors cannot be replayed at all because the firing host was dropped by the 25-host storage cap.",
+    "The tiering is a documented judgement, not a measurement. Where a host's tier is uncertain (zdassets.com, intercomcdn.com, mypurecloud.com) the confidence field says so, and a reviewer can re-tier and re-run."
+  ]
+}

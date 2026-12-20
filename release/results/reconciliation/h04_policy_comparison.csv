@@ -1,0 +1,15 @@
+case,robots.txt response,rfc9309_decision,tells_us_publisher_intent,stdlib_as_run,rfc9309_reference,conservative_200_only,explicit_disallow_only
+C01,"200, 'User-agent: * / Disallow: /'",SKIP,YES,SKIP,SKIP,SKIP,SKIP
+C02,"200, 'User-agent: * / Disallow: /private'",FETCH,YES,FETCH,FETCH,FETCH,FETCH
+C03,"200, empty file",FETCH,YES,FETCH,FETCH,FETCH,FETCH
+C04,"200, group naming the crawler by its product token",SKIP,YES,FETCH,SKIP,SKIP,SKIP
+C05,401 Unauthorized,FETCH,NO,SKIP,FETCH,SKIP,FETCH
+C06,403 Forbidden,FETCH,NO,SKIP,FETCH,SKIP,FETCH
+C07,404 Not Found,FETCH,NO,FETCH,FETCH,SKIP,FETCH
+C08,429 Too Many Requests,FETCH,"NO about policy, YES about load",FETCH,FETCH,SKIP,FETCH
+C09,500 Internal Server Error,SKIP,NO,SKIP,SKIP,SKIP,FETCH
+C10,503 Service Unavailable,SKIP,NO,SKIP,SKIP,SKIP,FETCH
+C11,302 -> 200 with a blocking rule,SKIP,YES,SKIP,SKIP,SKIP,SKIP
+C12,redirect loop beyond 5 hops,FETCH,NO,SKIP,FETCH,SKIP,FETCH
+C13,DNS failure / connection refused / TLS error,SKIP,NO,FETCH,SKIP,SKIP,FETCH
+C14,request times out,SKIP,NO,FETCH,SKIP,SKIP,FETCH

@@ -1,0 +1,13 @@
+path,description,sha256_prefix,bytes,lines,mtime_utc
+data/tranco_full.csv,Tranco list snapshot (full 1M; top-100k used),866f9bd265feb122,"22,325,477",1000000,2026-12-20 09:46 UTC
+data/domain_manifest.jsonl,"original cohort manifest, seed 1337, 300/decile",c88f3fe10f2bdaf1,"481,154",3000,2026-12-20 09:46 UTC
+data/domain_manifest_extended.jsonl,"extension manifest, seed 4242, 750/decile",03f8a9b19865502a,"1,271,607",7500,2026-12-20 09:46 UTC
+data/vendor_evidence.json,32-vendor disclosure registry,9c71e9b9a5caf9b7,"11,373",,2026-12-20 09:46 UTC
+output/widgets.jsonl,original crawl output,d8a37feed6709afe,"1,135,490",3000,2026-12-20 09:46 UTC
+output/widgets_extended.jsonl,extension crawl output,47a887a89561230b,"3,250,855",8233,2026-12-20 09:46 UTC
+output/robots_audit_sample.jsonl,stage-1 preliminary robots check (requests + UA),f2a5860039192d98,"38,526",300,2026-12-20 09:46 UTC
+output/robots_audit_urllib_replay.jsonl,stage-2 true-code-path robots replay,242d2a19f7919624,"37,412",300,2026-12-20 09:46 UTC
+output/recrawl_skipped_corrected.jsonl,stage-3 recheck + corrected re-fetch,976fb62db0caa392,"123,934",300,2026-12-20 09:46 UTC
+writeup/webllmassist.tex,manuscript treated as the submitted baseline,MISSING,,,
+writeup/refs.bib,bibliography,MISSING,,,
+paper/webllmassist.tex,"SUPERSEDED 3,000-domain draft",MISSING,,,

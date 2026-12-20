@@ -1,0 +1,50 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "principle": "Release what lets a reader check our claims. Withhold what would leak confidential review material, re-identify an annotator, or hand someone a ready-made target list.",
+  "RELEASE": [
+    {
+      "path": "wwwreviews/code/**",
+      "why": "the analysis itself; no secrets"
+    },
+    {
+      "path": "wwwreviews/tests/**",
+      "why": "the fixtures are hand-written HTML we wrote"
+    },
+    {
+      "path": "results/e01_*, e02_*, e03_*, e04_rule_registry.json, e09_*, e10_*, m03_*, m04_*, m06_*, m09_*",
+      "why": "derived aggregates and rule definitions"
+    },
+    {
+      "path": "results/e04_rule_firings.csv",
+      "why": "per-domain rule firings on public landing pages; the domains are public Tranco entries and the hosts are public third-party resources"
+    },
+    {
+      "path": "annotation/m01_codebook.md, m07_vendor_codebook.md, m08_filter_codebook.md",
+      "why": "codebooks are the most reusable part of this work"
+    },
+    {
+      "path": "results/m10_requirements.lock",
+      "why": "reproducibility"
+    }
+  ],
+  "WITHHOLD": [
+    {
+      "path": "the reviews themselves and WebLLMAssist_WWW2027_Review_Address_Action_Plan.md",
+      "why": "confidential peer-review material. Not in this workspace, must not be committed to a public repository, and must not be sent to any external service."
+    },
+    {
+      "path": "annotation/m01_labels_*.csv, m07_labels_*.csv, m08_labels_*.csv",
+      "why": "raw individual annotator labels. Release the adjudicated set and the agreement statistics; keep per-annotator files internal unless the annotators consent."
+    },
+    {
+      "path": "annotation/*_manifest.csv and m07_vendor_evidence_pack.csv",
+      "why": "these map opaque sample ids to domains AND carry the hidden detector predictions / existing levels. Releasing them before annotation would unblind a future replication."
+    },
+    {
+      "path": "results/m08_unambiguous_errors.csv",
+      "why": "REVIEW BEFORE RELEASE. It is a list of domains excluded as adult/gambling/piracy. The entries flagged as errors are benign, but the file's provenance makes it a category list. Release only the error rows, not the full flagged frame."
+    }
+  ],
+  "CONTAINS_NO_PERSONAL_DATA": "The crawl stored page titles, script/iframe hostnames and fetch statuses for landing pages. No user data, no cookies, no form contents, no authenticated content. One personal datum does appear: the contact email address embedded in the crawler's User-Agent, which is the authors' own and is deliberately public.",
+  "ARTIFACT_RELEASE_NOT_AUTHORISED_YET": "Nothing here is published. The paper should not claim an artifact release until the authors have approved the contents and a venue-appropriate archive exists."
+}

@@ -1,0 +1,201 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "scope_caveat": "Every estimate here takes the detector at face value. M02's measurement-error adjustment does not exist yet, so none of these is a corrected prevalence -- they are corrected-for-missingness rates of DETECTOR POSITIVES.",
+  "outcome_by_decile": "results/m09_outcome_by_decile.csv",
+  "missingness_models": {
+    "fetched": {
+      "n": 10500,
+      "pseudo_r2_mcfadden": 0.00118,
+      "terms": {
+        "log10_rank": {
+          "odds_ratio": 0.8472,
+          "ci": [
+            0.7754,
+            0.9256
+          ],
+          "p": 0.00023941412618847996
+        },
+        "extension_cohort": {
+          "odds_ratio": 1.0851,
+          "ci": [
+            0.9965,
+            1.1816
+          ],
+          "p": 0.06031833308450861
+        }
+      },
+      "auc": 0.5228
+    },
+    "robots_skipped": {
+      "n": 10500,
+      "pseudo_r2_mcfadden": 0.0015,
+      "terms": {
+        "log10_rank": {
+          "odds_ratio": 1.2323,
+          "ci": [
+            1.1174,
+            1.3589
+          ],
+          "p": 2.862581890307467e-05
+        },
+        "extension_cohort": {
+          "odds_ratio": 0.9378,
+          "ci": [
+            0.857,
+            1.0261
+          ],
+          "p": 0.16195360828598837
+        }
+      },
+      "auc": 0.5209
+    },
+    "errored": {
+      "n": 10500,
+      "pseudo_r2_mcfadden": 0.00361,
+      "terms": {
+        "log10_rank": {
+          "odds_ratio": 0.7665,
+          "ci": [
+            0.6907,
+            0.8506
+          ],
+          "p": 5.56788185512056e-07
+        },
+        "extension_cohort": {
+          "odds_ratio": 0.8216,
+          "ci": [
+            0.7405,
+            0.9115
+          ],
+          "p": 0.00020731969919589785
+        }
+      },
+      "auc": 0.5478
+    }
+  },
+  "composition_shift": {
+    "models": {
+      "skipped_robots_disallow": {
+        "odds_ratio": 1.2321,
+        "ci": [
+          1.1173,
+          1.3587
+        ],
+        "p": 2.8962955908896463e-05
+      },
+      "errored": {
+        "odds_ratio": 0.7664,
+        "ci": [
+          0.6907,
+          0.8505
+        ],
+        "p": 5.410109329780346e-07
+      }
+    },
+    "finding": "The overall fetch-success rate barely moves with popularity, but its composition does: robots-skips rise with rank while errors fall. So the REASON a domain is missing changes systematically across the frame even though the RATE of being missing does not -- which is exactly the condition under which a flat missingness rate gives false comfort."
+  },
+  "prevalence_models": {
+    "linear_log_rank": {
+      "n": 4806,
+      "pseudo_r2_mcfadden": 0.00036,
+      "terms": {
+        "log10_rank": {
+          "odds_ratio": 0.9017,
+          "ci": [
+            0.7691,
+            1.0573
+          ],
+          "p": 0.2026403128432519
+        }
+      },
+      "auc": 0.5139
+    },
+    "quadratic": {
+      "n": 4806,
+      "pseudo_r2_mcfadden": 0.00045,
+      "terms": {
+        "log10_rank": {
+          "odds_ratio": 0.5835,
+          "ci": [
+            0.1596,
+            2.1336
+          ],
+          "p": 0.4154694701097671
+        },
+        "log10_rank_sq": {
+          "odds_ratio": 1.0555,
+          "ci": [
+            0.8993,
+            1.2389
+          ],
+          "p": 0.5085260111285292
+        }
+      },
+      "auc": 0.5138
+    },
+    "decile_linear_trend": {
+      "n": 4806,
+      "pseudo_r2_mcfadden": 0.00038,
+      "terms": {
+        "decile_linear_trend": {
+          "odds_ratio": 0.9826,
+          "ci": [
+            0.9568,
+            1.009
+          ],
+          "p": 0.19384903831644884
+        }
+      },
+      "auc": 0.5242
+    },
+    "nonlinearity_lr_test": {
+      "lr_statistic": 0.4251,
+      "df": 1,
+      "p": 0.514427742989835,
+      "reading": "tests whether prevalence bends with rank rather than only sloping"
+    }
+  },
+  "ipw": {
+    "estimate_pct": 17.423,
+    "ci_pct": [
+      16.426,
+      18.495
+    ],
+    "unadjusted_pct": 17.457,
+    "weight_summary": {
+      "min": 0.7495,
+      "max": 1.0755,
+      "ratio_max_min": 1.435,
+      "cv": 0.0433
+    },
+    "kish_effective_n": 4797.0,
+    "actual_n": 4806,
+    "ess_fraction": 0.9981,
+    "VERDICT": "IPW moves the estimate by 0.034 pp, which is nothing, and that is the finding rather than a reassurance. The fetch-success model's AUC is 0.5228, i.e. popularity rank and cohort barely predict whether a domain was fetched, so there is almost no variation for IPW to reweight. The adjustment is therefore uninformative: it does NOT show the missingness is ignorable, it shows our observed covariates cannot detect whether it is. The things that plausibly drive missingness -- WAF configuration, CDN vendor, hosting region, how security-hardened a site is -- are not in our data at all. We report IPW to show it was tried and to show why it settles nothing."
+  },
+  "mnar_sensitivity": {
+    "observed_rate_among_fetched_pct": 17.46,
+    "n_fetched": 4806,
+    "n_never_observed": 5694,
+    "unobserved_share_pct": 54.23,
+    "non_identified_bounds_pct": [
+      7.99,
+      62.22
+    ],
+    "tipping_points": {
+      "frame_rate_0.100": 0.0371,
+      "frame_rate_0.125": 0.0832,
+      "frame_rate_0.150": 0.1293,
+      "frame_rate_0.175": 0.1754,
+      "frame_rate_0.200": 0.2215,
+      "frame_rate_0.250": 0.3137
+    },
+    "reading": "To pull the frame-level rate down to 12.5%, the 5,694 unobserved domains would have to carry widgets at 8.3% -- entirely possible. The one direct piece of evidence we have on this is the corrected robots re-fetch: the recovered domains detected at 14.3% against 17.5% among originally-fetched ones, i.e. LOWER, which points the same way as the lower half of the bound. One 300-domain sample of one of the three missing strata is not enough to resolve it.",
+    "what_would_resolve_it": "H02 -- recovering a representative slice of the robots-skipped and errored strata and measuring them directly, rather than assuming anything about them."
+  },
+  "conclusion": {
+    "popularity": "We find no monotone association between popularity and detection. The interval on the linear term bounds the effect at roughly [0.7691, 1.0573] odds per decade of rank, and the quadratic term does not improve fit. We report this as a bound on a hidden effect, not as evidence of absence -- and note that a contemporaneous top-100k census with a validated 43-heuristic detector does find a popularity gradient for its feature, so detector resolution is a live alternative explanation.",
+    "missingness": "Not ignorable, and our covariates cannot tell us how far from ignorable. IPW on rank and cohort changes the estimate by under 0.1 pp because those covariates barely predict fetch success. The frame-level rate stays non-identified across [7.99, 62.22]%.",
+    "what_we_therefore_report": "A complete-case detector-positive rate over the 4,806 fetched pages, with the bounds stated alongside it. Not a population estimate for the Tranco top-100k."
+  }
+}

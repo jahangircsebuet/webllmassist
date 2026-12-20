@@ -1,0 +1,99 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "supersedes": "The 'unrecoverable' list in results/e11_metadata_sync.json: 5 items -> 1 recovered, 1 reframed as a larger finding, 3 confirmed unrecoverable.",
+  "1_crawl_environment": {
+    "status": "RECOVERED",
+    "python": "3.14 (the crawl logs record python3.14; this host runs 3.14.6)",
+    "playwright": "1.64.0",
+    "playwright_installed": "2026-10-14 02:13",
+    "browser_builds_on_disk": {
+      ".links": "2026-10-14 02:13",
+      "chromium-1248": "2026-10-14 02:13",
+      "chromium_headless_shell-1248": "2026-10-14 02:13",
+      "ffmpeg-1013": "2026-10-14 02:13"
+    },
+    "chromium_version_reported_by_that_build": "156.0.8078.4",
+    "crawl_output_dates": {
+      "original_crawl_output": "2026-12-20 02:46",
+      "extension_crawl_output": "2026-12-20 02:46"
+    },
+    "argument": "Playwright and its bundled Chromium build were installed 2026-10-14 02:13. Both crawls finished AFTER that (2026-12-20 02:46 and 2026-12-20 02:46), and there is exactly one Chromium build in the Playwright cache, with no later install. The crawl therefore ran on the versions above, and E11's claim that the environment is unpinned is superseded: it was not *declared*, but it is *determinable*.",
+    "only_one_chromium_build_on_disk": true,
+    "caveat": "This is an inference from install timestamps on one host, not a recorded lockfile. It is strong enough to state the versions with the reasoning shown; it would not survive the machine being rebuilt. Future runs use results/m10_requirements.lock.",
+    "consequence_for_H05": "H05 said between-snapshot drift could not be attributed because the browser version was unknown. That blocker is now removed for the October-to-October comparison: both crawls used the same Chromium build, so any disagreement between them is site drift or page non-determinism, not browser drift. A FUTURE re-fetch will use a newer browser, and that comparison still needs the caveat."
+  },
+  "2_tranco_list": {
+    "status": "ID NOT RECOVERED, but the list is IDENTIFIED AS NON-STANDARD",
+    "our_file": {
+      "path": "data/tranco_full.csv",
+      "rows": 1000000,
+      "mtime": "2026-12-20 02:46",
+      "line_endings": "CRLF",
+      "top_10": [
+        "1,google.com",
+        "2,gtld-servers.net",
+        "3,microsoft.com",
+        "4,facebook.com",
+        "5,cloudflare.com",
+        "6,googleapis.com",
+        "7,mail.ru",
+        "8,youtube.com",
+        "9,apple.com",
+        "10,amazonaws.com"
+      ]
+    },
+    "what_was_checked": [
+      {
+        "list_id": "N26LW",
+        "date": "2026-10-13",
+        "kind": "default daily/30-day",
+        "created_on": "2026-10-13T22:00:02",
+        "top_3": [
+          "google.com",
+          "cloudflare.com",
+          "gstatic.com"
+        ],
+        "matches_ours": false
+      },
+      {
+        "list_id": "N26XW",
+        "date": "2026-10-14",
+        "kind": "default daily/30-day",
+        "created_on": "2026-10-14T22:00:02",
+        "note": "created 20 h AFTER our file's mtime, so it could not be the source",
+        "matches_ours": false
+      },
+      {
+        "list_id": "Q2YK4",
+        "date": "2026-10-13",
+        "kind": "subdomains=true variant",
+        "top_3": [
+          "google.com",
+          "cloudflare.com",
+          "gstatic.com"
+        ],
+        "matches_ours": false
+      }
+    ],
+    "decisive_evidence": {
+      "test": "Tranco's /api/ranks/domain endpoint for our list's rank-2 domain",
+      "domain": "gtld-servers.net",
+      "our_rank": 2,
+      "standard_tranco_rank_last_30_days": "35-40",
+      "conclusion": "Our file ranks a DNS-infrastructure domain at position 2 that every standard Tranco list ranks in the 30s. That is a structural difference in how the list was built, not a difference of a day or two. No default configuration produces our ordering."
+    },
+    "what_this_means": [
+      "The list was generated with a CUSTOM configuration (different providers, combination method, or filtering) via Tranco's /lists/create endpoint, which issues its own permanent ID. Only whoever created it holds that ID -- it is in their Tranco account or their browser download history.",
+      "The paper describes the frame as 'a public Tranco snapshot' and cites Le Pochat et al. A reader following that citation gets a DIFFERENT list from the one we used. That is a methods disclosure the paper currently does not make, and it is a larger problem than the missing ID.",
+      "It also bears on what 'popularity decile' means. A list that ranks gtld-servers.net second is weighted toward DNS resolution volume rather than site visits, so our deciles may not stratify 'website popularity' in the sense a reader assumes. This is consistent with something already visible in the data: the infrastructure blocklist IB-001 had to remove 3,570 domains, which is a lot for a list of consumer websites."
+    ],
+    "action_for_authors": "Supply the custom list ID (or the /lists/create configuration) from the Tranco account used. If it cannot be produced, the paper must say the list was custom-configured and is not reproducible from the citation, and should re-examine whether the decile strata mean what the analysis assumes.",
+    "network_use": "tranco-list.eu public API and list downloads, rate limited, for list identification only."
+  },
+  "3_still_unrecoverable": {
+    "per_domain_exclusion_log": "Neither sampler logs its exclusion decisions; only the surviving manifest is written. Re-running CF-001/IB-001 over the pinned snapshot reproduces the eligible frame, which bounds but does not replace the log.",
+    "which_generic_selector_fired": "detect() records only the boolean generic_hit, and no DOM or screenshot was retained. Unrecoverable for all 561 generic-only positives without a re-fetch, which would be a different snapshot.",
+    "keyword_list_edit_history": "The regex in version control is byte-identical in both samplers, so the rule that ran is known exactly. Whether it was edited mid-study is not recorded anywhere."
+  },
+  "e11_status_after_this": "Still PARTLY DONE. The remaining blocker is no longer five unknowns but two author actions: supply the custom Tranco list ID, and decide the OpenReview abstract question. Everything else is either recovered or documented as structurally unrecoverable."
+}

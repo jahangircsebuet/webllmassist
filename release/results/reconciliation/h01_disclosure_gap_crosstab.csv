@@ -1,0 +1,5 @@
+detection_evidence,vendor_disclosure_level,site_title_mentions_ai,no_observable_site_evidence,total,pct_with_any_site_signal
+generic_only,n/a,17,544,561,3.03
+negative,n/a,48,3919,3967,1.21
+vendor,A,25,199,224,11.16
+vendor,C,2,52,54,3.7

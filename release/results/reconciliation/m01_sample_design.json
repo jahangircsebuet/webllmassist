@@ -1,0 +1,108 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "SAMPLE BUILT. LABELS BLOCKED -- requires two human annotators.",
+  "seed": 20261217,
+  "frame": "the 4,806 successfully fetched landing pages, deduplicated first-ok-wins",
+  "n_sampled": 500,
+  "target_allocation": {
+    "generic_only": 200,
+    "vendor": 100,
+    "negative": 200
+  },
+  "achieved_by_branch": {
+    "negative": 200,
+    "generic_only": 200,
+    "vendor": 100
+  },
+  "achieved_by_popularity_band": {
+    "head (deciles 1-3)": 156,
+    "tail (8-10)": 135,
+    "body (4-7)": 209
+  },
+  "strata": [
+    {
+      "detection_branch": "generic_only",
+      "popularity_band": "body (4-7)",
+      "stratum_size": 216,
+      "sampled": 77,
+      "inclusion_probability": 0.356481,
+      "design_weight": 2.8052
+    },
+    {
+      "detection_branch": "generic_only",
+      "popularity_band": "head (deciles 1-3)",
+      "stratum_size": 186,
+      "sampled": 66,
+      "inclusion_probability": 0.354839,
+      "design_weight": 2.8182
+    },
+    {
+      "detection_branch": "generic_only",
+      "popularity_band": "tail (8-10)",
+      "stratum_size": 159,
+      "sampled": 57,
+      "inclusion_probability": 0.358491,
+      "design_weight": 2.7895
+    },
+    {
+      "detection_branch": "vendor",
+      "popularity_band": "body (4-7)",
+      "stratum_size": 134,
+      "sampled": 48,
+      "inclusion_probability": 0.358209,
+      "design_weight": 2.7917
+    },
+    {
+      "detection_branch": "vendor",
+      "popularity_band": "head (deciles 1-3)",
+      "stratum_size": 83,
+      "sampled": 30,
+      "inclusion_probability": 0.361446,
+      "design_weight": 2.7667
+    },
+    {
+      "detection_branch": "vendor",
+      "popularity_band": "tail (8-10)",
+      "stratum_size": 61,
+      "sampled": 22,
+      "inclusion_probability": 0.360656,
+      "design_weight": 2.7727
+    },
+    {
+      "detection_branch": "negative",
+      "popularity_band": "body (4-7)",
+      "stratum_size": 1675,
+      "sampled": 84,
+      "inclusion_probability": 0.050149,
+      "design_weight": 19.9405
+    },
+    {
+      "detection_branch": "negative",
+      "popularity_band": "head (deciles 1-3)",
+      "stratum_size": 1182,
+      "sampled": 60,
+      "inclusion_probability": 0.050761,
+      "design_weight": 19.7
+    },
+    {
+      "detection_branch": "negative",
+      "popularity_band": "tail (8-10)",
+      "stratum_size": 1110,
+      "sampled": 56,
+      "inclusion_probability": 0.05045,
+      "design_weight": 19.8214
+    }
+  ],
+  "blinding": "m01_worksheet.csv carries only the opaque sample id, the domain and the page title recorded at crawl time. Branch, vendor and widget_present live only in m01_sample_manifest.csv, which annotators must not open.",
+  "why_oversample_positives": "Precision on each branch is the quantity reviewers asked for, and the generic branch carries 66.9% of detections, so it gets the largest allocation. The 200 predicted negatives estimate recall. Design weights restore the true frame proportions in M02 -- the raw sample is NOT representative and its unweighted rates must never be reported.",
+  "what_this_cannot_do": [
+    "It cannot tell us anything about the 3,412 robots-skipped, 2,087 errored or 195 never-attempted domains.",
+    "It cannot establish whether any widget is generative; no label in the codebook is about AI.",
+    "Annotation happens ~2 months after the crawl (2026-10 vs 2026-12), so a page may have changed. The codebook's `unknown` option and the evidence notes are how that shows up rather than contaminating the estimate silently. M02 reports the disagreement-with-snapshot rate separately."
+  ],
+  "deliverables_when_unblocked": [
+    "annotation/m01_labels_<initials>.csv x2 (raw, independent)",
+    "annotation/m01_adjudication.csv",
+    "then: python3 wwwreviews/code/m02_detector_accuracy.py"
+  ]
+}

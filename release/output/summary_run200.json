@@ -1,0 +1,80 @@
+{
+  "candidate_domains": 200,
+  "fetched_ok": 96,
+  "skipped_robots_disallow": 62,
+  "errored": 42,
+  "chat_widget_prevalence_among_fetched": {
+    "mean": 0.19791666666666666,
+    "lo": 0.125,
+    "hi": 0.28125,
+    "n": 96
+  },
+  "note": "Prevalence is of ANY detected chat widget (evidence levels D/E only); this pilot performed no first-party/vendor documentation verification, so NO Level A-C 'confirmed generative/LLM-backed' claim can be made here. See README for the evidence-level caveat.",
+  "provider_fingerprint_hits": {
+    "HubSpot": 4,
+    "Crisp": 1,
+    "Zendesk": 1
+  },
+  "prevalence_by_popularity_decile": {
+    "1": {
+      "mean": 0.25,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n": 12
+    },
+    "2": {
+      "mean": 0.38461538461538464,
+      "lo": 0.15384615384615385,
+      "hi": 0.6923076923076923,
+      "n": 13
+    },
+    "3": {
+      "mean": 0.1111111111111111,
+      "lo": 0.0,
+      "hi": 0.3333333333333333,
+      "n": 9
+    },
+    "4": {
+      "mean": 0.14285714285714285,
+      "lo": 0.0,
+      "hi": 0.42857142857142855,
+      "n": 7
+    },
+    "5": {
+      "mean": 0.2,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n": 10
+    },
+    "6": {
+      "mean": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n": 5
+    },
+    "7": {
+      "mean": 0.25,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n": 12
+    },
+    "8": {
+      "mean": 0.09090909090909091,
+      "lo": 0.0,
+      "hi": 0.2727272727272727,
+      "n": 11
+    },
+    "9": {
+      "mean": 0.2222222222222222,
+      "lo": 0.0,
+      "hi": 0.5555555555555556,
+      "n": 9
+    },
+    "10": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 8
+    }
+  }
+}

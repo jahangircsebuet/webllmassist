@@ -1,0 +1,642 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "dedup_policy": "first_ok_wins",
+  "tables": {
+    "T1_flow": {
+      "candidates": 10500,
+      "attempted": 10305,
+      "fetched": 4806,
+      "skipped_robots": 3412,
+      "errored": 2087,
+      "no_outcome": 195,
+      "positives": 839,
+      "vendor": 278,
+      "generic_only": 561,
+      "negatives": 3967,
+      "prevalence_ci": {
+        "mean": 0.17457344985434872,
+        "lo": 0.1645859342488556,
+        "hi": 0.18518518518518517,
+        "n": 4806
+      },
+      "evidence_levels": {
+        "E_generic_only": 561,
+        "F_no_signal": 3967,
+        "A": 224,
+        "C": 54
+      }
+    },
+    "T2_decile": {
+      "1": {
+        "n": 529,
+        "pct": 18.1,
+        "lo": 15.1,
+        "hi": 21.6
+      },
+      "2": {
+        "n": 435,
+        "pct": 16.8,
+        "lo": 13.3,
+        "hi": 20.5
+      },
+      "3": {
+        "n": 487,
+        "pct": 20.5,
+        "lo": 17.2,
+        "hi": 24.2
+      },
+      "4": {
+        "n": 494,
+        "pct": 18.4,
+        "lo": 15.0,
+        "hi": 21.9
+      },
+      "5": {
+        "n": 496,
+        "pct": 15.7,
+        "lo": 12.5,
+        "hi": 19.0
+      },
+      "6": {
+        "n": 524,
+        "pct": 17.4,
+        "lo": 14.1,
+        "hi": 20.6
+      },
+      "7": {
+        "n": 511,
+        "pct": 17.6,
+        "lo": 14.5,
+        "hi": 20.7
+      },
+      "8": {
+        "n": 501,
+        "pct": 17.6,
+        "lo": 14.2,
+        "hi": 21.0
+      },
+      "9": {
+        "n": 443,
+        "pct": 16.3,
+        "lo": 13.1,
+        "hi": 19.6
+      },
+      "10": {
+        "n": 386,
+        "pct": 15.5,
+        "lo": 11.9,
+        "hi": 19.4
+      }
+    },
+    "T3_fetch_x_decile": {
+      "1": {
+        "fetched": 529,
+        "robots_skip": 299,
+        "errored": 222,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "2": {
+        "fetched": 435,
+        "robots_skip": 323,
+        "errored": 292,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "3": {
+        "fetched": 487,
+        "robots_skip": 334,
+        "errored": 229,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "4": {
+        "fetched": 494,
+        "robots_skip": 335,
+        "errored": 221,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "5": {
+        "fetched": 496,
+        "robots_skip": 346,
+        "errored": 208,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "6": {
+        "fetched": 524,
+        "robots_skip": 328,
+        "errored": 198,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "7": {
+        "fetched": 511,
+        "robots_skip": 340,
+        "errored": 199,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "8": {
+        "fetched": 501,
+        "robots_skip": 390,
+        "errored": 159,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "9": {
+        "fetched": 443,
+        "robots_skip": 423,
+        "errored": 184,
+        "no_outcome": 0,
+        "total": 1050
+      },
+      "10": {
+        "fetched": 386,
+        "robots_skip": 294,
+        "errored": 175,
+        "no_outcome": 195,
+        "total": 1050
+      }
+    },
+    "T4_tranco_strata": {
+      "1": {
+        "n": 1050,
+        "min": 3,
+        "median": 5065,
+        "max": 9992
+      },
+      "2": {
+        "n": 1050,
+        "min": 10013,
+        "median": 15080,
+        "max": 19994
+      },
+      "3": {
+        "n": 1050,
+        "min": 20002,
+        "median": 25141,
+        "max": 29998
+      },
+      "4": {
+        "n": 1050,
+        "min": 30013,
+        "median": 34890,
+        "max": 39999
+      },
+      "5": {
+        "n": 1050,
+        "min": 40038,
+        "median": 45223,
+        "max": 49994
+      },
+      "6": {
+        "n": 1050,
+        "min": 50001,
+        "median": 54687,
+        "max": 59978
+      },
+      "7": {
+        "n": 1050,
+        "min": 60003,
+        "median": 65105,
+        "max": 69986
+      },
+      "8": {
+        "n": 1050,
+        "min": 70006,
+        "median": 74877,
+        "max": 79994
+      },
+      "9": {
+        "n": 1050,
+        "min": 80049,
+        "median": 84881,
+        "max": 89997
+      },
+      "10": {
+        "n": 1050,
+        "min": 90001,
+        "median": 95071,
+        "max": 99981
+      }
+    },
+    "T5_error_types": {
+      "Page-load timeout (15s)": {
+        "1": 50,
+        "2": 36,
+        "3": 46,
+        "4": 46,
+        "5": 39,
+        "6": 37,
+        "7": 36,
+        "8": 28,
+        "9": 39,
+        "10": 39
+      },
+      "Generic navigation error (DNS/TLS/refused)": {
+        "1": 172,
+        "2": 148,
+        "3": 181,
+        "4": 172,
+        "5": 166,
+        "6": 160,
+        "7": 162,
+        "8": 130,
+        "9": 144,
+        "10": 135
+      },
+      "Other uncaught exception": {
+        "2": 1
+      },
+      "Browser target crashed": {
+        "2": 105
+      },
+      "Hard per-domain watchdog (25s)": {
+        "6": 1,
+        "9": 1,
+        "2": 1,
+        "7": 1,
+        "8": 1,
+        "10": 1
+      },
+      "Permanent hang, manually skipped": {
+        "2": 1
+      },
+      "Permanent hang, auto-skipped": {
+        "3": 2,
+        "4": 3,
+        "5": 3
+      }
+    },
+    "T6_detection_method": {
+      "1": {
+        "fetched": 529,
+        "vendor": 15,
+        "generic": 81,
+        "any": 96,
+        "vendor_pct_of_any": 15.6
+      },
+      "2": {
+        "fetched": 435,
+        "vendor": 32,
+        "generic": 41,
+        "any": 73,
+        "vendor_pct_of_any": 43.8
+      },
+      "3": {
+        "fetched": 487,
+        "vendor": 36,
+        "generic": 64,
+        "any": 100,
+        "vendor_pct_of_any": 36.0
+      },
+      "4": {
+        "fetched": 494,
+        "vendor": 31,
+        "generic": 60,
+        "any": 91,
+        "vendor_pct_of_any": 34.1
+      },
+      "5": {
+        "fetched": 496,
+        "vendor": 28,
+        "generic": 50,
+        "any": 78,
+        "vendor_pct_of_any": 35.9
+      },
+      "6": {
+        "fetched": 524,
+        "vendor": 38,
+        "generic": 53,
+        "any": 91,
+        "vendor_pct_of_any": 41.8
+      },
+      "7": {
+        "fetched": 511,
+        "vendor": 37,
+        "generic": 53,
+        "any": 90,
+        "vendor_pct_of_any": 41.1
+      },
+      "8": {
+        "fetched": 501,
+        "vendor": 21,
+        "generic": 67,
+        "any": 88,
+        "vendor_pct_of_any": 23.9
+      },
+      "9": {
+        "fetched": 443,
+        "vendor": 20,
+        "generic": 52,
+        "any": 72,
+        "vendor_pct_of_any": 27.8
+      },
+      "10": {
+        "fetched": 386,
+        "vendor": 20,
+        "generic": 40,
+        "any": 60,
+        "vendor_pct_of_any": 33.3
+      }
+    },
+    "T7_robots_replay": {
+      "waf_401_403": 263,
+      "genuine_disallow": 21,
+      "other_now_allowed": 10,
+      "other_4xx_5xx": 6
+    },
+    "T8_recrawl": {
+      "categories": {
+        "waf_401_403": 262,
+        "genuine_disallow": 21,
+        "other_now_allowed": 11,
+        "other_4xx_5xx": 6
+      },
+      "refetched": 266,
+      "positives": 38
+    },
+    "prelim_requests_audit": {
+      "other_now_allowed": 209,
+      "waf_401_403": 50,
+      "genuine_disallow": 23,
+      "other_unreachable": 3,
+      "other": 15
+    },
+    "T9_T11_vendors": {
+      "HubSpot": 143,
+      "Intercom": 28,
+      "Zendesk": 22,
+      "Freshworks/Freshchat": 16,
+      "LiveChat": 15,
+      "Tawk.to": 14,
+      "Gorgias": 14,
+      "LivePerson": 12,
+      "Crisp": 4,
+      "Genesys": 3,
+      "Drift": 3,
+      "Ada": 2,
+      "Salesforce (Agentforce/LiveAgent)": 2
+    },
+    "T10_top_hosts_positive": [
+      [
+        "www.googletagmanager.com",
+        592
+      ],
+      [
+        "connect.facebook.net",
+        328
+      ],
+      [
+        "googleads.g.doubleclick.net",
+        280
+      ],
+      [
+        "scripts.clarity.ms",
+        162
+      ],
+      [
+        "www.clarity.ms",
+        154
+      ],
+      [
+        "snap.licdn.com",
+        151
+      ],
+      [
+        "www.google.com",
+        147
+      ],
+      [
+        "cdn.jsdelivr.net",
+        142
+      ],
+      [
+        "bat.bing.com",
+        135
+      ],
+      [
+        "js.hs-banner.com",
+        104
+      ],
+      [
+        "js.hs-analytics.net",
+        102
+      ],
+      [
+        "cdn.cookielaw.org",
+        99
+      ],
+      [
+        "www.gstatic.com",
+        99
+      ],
+      [
+        "cdnjs.cloudflare.com",
+        83
+      ],
+      [
+        "js.hubspot.com",
+        83
+      ],
+      [
+        "analytics.tiktok.com",
+        82
+      ],
+      [
+        "www.google-analytics.com",
+        76
+      ],
+      [
+        "js.hsadspixel.net",
+        74
+      ],
+      [
+        "securepubads.g.doubleclick.net",
+        61
+      ],
+      [
+        "www.youtube.com",
+        60
+      ],
+      [
+        "gum.criteo.com",
+        59
+      ],
+      [
+        "bzrcdn.openai.com",
+        59
+      ],
+      [
+        "cdn.shopify.com",
+        56
+      ],
+      [
+        "assets.adobedtm.com",
+        55
+      ],
+      [
+        "static.hotjar.com",
+        55
+      ],
+      [
+        "shop.app",
+        53
+      ],
+      [
+        "static.ads-twitter.com",
+        52
+      ],
+      [
+        "www.redditstatic.com",
+        51
+      ],
+      [
+        "static.cloudflareinsights.com",
+        50
+      ],
+      [
+        "ajax.googleapis.com",
+        49
+      ]
+    ],
+    "T12_evidence_distribution": {
+      "vendors": {
+        "A": 17,
+        "C": 14,
+        "F": 1
+      },
+      "detected": {
+        "A": 9,
+        "C": 4
+      },
+      "sites": {
+        "A": 224,
+        "C": 54
+      }
+    },
+    "T13_extended_rescan": {
+      "Zoho SalesIQ": {
+        "hits": 21,
+        "hosts": [
+          "desk.zoho.com",
+          "forms.zoho.in",
+          "salesiq.zoho.com",
+          "salesiq.zoho.in",
+          "salesiq.zohopublic.ca",
+          "salesiq.zohopublic.com",
+          "salesiq.zohopublic.com.au",
+          "salesiq.zohopublic.eu",
+          "salesiq.zohopublic.in",
+          "static.zohocdn.com"
+        ],
+        "domains": 10,
+        "reclass": 4
+      },
+      "Brevo": {
+        "hits": 6,
+        "hosts": [
+          "cdn.brevo.com",
+          "plugin.brevo.com"
+        ],
+        "domains": 6,
+        "reclass": 5
+      },
+      "Re:amaze": {
+        "hits": 3,
+        "hosts": [
+          "cdn.reamaze.com"
+        ],
+        "domains": 3,
+        "reclass": 2
+      },
+      "Chatbase": {
+        "hits": 2,
+        "hosts": [
+          "www.chatbase.co"
+        ],
+        "domains": 2,
+        "reclass": 0
+      },
+      "Chatwoot": {
+        "hits": 2,
+        "hosts": [
+          "app.chatwoot.com"
+        ],
+        "domains": 2,
+        "reclass": 0
+      },
+      "Botpress": {
+        "hits": 2,
+        "hosts": [
+          "cdn.botpress.cloud",
+          "files.bpcontent.cloud"
+        ],
+        "domains": 1,
+        "reclass": 1
+      },
+      "Chatra": {
+        "hits": 2,
+        "hosts": [
+          "call.chatra.io"
+        ],
+        "domains": 2,
+        "reclass": 2
+      },
+      "HelpCrunch": {
+        "hits": 1,
+        "hosts": [
+          "maxnet.widget.helpcrunch.com"
+        ],
+        "domains": 1,
+        "reclass": 1
+      }
+    },
+    "T13_reclassified_domain_ids": [
+      "d0003265",
+      "d0011580",
+      "d0031267",
+      "d0032510",
+      "d0049592",
+      "d0054886",
+      "d0068056",
+      "d0069126",
+      "d0071605",
+      "d0077621",
+      "d0079178",
+      "d0087495",
+      "d0090885",
+      "d0096792",
+      "d0097116"
+    ],
+    "T14_duplicate_agreement": {
+      "duplicated_domains": 928,
+      "agree_status": 903,
+      "agree_status_and_widget": 901,
+      "okok_widget_disagree": [
+        "d0019841",
+        "d0024724"
+      ]
+    },
+    "dedup_policy_sensitivity": {
+      "first_ok_wins": {
+        "fetched": 4806,
+        "positives": 839
+      },
+      "last_ok_wins": {
+        "fetched": 4806,
+        "positives": 837
+      },
+      "first_row_wins": {
+        "fetched": 4798,
+        "positives": 839
+      },
+      "last_row_wins": {
+        "fetched": 4802,
+        "positives": 837
+      }
+    }
+  }
+}

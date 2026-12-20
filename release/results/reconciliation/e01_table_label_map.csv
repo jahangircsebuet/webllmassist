@@ -1,0 +1,15 @@
+source_order_number,label,float_env,content
+1,tab:prevalence,table,Chat-widget prevalence / cohort flow
+2,tab:decile,table,Prevalence by popularity decile
+3,tab:fetchxdecile,table,Fetch outcome x decile
+4,tab:trancodecile,table,Stratification sanity check
+5,tab:errortypes,table*,Error types x decile
+6,tab:detmethod,table,Detection method x decile
+7,tab:robotsaudit,table*,robots.txt replay audit (263/21/10/6)
+8,tab:recrawl,table*,"Corrected re-fetch (262/11, 266, 38)"
+9,tab:vendors,table,Detected vendors + evidence level
+10,tab:tophosts,table*,Top hostnames on widget-positive pages
+11,tab:vendorfull,table*,Full per-vendor hit ranking
+12,tab:evidencedist,table*,Evidence level across 32-vendor registry
+13,tab:rescan,table*,Extended-dictionary rescan per vendor
+14,tab:dupagree,table*,Duplicate-row outcome agreement

@@ -1,0 +1,48 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "submitted": {
+    "tables": 14,
+    "figures": 14
+  },
+  "decision_counts": {
+    "KEEP": 6,
+    "MERGE into tab:sensitivity": 2,
+    "MOVE to appendix": 6,
+    "MOVE to appendix, keep the crash finding in text": 1,
+    "REPLACE with tab:robotsstages": 1,
+    "MERGE into tab:robotsstages": 1,
+    "MERGE into tab:vendorfull": 1,
+    "MOVE to appendix, keep two sentences": 1,
+    "REPLACE with tab:evidencesplit": 1,
+    "MOVE to appendix; summary row into tab:registrysensitivity": 1,
+    "MOVE to appendix, keep one sentence": 1,
+    "MERGE with fig:rankwidget": 1,
+    "CUT": 5,
+    "ADD to main methodology": 1
+  },
+  "after_consolidation": {
+    "main_tables": [
+      "tab:prevalence",
+      "tab:fetchxdecile",
+      "tab:vendorfull",
+      "tab:robotsstages",
+      "tab:evidencesplit"
+    ],
+    "main_figures": [
+      "fig:fetchheat",
+      "fig:detmethoddecile",
+      "fig:rankwidget",
+      "fig:pipeline"
+    ],
+    "target": "4 core tables + 3 core figures + the new pipeline figure in the main text; everything else to the appendix or cut (reviewer suggestion, not a quota)"
+  },
+  "section_renames": {
+    "6.1 What the denominator is made of": "Crawl Coverage and Missingness",
+    "Results": "organised by RQ1 / RQ2 / RQ3 / R1, in that order"
+  },
+  "abstract_and_conclusion_cuts": [
+    "the 'This revision adds a comprehensive breakdown...' passage listing chart types",
+    "the G0-G12 / 46-analysis / provider-customer-graph paragraph in the conclusion, which describes work that was never done"
+  ],
+  "workflow_figure": "ABSENT from writeup/webllmassist.tex. Authored in tex/e08_workflow_figure.tex for the main methodology section."
+}

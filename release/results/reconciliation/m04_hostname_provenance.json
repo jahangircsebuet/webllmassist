@@ -1,0 +1,296 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "host": "bzrcdn.openai.com",
+  "pages": {
+    "with_host": 121,
+    "of_fetched": 4806,
+    "pct": 2.52
+  },
+  "placement": {
+    "in_script_src": 121,
+    "in_iframe_src": 0,
+    "note": "A chat widget is almost always delivered as, or mounts, an iframe. This host appears exclusively as a <script src>, never once as an iframe source."
+  },
+  "by_cohort": {
+    "original": {
+      "n_fetched": 1330,
+      "n_with_host": 35,
+      "rate_pct": 2.63,
+      "ci": [
+        1.8,
+        3.53
+      ],
+      "first_hit_crawl_position": 46,
+      "last_hit_crawl_position": 1278,
+      "span_as_fraction_of_run": 0.926
+    },
+    "extension": {
+      "n_fetched": 3476,
+      "n_with_host": 86,
+      "rate_pct": 2.47,
+      "ci": [
+        1.96,
+        3.02
+      ],
+      "first_hit_crawl_position": 9,
+      "last_hit_crawl_position": 3358,
+      "span_as_fraction_of_run": 0.963
+    }
+  },
+  "detection_breakdown": {
+    "widget_positive": 59,
+    "rate_within_host_pages_pct": 48.8,
+    "base_rate_pct": 17.5,
+    "vendor_attributed": 32,
+    "generic_only": 27,
+    "vendor_mix": {
+      "HubSpot": 19,
+      "LiveChat": 5,
+      "Intercom": 3,
+      "Ada": 1,
+      "Tawk.to": 1,
+      "Genesys": 1,
+      "Zendesk": 1,
+      "Freshworks/Freshchat": 1
+    },
+    "important": "The host itself never triggers a detection -- it is in no dictionary. These pages are positive for other reasons, which is why removing them is a sensitivity analysis and not a correction."
+  },
+  "cooccurrence_top15": [
+    [
+      "apps.rokt-api.com",
+      6,
+      12,
+      19.86,
+      0.5
+    ],
+    [
+      "tr.capterra.com",
+      5,
+      11,
+      18.05,
+      0.455
+    ],
+    [
+      "secure.livechatinc.com",
+      5,
+      12,
+      16.55,
+      0.417
+    ],
+    [
+      "d34r8q7sht0t9k.cloudfront.net",
+      5,
+      12,
+      16.55,
+      0.417
+    ],
+    [
+      "dynamic.criteo.com",
+      6,
+      15,
+      15.89,
+      0.4
+    ],
+    [
+      "tracking-api.g2.com",
+      6,
+      15,
+      15.89,
+      0.4
+    ],
+    [
+      "pixel.byspotify.com",
+      10,
+      26,
+      15.28,
+      0.385
+    ],
+    [
+      "s.axon.ai",
+      5,
+      13,
+      15.28,
+      0.385
+    ],
+    [
+      "res4.applovin.com",
+      5,
+      14,
+      14.19,
+      0.357
+    ],
+    [
+      "px.mountain.com",
+      8,
+      23,
+      13.82,
+      0.348
+    ],
+    [
+      "dx.mountain.com",
+      8,
+      24,
+      13.24,
+      0.333
+    ],
+    [
+      "cdn.livechatinc.com",
+      5,
+      15,
+      13.24,
+      0.333
+    ],
+    [
+      "tracking.g2crowd.com",
+      6,
+      20,
+      11.92,
+      0.3
+    ],
+    [
+      "utt.impactcdn.com",
+      5,
+      17,
+      11.68,
+      0.294
+    ],
+    [
+      "www.redditstatic.com",
+      28,
+      114,
+      9.76,
+      0.246
+    ]
+  ],
+  "profile_similarity": {
+    "to_ad_analytics_hosts": {
+      "www.googletagmanager.com": 0.781,
+      "connect.facebook.net": 0.858,
+      "googleads.g.doubleclick.net": 0.851,
+      "bat.bing.com": 0.93,
+      "snap.licdn.com": 0.928,
+      "analytics.tiktok.com": 0.926,
+      "static.ads-twitter.com": 0.946,
+      "s.pinimg.com": 0.915,
+      "scripts.clarity.ms": 0.88,
+      "sslwidget.criteo.com": 0.797
+    },
+    "mean_to_ad": 0.881,
+    "to_chat_vendor_hosts": {
+      "widget.intercom.io": 0.882,
+      "lptag.liveperson.net": 0.45,
+      "js.hs-scripts.com": 0.721,
+      "app.hubspot.com": 0.698,
+      "js.usemessages.com": 0.724,
+      "js-na2.hubspot.com": 0.613,
+      "static.zdassets.com": 0.859,
+      "js.hubspot.com": 0.751,
+      "embed.tawk.to": 0.721,
+      "secure.livechatinc.com": 0.711,
+      "cdn.livechatinc.com": 0.704,
+      "js-eu1.hubspot.com": 0.42,
+      "config.gorgias.chat": 0.511
+    },
+    "mean_to_chat": 0.674
+  },
+  "third_party_load": {
+    "mean_ad_pixels_on_host_pages": 5.89,
+    "mean_ad_pixels_all_fetched": 1.47,
+    "mean_hosts_on_host_pages": 17.66,
+    "mean_hosts_all_fetched": 6.65
+  },
+  "confounding_test": {
+    "unadjusted": {
+      "has_bzrcdn": {
+        "odds_ratio": 4.764,
+        "ci": [
+          3.308,
+          6.861
+        ],
+        "p": 4.833934577767122e-17
+      }
+    },
+    "adjusted_for_ad_pixel_count": {
+      "has_bzrcdn": {
+        "odds_ratio": 1.203,
+        "ci": [
+          0.794,
+          1.822
+        ],
+        "p": 0.38315779935297134
+      },
+      "n_ad_pixels": {
+        "odds_ratio": 1.389,
+        "ci": [
+          1.341,
+          1.439
+        ],
+        "p": 1.7528089799919519e-74
+      }
+    },
+    "adjusted_for_total_third_party_hosts": {
+      "has_bzrcdn": {
+        "odds_ratio": 2.251,
+        "ci": [
+          1.533,
+          3.305
+        ],
+        "p": 3.4887913139895003e-05
+      },
+      "n_third_party_hosts": {
+        "odds_ratio": 1.078,
+        "ci": [
+          1.069,
+          1.088
+        ],
+        "p": 7.582497457686803e-64
+      }
+    },
+    "adjusted_for_both": {
+      "has_bzrcdn": {
+        "odds_ratio": 1.137,
+        "ci": [
+          0.753,
+          1.719
+        ],
+        "p": 0.5412057704826922
+      },
+      "n_ad_pixels": {
+        "odds_ratio": 1.263,
+        "ci": [
+          1.212,
+          1.315
+        ],
+        "p": 6.440241004996791e-29
+      },
+      "n_third_party_hosts": {
+        "odds_ratio": 1.047,
+        "ci": [
+          1.036,
+          1.058
+        ],
+        "p": 1.937904340143793e-18
+      }
+    }
+  },
+  "verdict": {
+    "classification": "unrelated third-party resource -- advertising/conversion-tracking class",
+    "confidence": "high, from passive records alone",
+    "NOT": "evidence of a deployed OpenAI chat widget. We do not and cannot confirm what OpenAI uses this host for; the claim here is only about its CLASS, which the stored records do determine.",
+    "reasoning": [
+      "Placement: appears as a <script src> on all 121 pages and as an iframe source on zero. Chat widgets in this corpus are overwhelmingly iframe-delivered or iframe-mounting.",
+      "Stability: 2.63% of the original run and 2.47% of the extension run, two independent crawls four days apart, with overlapping intervals -- so not a transient collection artifact.",
+      "Crawl position: hits span essentially the whole of both runs (0.926 and 0.963 of each run's length), so not a contiguous browser-session or proxy artifact either.",
+      "Company: 7 of its 15 highest-lift co-occurring hosts are advertising or conversion-tracking pixels (Spotify, Mountain, Reddit, Bing UET, TikTok, Twitter, LinkedIn Insight, Pinterest, Criteo, ZoomInfo, HubSpot ads pixel, Clarity). Not one is a chat vendor.",
+      "Profile: cosine similarity of its co-occurrence profile is 0.881 to known ad/analytics hosts and 0.674 to known chat-vendor hosts.",
+      "Load: pages carrying it run 5.9 ad pixels on average against 1.5 for all fetched pages, and 17.7 third-party hosts against 6.7.",
+      "Confounding: the host's unadjusted association with detection is OR 4.764 (95% CI 3.308-6.861). Adjusting for ad-pixel count and total third-party host count it falls to OR 1.137 (95% CI 0.753-1.719). The elevated detection rate on these pages is third-party intensity, not the host."
+    ]
+  },
+  "sensitivity": "Computed in E10: excluding the 27 anomalous-host generic-only positives gives 812/4,806 = 16.90%; excluding all 121 host-carrying domains gives 780/4,685 = 16.65%. The popularity null is unchanged either way.",
+  "live_refetch": {
+    "status": "SKIPPED, deliberately",
+    "reason": "The action plan proposes a bounded clean-profile re-fetch of the 121 pages. That would contact ~121 third-party servers to answer a question the stored records already answer at the level of resource CLASS, which is all the paper needs in order to stop calling the host unexplained. We log the skip rather than imply the check was done.",
+    "what_a_re_fetch_would_add": "The request initiator chain and the response's content type, which would move the classification from 'ad/analytics class by company and profile' to 'confirmed by observation'. Worth doing under the collection protocol if a reviewer presses."
+  }
+}

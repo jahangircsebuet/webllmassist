@@ -1,0 +1,143 @@
+{
+  "candidate_domains": 3000,
+  "fetched_ok": 1330,
+  "skipped_robots_disallow": 1005,
+  "errored": 665,
+  "chat_widget_prevalence_among_fetched": {
+    "mean": 0.16766917293233083,
+    "lo": 0.14661654135338345,
+    "hi": 0.18796992481203006,
+    "n": 1330
+  },
+  "note": "chat_widget_prevalence_among_fetched is ANY detected widget (vendor-matched or generic-selector). evidence_level_counts breaks that down using the vendor-level generative-AI disclosure registry (data/vendor_evidence.json) -- but a vendor's Level A/C disclosure describes that VENDOR's current flagship product, not confirmed proof that THIS SITE's specific embed is running the generative-AI-enabled tier/version. See paper Limitations.",
+  "provider_fingerprint_hits": {
+    "Intercom": 6,
+    "LivePerson": 4,
+    "HubSpot": 44,
+    "Zendesk": 7,
+    "Tawk.to": 5,
+    "Ada": 1,
+    "LiveChat": 4,
+    "Genesys": 1,
+    "Crisp": 2,
+    "Salesforce (Agentforce/LiveAgent)": 1,
+    "Drift": 2,
+    "Freshworks/Freshchat": 1,
+    "Gorgias": 1
+  },
+  "evidence_level_counts_among_fetched": {
+    "A": 62,
+    "C": 17,
+    "D": 0,
+    "F": 0,
+    "G": 0,
+    "E_generic_only": 144,
+    "F_no_signal": 1107
+  },
+  "evidence_level_rate_among_fetched": {
+    "A": {
+      "mean": 0.04661654135338346,
+      "lo": 0.035338345864661655,
+      "hi": 0.058646616541353384,
+      "n": 1330
+    },
+    "C": {
+      "mean": 0.012781954887218045,
+      "lo": 0.006766917293233083,
+      "hi": 0.018796992481203006,
+      "n": 1330
+    },
+    "D": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 1330
+    },
+    "F": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 1330
+    },
+    "G": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 1330
+    },
+    "E_generic_only": {
+      "mean": 0.10827067669172932,
+      "lo": 0.0924812030075188,
+      "hi": 0.1255639097744361,
+      "n": 1330
+    },
+    "F_no_signal": {
+      "mean": 0.8323308270676691,
+      "lo": 0.8120300751879699,
+      "hi": 0.8511278195488722,
+      "n": 1330
+    }
+  },
+  "prevalence_by_popularity_decile": {
+    "1": {
+      "mean": 0.18471337579617833,
+      "lo": 0.12738853503184713,
+      "hi": 0.2484076433121019,
+      "n": 157
+    },
+    "2": {
+      "mean": 0.14102564102564102,
+      "lo": 0.0641025641025641,
+      "hi": 0.23076923076923078,
+      "n": 78
+    },
+    "3": {
+      "mean": 0.18571428571428572,
+      "lo": 0.12142857142857143,
+      "hi": 0.25,
+      "n": 140
+    },
+    "4": {
+      "mean": 0.171875,
+      "lo": 0.109375,
+      "hi": 0.23457031249999893,
+      "n": 128
+    },
+    "5": {
+      "mean": 0.1610738255033557,
+      "lo": 0.10067114093959731,
+      "hi": 0.2214765100671141,
+      "n": 149
+    },
+    "6": {
+      "mean": 0.18309859154929578,
+      "lo": 0.11971830985915492,
+      "hi": 0.24647887323943662,
+      "n": 142
+    },
+    "7": {
+      "mean": 0.18620689655172415,
+      "lo": 0.12413793103448276,
+      "hi": 0.2482758620689655,
+      "n": 145
+    },
+    "8": {
+      "mean": 0.13986013986013987,
+      "lo": 0.08391608391608392,
+      "hi": 0.20279720279720279,
+      "n": 143
+    },
+    "9": {
+      "mean": 0.14655172413793102,
+      "lo": 0.08620689655172414,
+      "hi": 0.21551724137931033,
+      "n": 116
+    },
+    "10": {
+      "mean": 0.1590909090909091,
+      "lo": 0.09848484848484848,
+      "hi": 0.22727272727272727,
+      "n": 132
+    }
+  }
+}

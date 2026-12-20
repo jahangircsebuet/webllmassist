@@ -1,0 +1,59 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "QUEUE AND PROTOCOL BUILT. CRAWL NOT RUN.",
+  "why_not_run": "This is 5,499 third-party sites. Running it is a data-collection decision for the research team under their approved protocol, not an analyst's call, and it must not be started from a review-response workspace. We specify it completely instead.",
+  "queue": {
+    "robots_skipped": 3412,
+    "errored": 1982,
+    "total": 5394,
+    "excluded_because_M05_owns_them": 300,
+    "error_breakdown": {
+      "error: Error": 1570,
+      "error: TimeoutError": 396,
+      "error: Exception": 1,
+      "error: permanent_hang_skip_manual": 1,
+      "error: hard_watchdog_timeout": 6,
+      "error: permanent_hang_skip_auto": 8
+    }
+  },
+  "robots_re_evaluation": {
+    "rule": "Every robots-skipped domain gets a FRESH robots evaluation. The October decision is not reused: it was made by a client we now know is stricter than RFC 9309 on 401/403 and unable to honour a group naming our bot.",
+    "client_changes_required_first": [
+      "record the robots.txt HTTP status alongside the allow/deny decision (the single logging change that would have made R1 unnecessary)",
+      "pass the PRODUCT TOKEN, not the browser-shaped User-Agent, to can_fetch(), so a group naming our crawler is actually honoured (M06)",
+      "keep the conservative 401/403 skip, but record it as 'access denied', never as 'publisher disallowed'",
+      "fail closed on 5xx and on unreachable robots, which RFC 9309 requires and the October client did inconsistently"
+    ],
+    "never": [
+      "override an explicit Disallow",
+      "retry past a 429 or any rate limit",
+      "vary the User-Agent to evade a block",
+      "attempt authentication",
+      "bypass a WAF, CAPTCHA or anti-bot interstitial"
+    ],
+    "a_403_is_not_permission": "A 403 means we were refused. Under RFC 9309 we MAY fetch the page anyway; we choose not to. Every such domain stays `unknown`, and that choice is now reported as a coverage cost rather than recorded as publisher intent."
+  },
+  "crawl_parameters": {
+    "rate": "one domain at a time, >=2.5 s between domains, as in the original crawl",
+    "single_instance": "enforced by SingleInstanceLock (M05) -- the 928 duplicates came from concurrent appends",
+    "termination": "unique domain outcomes, never line count (M05)",
+    "timeouts": "15 s page, 25 s hard watchdog, 10 s socket, as originally",
+    "identity": "the same identifying User-Agent and contact address",
+    "resume": "idempotent per domain_id; a truncated final line is re-run, not lost"
+  },
+  "analysis_rules_for_the_result": [
+    "The recovery is a SEPARATE, LATER COHORT. It must never be merged into the October snapshot or presented as the original measurement.",
+    "Report three cohorts side by side: original, recovery-only, and combined, each with its own date.",
+    "Any domain still not fetched stays `not_observed`. Not a negative, in any table.",
+    "Recompute coverage by ORIGINAL decile, so the recovery's effect on each stratum is visible.",
+    "Expect the recovered population to detect LOWER, not higher: the 300-domain pilot found 14.3% against 17.5%. If the full recovery contradicts that, the pilot was unrepresentative and both should be reported."
+  ],
+  "what_success_looks_like": "Not 100% coverage. A domain-level outcome for every queued domain, with the remaining exclusions classified by mechanism. Fabricating full coverage, or treating the inaccessible remainder as negatives, would be worse than the current gap.",
+  "expected_yield": {
+    "basis": "the 300-domain audit and its re-fetch",
+    "robots_skipped_judged_fetchable_pct": 91.0,
+    "of_those_fetch_success_pct": 88.7,
+    "projected_additional_fetched": 2754,
+    "errored_yield": "UNKNOWN. No pilot has been run on the errored stratum, and a generic navigation error is more likely to be permanent than a 403 is. We deliberately do not project a number for it."
+  }
+}

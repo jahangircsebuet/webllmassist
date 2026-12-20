@@ -1,0 +1,501 @@
+sample_id,domain_id,canonical_domain,tranco_rank,popularity_decile,popularity_band,detector_branch_HIDDEN,detector_vendor_HIDDEN,inclusion_probability,design_weight,cohort,page_title
+SD738CC590B,d0020762,conta.cc,20762,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Digital and Email Marketing Platform | Constant Contact
+SDC4C8D8EA0,d0088379,new-rus.tv,88379,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Современное международное интернет телевидение в Германии и Европе. 270+ каналов онлайн и в архиве
+SF938E85778,d0090516,helpdesk.com,90516,10,tail (8-10),vendor,LiveChat,0.360656,2.7727,extension,HelpDesk | AI Help Desk Software & Ticketing System for Support Teams
+S8818066F0C,d0010387,papercut.com,10387,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,Print Management that just works | PaperCut
+S1AD37E8E51,d0020340,viettel.vn,20340,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,Viettel Telecom | Dịch Vụ Viễn Thông & Công Nghệ Hàng Đầu
+SD57B279BDE,d0023107,rspb.org.uk,23107,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,RSPB - A Conservation Charity for Birds and Wildlife
+S8C56E73DB8,d0073996,asb.by,73996,8,tail (8-10),generic_only,,0.358491,2.7895,extension,"Вход в интернет-банкинг, курсы валют, кредиты, вклады, платежные карточки, страхование"
+S2266934E1D,d0073746,hornbach.se,73746,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Client Challenge
+S1DEB99DB01,d0050276,sonnenklar.tv,50276,6,body (4-7),negative,,0.050149,19.9405,extension,Urlaub & Reisen günstig buchen | sonnenklar.TV
+SB543E9FF80,d0021406,clubjt.jp,21406,3,head (deciles 1-3),negative,,0.050761,19.7,extension,CLUB JT｜あなたの一服をもっとお得に、もっと便利にする喫煙者向けサービス
+SC8AB261F80,d0079517,telhanorte.com.br,79517,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Material de Construção e Mais: Desconto para Obra Telhanorte
+SBA51533F3A,d0013173,zahid.host,13173,2,head (deciles 1-3),vendor,Tawk.to,0.361446,2.7667,extension,"Reliable Managed E-Commerce Hosting - CS-Cart, Magento, WooCommerce | Zahid-Host"
+S4092CA7701,d0075341,placetel.de,75341,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Die virtuelle Cloud-Telefonanlage - Placetel | Cloud-Leader | 2026
+S3D48CBC2B1,d0020108,yext.com,20108,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Yext | Enterprise Agentic Marketing Platform | Yext
+SF346C2705F,d0060492,b2match.com,60492,7,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Event platform built for networking.
+S61EF97F56F,d0006368,sydney.edu.au,6368,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,One of Australia’s top universities - The University of Sydney
+SA6F86B05C6,d0088545,inveragil.com,88545,9,tail (8-10),generic_only,,0.358491,2.7895,extension,INVERAGIL - WEB de Sistema de VENTAS
+SE61A8758CC,d0076503,grandpalais.fr,76503,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Accueil | Grand Palais
+S01AFD31EE3,d0032483,yu.edu,32483,4,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Yeshiva University | A Top-ranked University in New York City |
+S470A2B3D6F,d0023489,securelist.com,23489,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Securelist | Kaspersky’s threat research and reports
+SEEA3BD68F2,d0025819,iitrust.ru,25819,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"«Инфотекс Интернет Траст» — аккредитованный УЦ, оператор ЭДО"
+SEEBE4E80C4,d0058779,supersports.co.th,58779,6,body (4-7),negative,,0.050149,19.9405,extension,ซื้อรองเท้าวิ่งและอุปกรณ์กีฬาแบรนด์ดังที่ Supersports ออนไลน์
+S0A6B6FD1E5,d0000329,weebly.com,329,1,head (deciles 1-3),negative,,0.050761,19.7,extension,Free Website Builder: Build a Free Website or Online Store | Weebly
+S1E778D8112,d0075370,radio-espana.es,75370,8,tail (8-10),negative,,0.05045,19.8214,original,Escucha Radio Online - todas las Radios de España
+S3AB8E422A7,d0052153,sandro-paris.com,52153,6,body (4-7),generic_only,,0.356481,2.8052,original,SANDRO Official Site | Fall / Winter 2026 Collection
+S4BD702AA98,d0079191,opiq.ee,79191,8,tail (8-10),negative,,0.05045,19.8214,extension,Opiq
+S90C5E2392B,d0056394,6park.com,56394,6,body (4-7),negative,,0.050149,19.9405,extension,Vava8 发吧 - 连接全球，融汇东西
+S257E6B33E3,d0017665,hsbc.co.uk,17665,2,head (deciles 1-3),vendor,LivePerson,0.361446,2.7667,extension,"HSBC UK - Personal Banking, Mortgages, Loans & Bank Accounts"
+SDC9B52994B,d0095093,globalblue.com,95093,10,tail (8-10),generic_only,,0.358491,2.7895,extension,Tax-Free Shopping Guidance and VAT Refund Services for Retailers and Shoppers | Global Blue
+SCD59223146,d0062388,liquibase.com,62388,7,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Liquibase Secure | The Database Change Governance Platform
+S35DDF0E11F,d0041073,ofsted.gov.uk,41073,5,body (4-7),negative,,0.050149,19.9405,extension,Ofsted - GOV.UK
+SB16731438D,d0070205,guidde.com,70205,8,tail (8-10),negative,,0.05045,19.8214,original,guidde・Magically create video documentation with AI
+S4A807CE8BD,d0092717,entameboy.com,92717,10,tail (8-10),negative,,0.05045,19.8214,extension,うまんちゅ予想 芸人馬券 | 芸能人の競馬予想
+S76AD5BC80D,d0067792,sparta.cl,67792,7,body (4-7),vendor,Freshworks/Freshchat,0.358209,2.7917,extension,Sparta | Va contigo
+S8CD9D3A8A6,d0002382,grafana.com,2382,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Full-stack observability for the agentic era | Grafana Labs
+S8CA600A264,d0033595,finuslugi.ru,33595,4,body (4-7),generic_only,,0.356481,2.8052,original,"Финуслуги - финансовый маркетплейс Московской биржи. Вклады, кредиты, ипотека, страховые и инвестиционные продукты"
+SF8EF2895E0,d0072156,eurosport.ro,72156,8,tail (8-10),negative,,0.05045,19.8214,original,Eurosport is not available in your region
+S157523894C,d0034319,brooksbrothers.com,34319,4,body (4-7),generic_only,,0.356481,2.8052,extension,"Luxury Clothing for Men, Women & Kids | Brooks Brothers"
+SB7A1FBDF5D,d0058324,spinthewheel.io,58324,6,body (4-7),negative,,0.050149,19.9405,extension,Spin the Wheel – Free Wheel Spinner & Random Wheel Generator | Custom Picker Wheel
+S4098D4424B,d0083760,singularu.com,83760,9,tail (8-10),vendor,Gorgias,0.360656,2.7727,extension,SINGULARU | Joyas de todos los estilos diseñadas para ti
+S4C7D0A413D,d0053386,quirksmode.org,53386,6,body (4-7),negative,,0.050149,19.9405,extension,QuirksMode - for all your browser quirks
+S51061DBD8A,d0024640,shopmyexchange.com,24640,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Shop Army & Air Force Exchange Service
+S62DC43DE3B,d0002014,mirror.co.uk,2014,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,The Mirror: The Heart of Britain
+S14A4D9C088,d0082644,golfdiscount.com,82644,9,tail (8-10),generic_only,,0.358491,2.7895,original,Golf Discount - The Largest Selection & Lowest Prices
+S188FB0D0FA,d0023150,shoplift.ai,23150,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,Shoplift | The CRO Platform Built for Shopify
+S1B8185218E,d0047992,kiwoom.com,47992,5,body (4-7),generic_only,,0.356481,2.8052,original,키움증권 | 대한민국 주식시장 점유율 1위
+S889A9C0E8D,d0026407,jinshuju.net,26407,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,金数据 - 人人可用的 AI 数据平台
+S16B57E2530,d0058356,dnsireland.ie,58356,6,body (4-7),negative,,0.050149,19.9405,extension,Default Web Site Page
+SD94C36DD07,d0053698,nicalia.com,53698,6,body (4-7),generic_only,,0.356481,2.8052,extension,"Hosting de alta calidad en España | Dominios, servidores VPS | Nicalia"
+S9A2320A091,d0022757,saita-puls.com,22757,3,head (deciles 1-3),negative,,0.050761,19.7,extension,saita（サイタ）
+SD121C06034,d0048594,bimbaylola.com,48594,5,body (4-7),negative,,0.050149,19.9405,extension,BIMBA Y LOLA | Official Online store
+S3C56001F1F,d0054053,wanderprints.com,54053,6,body (4-7),vendor,Freshworks/Freshchat,0.358209,2.7917,extension,Wander Prints Global | Personalized Custom Gifts & Decor
+S8B774CCB8C,d0026170,easemob.com,26170,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,环信IM - 即时通讯SDK | 实时音视频RTC | AI集成 - 声网旗下 - 环信
+S66B970CC49,d0070140,persiantools.com,70140,8,tail (8-10),negative,,0.05045,19.8214,original,میزبانی وب، ثبت دامنه، سرور اختصاصی و مجازی، گواهی امنیت | پرشین تولز
+S78F9BE3E3A,d0029415,dyson.co.uk,29415,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Dyson UK | Official Site
+SE59448DC9F,d0017540,sandia.gov,17540,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Sandia National Laboratories
+SB667E75B54,d0040169,robly.com,40169,5,body (4-7),generic_only,,0.356481,2.8052,extension,Robly Email Marketing | Get 50% More Opens | OpenGen
+SCE351E6EED,d0075264,casel.org,75264,8,tail (8-10),generic_only,,0.358491,2.7895,original,Advancing Social and Emotional Learning - CASEL
+S6D62AF28E8,d0055775,teamjet.com,55775,6,body (4-7),negative,,0.050149,19.9405,extension,TeamJet — ваш помощник в управлении отелем
+SF288F00A9E,d0034498,theworld.org,34498,4,body (4-7),generic_only,,0.356481,2.8052,original,The World from PRX
+S770925B45F,d0000099,ui.com,99,1,head (deciles 1-3),negative,,0.050761,19.7,original,UniFi - Rethinking IT - Ubiquiti
+SDB183C249A,d0032735,cablecolor.hn,32735,4,body (4-7),negative,,0.050149,19.9405,extension,Cable Color - Empresa Hondureña de Telecomunicaciones
+SB1BCF97333,d0058869,astellas.com,58869,6,body (4-7),negative,,0.050149,19.9405,original,Homepage | Astellas
+S354E00E652,d0096340,uberall.com,96340,10,tail (8-10),vendor,HubSpot,0.360656,2.7727,original,Multi-Location Marketing Platform Powered by AI | Uberall
+SA7985648FE,d0039219,riverside.com,39219,4,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Riverside: HD Podcast & Video Software | Free Recording & Editing
+SE18A5CCE60,d0045433,vexels.com,45433,5,body (4-7),vendor,Crisp,0.358209,2.7917,original,Make Merch Now: Pro Designs Made Easy | Vexels
+S7D2AB356AD,d0031631,tapfiliate.com,31631,4,body (4-7),vendor,Intercom,0.358209,2.7917,extension,Affiliate Tracking & Management Software | Tapfiliate
+SB0A265F3A5,d0003444,wanadoo.fr,3444,1,head (deciles 1-3),vendor,LivePerson,0.361446,2.7667,extension,"Portail Orange | Offres Mobiles, Internet, TV, Actu & Accès compte Mail"
+SFF03C185CA,d0065441,incredible.co.za,65441,7,body (4-7),generic_only,,0.356481,2.8052,extension,"Incredible | Laptops, Electronics and Appliances Store"
+S398E20F935,d0027743,penske.com,27743,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Penske Corporation
+SFF0DCFBCEB,d0052546,wtol.com,52546,6,body (4-7),generic_only,,0.356481,2.8052,extension,"Toledo news, weather, traffic and sports | Toledo, Ohio | wtol.com"
+SB235905C37,d0070025,crontab.guru,70025,8,tail (8-10),negative,,0.05045,19.8214,extension,Crontab.guru - The cron schedule expression generator
+SD1336483EC,d0039198,wagwalking.com,39198,4,body (4-7),negative,,0.050149,19.9405,extension,Wag! - Book trusted dog walkers and pet overnight care near you.
+SCA7E3C4848,d0017742,hyundaiusa.com,17742,2,head (deciles 1-3),vendor,LivePerson,0.361446,2.7667,original,"Hyundai USA: Cars, SUVs, & Electric Vehicles | Official Site"
+SBDC1F8D0A4,d0001798,ixbt.com,1798,1,head (deciles 1-3),negative,,0.050761,19.7,extension,"iXBT.com — новости технологий, обзоры гаджетов, смартфонов, бытовой техники и автомобилей"
+SF2C6D0BD8D,d0019611,channel.io,19611,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Chat with Channel Talk. Work with Channel Works.
+SD35EF47EB0,d0006591,webnode.com,6591,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Webnode Website Builder | Build Your Free Website with AI
+SCBFF480583,d0044692,clouvider.co.uk,44692,5,body (4-7),vendor,Intercom,0.358209,2.7917,extension,Cloud Hosting Services & Dedicated Server Solutions | Clouvider
+SFB55031302,d0093731,tamilrockers2024.com,93731,10,tail (8-10),negative,,0.05045,19.8214,extension,Tamilrockers 2026 Tamil Movies
+S621CB6FE75,d0046041,anacondamovie.com,46041,5,body (4-7),negative,,0.050149,19.9405,extension,Home Page | Sony Pictures Entertainment
+S6A0C3F864F,d0050413,tppspb.ru,50413,6,body (4-7),negative,,0.050149,19.9405,extension,Союз «Санкт-Петербургская торгово-промышленная палата»
+S0962A28F75,d0020956,joelonsoftware.com,20956,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Joel on Software
+SA08E4C459E,d0051858,agweb.com,51858,6,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Agriculture news and commodity markets - AgWeb
+S5307FF1A41,d0014673,arkansas.gov,14673,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Arkansas.gov
+SFA6B11ED67,d0029317,tntsports.co.uk,29317,3,head (deciles 1-3),negative,,0.050761,19.7,original,TNT Sports is not available in your region
+S486B854704,d0000152,tumblr.com,152,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Tumblr
+SFCA6EFC0F4,d0083161,theaudiodb.com,83161,9,tail (8-10),negative,,0.05045,19.8214,extension,TheAudioDB.com | Music Database and free Music API with High Quality Artwork and Metadata
+S57816F67C1,d0025887,lyricalhost.com,25887,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Web Hosting & Domain Names Made Beautiful – Lyrical Host
+S9B26C8EE63,d0064769,videojet.com,64769,7,body (4-7),vendor,LiveChat,0.358209,2.7917,extension,"Industrial Printers, Laser Marking, Continuous Inkjet, Label Applicators, Industrial Coding – Videojet US"
+SA36170FD83,d0071550,tanguay.ca,71550,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Votre zone de confort | Tanguay
+SD23A652064,d0078971,ptspb.ru,78971,8,tail (8-10),negative,,0.05045,19.8214,extension,"Телекоммуникационная компания АО ""Северен Телеком"""
+S1DCFE76930,d0035612,datatechone.com,35612,4,body (4-7),negative,,0.050149,19.9405,extension,Ad Fraud Detection and Prevention Features - ADEX
+S6F3769CCC3,d0068356,deonlinedrogist.nl,68356,7,body (4-7),generic_only,,0.356481,2.8052,original,De Online Drogist: de grootste drogisterij van Nederland
+SB577A214B3,d0094886,maja.cloud,94886,10,tail (8-10),negative,,0.05045,19.8214,extension,maja.cloud ➥ Unzerstörbarer virtueller Windows PC ✓fürs Büro ✓und Home-Office ✓Made in Germany
+S2570E99DC3,d0063642,ksbw.com,63642,7,body (4-7),negative,,0.050149,19.9405,original,"Monterey, Salinas and Santa Cruz, CA News and Weather - KSBW Channel 8"
+SA9733B8357,d0071965,brainly.pl,71965,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Brainly.pl - Uczymy się w grupie
+SE76B6DE214,d0066135,optimispt.com,66135,7,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Home - OptimisPT
+S28E6DBFF67,d0043227,outletmoto.eu,43227,5,body (4-7),generic_only,,0.356481,2.8052,extension,"Abbigliamento Moto e Accessori Moto, Caschi Integrali e Caschi Jet"
+SC0C0F2FA94,d0063966,dealdoodle.co.uk,63966,7,body (4-7),negative,,0.050149,19.9405,extension,The Latest shopping deals and best prices | DealDoodle
+SC35A6443BB,d0038176,techbang.com,38176,4,body (4-7),negative,,0.050149,19.9405,extension,T客邦
+S2F77782D1E,d0068421,everyplate.com,68421,7,body (4-7),generic_only,,0.356481,2.8052,extension,EveryPlate Meal Kits: Easy & Affordable Meal Delivery Service
+S00B3476CCC,d0077611,gollo.com,77611,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Gollo Costa Rica: Compras con envió de 24 a 48 horas
+S0BB3327269,d0091037,viabtc.pro,91037,10,tail (8-10),negative,,0.05045,19.8214,extension,
+S44B13CFE2D,d0049581,9appsapk.cc,49581,5,body (4-7),negative,,0.050149,19.9405,extension,
+S42E645C4F0,d0005197,startribune.com,5197,1,head (deciles 1-3),negative,,0.050761,19.7,extension,Vercel Security Checkpoint
+SC0204AB2FB,d0034401,rovno.xyz,34401,4,body (4-7),negative,,0.050149,19.9405,extension,
+S47D410B7F0,d0022146,urbanladder.com,22146,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Buy Furniture Online: Upto 70% off in this Festive Season
+SC40F20D15A,d0071345,lovestu.com,71345,8,tail (8-10),negative,,0.05045,19.8214,extension,Lovestu - 代码路上雾茫茫
+S9C307488ED,d0077645,fazenda.rj.gov.br,77645,8,tail (8-10),negative,,0.05045,19.8214,extension,
+SF47607F69C,d0019841,vibe.co,19841,2,head (deciles 1-3),vendor,Intercom,0.361446,2.7667,extension,"Vibe: The TV Advertising Platform — Search, Social…TV"
+SCC267D0A62,d0041185,csob.cz,41185,5,body (4-7),negative,,0.050149,19.9405,extension,Chyba serveru | ČSOB
+S59AB87138C,d0023233,fairdeal.live,23233,3,head (deciles 1-3),vendor,Freshworks/Freshchat,0.361446,2.7667,extension,Welcome to fairdeal
+S4F9D5CF8E3,d0057761,cohere.so,57761,6,body (4-7),vendor,Intercom,0.358209,2.7917,extension,Cobrowsing for Customer Support | Cohere.io
+S3A0E389EDE,d0003168,deadline.com,3168,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Deadline – Hollywood Entertainment Breaking News
+SCE1D6947A5,d0080090,livesports033.com,80090,9,tail (8-10),negative,,0.05045,19.8214,original,Just a moment...
+S8AA931212F,d0095110,schwalbe.com,95110,10,tail (8-10),negative,,0.05045,19.8214,extension,Fahrradreifen - Schwalbe Fahrradreifen und Rollstuhlreifen
+S6337F171F7,d0028866,atteneau.com,28866,3,head (deciles 1-3),negative,,0.050761,19.7,extension,
+SB2FB227618,d0037909,beyondblue.org.au,37909,4,body (4-7),vendor,Genesys,0.358209,2.7917,original,"24/7 Support for Anxiety, Depression and Suicide Prevention. - Beyond Blue"
+S4C68707B0B,d0069168,kuveytturk.com.tr,69168,7,body (4-7),generic_only,,0.356481,2.8052,extension,Kuveyt Türk Katılım Bankası
+S7A947A3A09,d0064441,medlock.ru,64441,7,body (4-7),negative,,0.050149,19.9405,original,МедЛок - облачная защищенная МИС вокруг пациента
+S399A64CF1F,d0010667,digialm.com,10667,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,TCS iON - Cloud Based Solutions for Small and Medium Businesses
+S334897A2D8,d0076489,infinity-tracking.net,76489,8,tail (8-10),vendor,HubSpot,0.360656,2.7727,extension,The call analytics platform for marketers from Infinity
+S4E1830DB9D,d0050299,worcesternews.co.uk,50299,6,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,"Worcester News, Sport, Events - The Worcester News"
+S6848F33C0B,d0055517,natgeokids.com,55517,6,body (4-7),generic_only,,0.356481,2.8052,original,National Geographic Kids
+S2E70F55200,d0024635,ctpost.com,24635,3,head (deciles 1-3),negative,,0.050761,19.7,original,"CTPost: Southwest Connecticut Area News, Fairfield County News, Sports, Business, Entertainment, Real Estate, Classifieds"
+SC6954BE576,d0082424,vtc.vn,82424,9,tail (8-10),negative,,0.05045,19.8214,extension,Trang thông tin tổng hợp về tổng công ty VTC
+SE06DA2DDBA,d0055638,glico.com,55638,6,body (4-7),negative,,0.050149,19.9405,extension,Ezaki Glico USA Corporation
+S6058C9F5DE,d0040939,aucegypt.edu,40939,5,body (4-7),generic_only,,0.356481,2.8052,extension,The American University in Cairo | The American University in Cairo
+SF6A8AC8A94,d0059242,colsanitas.com,59242,6,body (4-7),generic_only,,0.356481,2.8052,extension,Inicio - www.colsanitas.com
+S43C7AFD8FE,d0025175,iza.org,25175,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Welcome | IZA@LISER Network
+S4CCAF95C50,d0068229,dek.cz,68229,7,body (4-7),negative,,0.050149,19.9405,original,Stavebniny DEK
+SEB142C149E,d0062591,berliner-sparkasse.de,62591,7,body (4-7),negative,,0.050149,19.9405,extension,Internet-Filiale - Berliner Sparkasse
+S765631DCCD,d0082735,greenhouse.com,82735,9,tail (8-10),negative,,0.05045,19.8214,extension,Greenhouse | Hiring system
+S62C22A3C67,d0047355,discoverlosangeles.com,47355,5,body (4-7),generic_only,,0.356481,2.8052,extension,Visit Los Angeles. Find Things to Do in LA. California Travel Guides | Discover Los Angeles
+S04B7BC6A41,d0069827,spacelift.io,69827,7,body (4-7),vendor,HubSpot,0.358209,2.7917,original,The IaC Orchestration Platform Engineers Trust | Spacelift
+SBFA512177A,d0051331,fgcu.edu,51331,6,body (4-7),generic_only,,0.356481,2.8052,extension,Florida Gulf Coast University
+SDE821E3FF5,d0045221,rackroomshoes.com,45221,5,body (4-7),vendor,Freshworks/Freshchat,0.358209,2.7917,extension,Shoes Online with Free Shipping* | Rack Room Shoes
+S3D6C0C02A6,d0067275,narod2.ru,67275,7,body (4-7),negative,,0.050149,19.9405,extension,Народные рейтинги российских онлайн сервисов - Народ.РУ
+S4EE562E683,d0051048,time4learning.com,51048,6,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Online Homeschool Curriculum from Time4Learning
+S47ED157A85,d0007901,liverpoolecho.co.uk,7901,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Liverpool Echo: Latest Liverpool and Merseyside news sports and whats on
+SBB8D65DD1F,d0000497,eset.com,497,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"ESET Cybersecurity | Enterprise, Business and Home Solutions | ESET"
+S543C5BB710,d0046780,froxlor.org,46780,5,body (4-7),negative,,0.050149,19.9405,extension,froxlor Server Management Panel - Froxlor
+SE6C359B60C,d0080274,hosting-advantage.com,80274,9,tail (8-10),negative,,0.05045,19.8214,extension,Web Hosting Plans
+S48747D5F9C,d0049915,dailycal.org,49915,5,body (4-7),generic_only,,0.356481,2.8052,extension,dailycal.org
+SFDE3791C7A,d0033149,mea.gov.in,33149,4,body (4-7),generic_only,,0.356481,2.8052,extension,"Home | Ministry of External Affairs , Government of India"
+S560DE9D423,d0049592,magasin.dk,49592,5,body (4-7),negative,,0.050149,19.9405,extension,"Magasin | Køb Mode, Bolig, Skønhed og Gaver fra +1000 brands"
+SC6E8C8EC8D,d0002186,acrobat.com,2186,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Acrobat online sign in | Login to Acrobat | Adobe Acrobat
+SA1D411B495,d0011261,fishki.net,11261,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Fishki.net - Сайт хорошего настроения
+S98285A90EA,d0081454,gazzettadimodena.it,81454,9,tail (8-10),negative,,0.05045,19.8214,extension,Gazzetta di Modena
+SE12F6B5D1F,d0081136,gunduzniyetine.com,81136,9,tail (8-10),negative,,0.05045,19.8214,original,GunduzNiyetine.com: Gündüz Niyetine Hayırlı Rüya Tabirleri
+SB1DFF9C8C4,d0062079,limestonenetworks.com,62079,7,body (4-7),vendor,LiveChat,0.358209,2.7917,original,Limestone Networks — The Bare Metal Company
+S535A07E24F,d0085380,limonada.cl,85380,9,tail (8-10),vendor,Gorgias,0.360656,2.7727,extension,"Ropa para niñas, recién nacidas y bebés - Limonada"
+S0B2D4FD6A9,d0038871,fatface.com,38871,4,body (4-7),generic_only,,0.356481,2.8052,extension,"FatFace | Women's Clothing, Men's Clothing, Footwear & Accessories"
+SE40DD5C937,d0090669,thedieline.com,90669,10,tail (8-10),negative,,0.05045,19.8214,extension,DIELINE - The Leading Source for Packaging Innovation and Insight
+S9685C64BA3,d0053238,true.th,53238,6,body (4-7),generic_only,,0.356481,2.8052,original,ทรู ดีแทค เพื่อชีวิตที่ดีกว่า บนเครือข่ายอัจฉริยะอันดับ 1 | True-dtac
+S97D38ED4D0,d0087540,walmartphotocentre.ca,87540,9,tail (8-10),generic_only,,0.358491,2.7895,original,Photo - Walmart Photo Centre
+S80E2AFC54C,d0077713,thorlabs.com,77713,8,tail (8-10),vendor,LivePerson,0.360656,2.7727,original,Thorlabs · Home
+SB3F6B38475,d0019329,oulu.fi,19329,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Oulun yliopisto
+SCF36C24F08,d0007832,huffingtonpost.jp,7832,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,ハフポスト - 日本や世界のニュース、会話を生み出す国際メディア
+S92F1F9207B,d0052973,mjrtheatres.com,52973,6,body (4-7),generic_only,,0.356481,2.8052,original,Home — MJR Theatres
+SB144D83004,d0097397,supplyon.com,97397,10,tail (8-10),negative,,0.05045,19.8214,original,SupplyOn - The Supply Chain Business Network
+S8F7398DEEC,d0047152,camschat.net,47152,5,body (4-7),generic_only,,0.356481,2.8052,extension,Cams Chat – Your destination for live chat sessions
+S8A7977E5D2,d0060339,shopnicekicks.com,60339,7,body (4-7),vendor,Gorgias,0.358209,2.7917,extension,ShopNiceKicks.com - Nice Kicks online shop
+S137448E917,d0025249,trialfire.com,25249,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Cognition | Measurement Studio
+S4069082DE7,d0096529,arajet.com,96529,10,tail (8-10),generic_only,,0.358491,2.7895,extension,"Arajet | Fly for less Across the Americas | Book Flights, Pay Less"
+S80FE8ACD35,d0055869,elbenwald.de,55869,6,body (4-7),generic_only,,0.356481,2.8052,original,Elbenwald - Weil wir Fans sind
+SC7E71935DE,d0056895,equally.ai,56895,6,body (4-7),vendor,Intercom,0.358209,2.7917,extension,"Equally AI - Level up your web accessibility compliance [ADA , EAA & WCAG]"
+SB7327E582C,d0012686,blitz.gg,12686,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Blitz
+S7372DBCD0A,d0067039,windomnews.com,67039,7,body (4-7),negative,,0.050149,19.9405,extension,windomnews.com | Trusted local news since 1883
+S0FBFD796E2,d0084671,wedisk.co.kr,84671,9,tail (8-10),negative,,0.05045,19.8214,original,위디스크
+SAAE5F83EE9,d0055381,evertonfc.com,55381,6,body (4-7),vendor,Freshworks/Freshchat,0.358209,2.7917,extension,Everton Football Club - Everton Football Club
+S0501CE51EF,d0068242,brookfield.com,68242,7,body (4-7),negative,,0.050149,19.9405,extension,Homepage | Brookfield
+S8AE98E8E1D,d0097590,knotts.com,97590,10,tail (8-10),generic_only,,0.358491,2.7895,original,California's Best Theme Park & Amusement Park | Knott's Berry Farm
+SF3262A5B33,d0085853,superhosting.rs,85853,9,tail (8-10),vendor,Crisp,0.360656,2.7727,original,Hosting i domeni za Vaš sajt - SuperHosting.RS
+SC0600DFE58,d0029783,sr.se,29783,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,Nyheter från Sveriges Radio
+SE589E3852D,d0087647,ultragames.com,87647,9,tail (8-10),vendor,Freshworks/Freshchat,0.360656,2.7727,original,Ultra Games
+SE2986FB681,d0027031,diariodesevilla.es,27031,3,head (deciles 1-3),negative,,0.050761,19.7,extension,"Diario de Sevilla | Noticias de Sevilla, Andalucía y España, actualidad y última hora"
+SEAEB16DE98,d0074071,paragonnames.com,74071,8,tail (8-10),vendor,LivePerson,0.360656,2.7727,extension,tsoHost is now a part of 123 Reg! | 123 Reg
+S0D752FFBEF,d0004114,google.co.ve,4114,1,head (deciles 1-3),negative,,0.050761,19.7,original,Google
+S411DE6A26D,d0054471,nequi.com.co,54471,6,body (4-7),generic_only,,0.356481,2.8052,extension,Nequi - Usa tu plata sin cuota de manejo desde el celu
+SF924055DC3,d0000579,intercom.io,579,1,head (deciles 1-3),vendor,Intercom,0.361446,2.7667,original,Intercom | A complete system for human and AI customer service
+S248B7ECF2F,d0069744,caudalie.com,69744,7,body (4-7),generic_only,,0.356481,2.8052,original,CAUDALIE: Natural Beauty Skincare ⋅ Face ⋅ Body ⋅ Spa - Caudalie
+S73E2FBD1A8,d0075967,untangle.com,75967,8,tail (8-10),vendor,HubSpot,0.360656,2.7727,original,Edge Threat Management – Arista
+S64FAFDA961,d0027634,rezdy.com,27634,3,head (deciles 1-3),negative,,0.050761,19.7,original,Online Booking System for Tour & Experience Providers | Rezdy
+S34EFC963D6,d0038319,monad.xyz,38319,4,body (4-7),generic_only,,0.356481,2.8052,extension,Monad | Enabling Open Access to Financial Markets
+SB14A1AC9D6,d0001973,intercom.com,1973,1,head (deciles 1-3),vendor,Intercom,0.361446,2.7667,extension,Intercom | A complete system for human and AI customer service
+S7B30615616,d0030905,nexon.io,30905,4,body (4-7),negative,,0.050149,19.9405,extension,Nexon
+SA4D105EB64,d0002411,netscape.com,2411,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"News, Politics, Sports, Mail & Latest Headlines - AOL.com"
+SE6A7536422,d0016736,supermicro.com,16736,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,"Supermicro Data Center Server, Blade, Data Storage, AI System"
+S5AC9002A65,d0015966,usajobs.gov,15966,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,USAJOBS - The Federal Government's official employment site
+S886CC243C3,d0055803,xiachufang.com,55803,6,body (4-7),negative,,0.050149,19.9405,original,下厨房
+S1CB8855E07,d0048188,bip.ru,48188,5,body (4-7),negative,,0.050149,19.9405,extension,С bip.ru вы экономите время и деньги
+S99F0701E85,d0005204,sbnation.com,5204,1,head (deciles 1-3),negative,,0.050761,19.7,extension,SB Nation
+S649A225E46,d0070759,volkswagen.fr,70759,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Volkswagen France : Constructeur automobile
+S94C20DDC5B,d0054217,sharktech.net,54217,6,body (4-7),vendor,LiveChat,0.358209,2.7917,extension,"Sharktech | Cloud, Bare-Metal & Global Infrastructure"
+SF190A5484F,d0096111,ishopchangi.com,96111,10,tail (8-10),generic_only,,0.358491,2.7895,extension,"Shop Tax-Free Anytime, Anywhere | iShopChangi"
+S9B915596C3,d0047402,midtrans.com,47402,5,body (4-7),generic_only,,0.356481,2.8052,extension,Midtrans | Solusi Payment Gateway Indonesia Terlengkap
+SAFE6706F24,d0027416,bnc.lt,27416,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Spoon: Audio Live - Apps on Google Play
+SF078813617,d0064755,bluezones.com,64755,7,body (4-7),generic_only,,0.356481,2.8052,extension,"Home - Live Better, Longer - Blue Zones"
+SF21C3F42AB,d0073767,jysk.nl,73767,8,tail (8-10),generic_only,,0.358491,2.7895,original,JYSK | Meubelen voor je huis – Altijd een goede aanbieding ✓
+S6E08A98299,d0015413,siteground.asia,15413,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Web Hosting Perfected - SiteGround
+SAD9670AFA7,d0065873,bupropioninfo.com,65873,7,body (4-7),negative,,0.050149,19.9405,extension,
+SE8BF54A821,d0035276,avanza.se,35276,4,body (4-7),negative,,0.050149,19.9405,original,Välkommen till Avanza! - Avanza
+S46D2AF5971,d0078620,mon-essence.fr,78620,8,tail (8-10),negative,,0.05045,19.8214,extension,Économisez sur vos pleins de carburant avec Essence&CO
+S670509DBFC,d0003085,comodoca.com,3085,1,head (deciles 1-3),generic_only,,0.354839,2.8182,original,Certificate Management Solutions & SSL Certificates | Sectigo® Official
+S5CDFA3BB39,d0082218,tpcindia.com,82218,9,tail (8-10),generic_only,,0.358491,2.7895,extension,
+SBBC5272656,d0088424,ager.ua,88424,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Интернет - магазин одежды от 59 грн ᐅ Женская и мужская одежда в AGER.ua
+SADCCE81637,d0081345,alia.ge,81345,9,tail (8-10),negative,,0.05045,19.8214,extension,მთავარი -
+S6A0555C961,d0001537,parivahan.gov.in,1537,1,head (deciles 1-3),negative,,0.050761,19.7,extension,Welcome! | Parivahansewa
+S424D6C4470,d0032422,good.is,32422,4,body (4-7),generic_only,,0.356481,2.8052,extension,GOOD - Good.is
+S39963E6B5C,d0052171,formotiv.com,52171,6,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,ForMotiv | Behavioral Intelligence for Insurance Carriers
+S6A446CB8A1,d0015513,sched.com,15513,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,"Sched | The Event Management Platform for Conferences, Education & Professional Development"
+S9FEB89A6F5,d0021325,sigmapool.com,21325,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Sigmapool - Most profitable mining pool: BTC, LTC"
+S95D697C6E4,d0005417,wetter.com,5417,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Wetter, Wettervorhersage & Wetterbericht | wetter.com"
+S191111F638,d0046123,internet.org,46123,5,body (4-7),generic_only,,0.356481,2.8052,original,"About Meta | Our Company, Mission, Apps & Products | Meta"
+S1E55321739,d0070623,trikotazh.by,70623,8,tail (8-10),generic_only,,0.358491,2.7895,extension,"Трикотаж Бай — белорусский трикотаж, интернет магазин белорусского трикотажа, интернет магазин белорусской одежды в розницу и оптом"
+S8F60A2C116,d0048417,visible.com,48417,5,body (4-7),generic_only,,0.356481,2.8052,extension,Visible Wireless - Unlimited 5G starting at $19/mo for one year
+S4C4441E7B1,d0095708,aces.edu,95708,10,tail (8-10),generic_only,,0.358491,2.7895,extension,Alabama Cooperative Extension System -
+SAAF9433ACD,d0077744,automationdirect.com,77744,8,tail (8-10),generic_only,,0.358491,2.7895,extension,AutomationDirect.com | #1 Value in Industrial Automation
+S1C5384C645,d0086383,pushpress.com,86383,9,tail (8-10),vendor,HubSpot,0.360656,2.7727,extension,Gym Management Software | PushPress Top-rated gym software
+SBCCEB0A090,d0056910,channelsight.com,56910,6,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,ChannelSight.AI - Connect Buyers to Your Brand
+SC250C1DE3E,d0062428,merchology.com,62428,7,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Merchology | Custom Branded Merchandise and Custom Company Gifts
+S666F1E18CE,d0057376,huk24.de,57376,6,body (4-7),negative,,0.050149,19.9405,extension,HUK24: Versicherung & mehr – günstig & direkt
+S0C343D17BA,d0008070,makeup.com.ua,8070,1,head (deciles 1-3),negative,,0.050761,19.7,extension,MAKEUP - интернет-магазин косметики и парфюмерии №1
+SE23669CD8A,d0087915,emisoras.com.gt,87915,9,tail (8-10),negative,,0.05045,19.8214,extension,"Radios de Guatemala, radios en linea, emisoras web | Emisoras.com.gt"
+SDD97183C3C,d0035572,fastviewer.com,35572,4,body (4-7),vendor,HubSpot,0.358209,2.7917,original,FastViewer | Matrix42 Remote Desktop | Remote Desktop Tool
+SC901694B39,d0024724,joueclub.fr,24724,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,JouéClub | Spécialiste des jeux et jouets pour les enfants et adultes
+S6E55B54F8C,d0026337,bitcoinist.com,26337,3,head (deciles 1-3),negative,,0.050761,19.7,extension,"Bitcoin News, Recent Updates, Price and Analysis – Bitcoinist"
+SC5DEC319E2,d0047160,prefixbox.com,47160,5,body (4-7),generic_only,,0.356481,2.8052,extension,AI Search & AI Shopping Assistant for E-commerce | Prefixbox
+SC0F0345EEF,d0002102,science.org,2102,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Science | AAAS
+S427493EC5C,d0017913,quicken.com,17913,2,head (deciles 1-3),negative,,0.050761,19.7,original,Quicken: One place to manage your money and your life | Quicken | Quicken
+SA808916102,d0013243,kettledroopingcontinuation.com,13243,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Google
+S2144AC3DF6,d0008653,instiz.net,8653,1,head (deciles 1-3),negative,,0.050761,19.7,extension,인스티즈(instiz)
+S8B18E89A4B,d0032454,nporadio1.nl,32454,4,body (4-7),negative,,0.050149,19.9405,extension,"Wie luistert, weet meer - NPO Radio 1"
+S3B900E8850,d0069714,seb.lt,69714,7,body (4-7),generic_only,,0.356481,2.8052,extension,Pagrindinis puslapis | SEB
+S0004327941,d0041627,photomath.net,41627,5,body (4-7),generic_only,,0.356481,2.8052,extension,Photomath - The Ultimate Math Help App | Math Explained
+S1820313797,d0020364,pressbooks.pub,20364,3,head (deciles 1-3),negative,,0.050761,19.7,extension,"Pressbooks Self-Publisher – Create Your Digital Book, Your Way"
+S719D384C79,d0023614,moy.su,23614,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,Сайт своими руками с uCoz — бесплатно
+SE0333E7EAA,d0021586,tribalwars.com.br,21586,3,head (deciles 1-3),negative,,0.050761,19.7,extension,O clássico jogo de navegador Tribal Wars - jogue gratuitamente e online!
+SC160D5DE32,d0033982,audiobooks.com,33982,4,body (4-7),vendor,Zendesk,0.358209,2.7917,extension,Audiobooks.com | Get 3 Audiobooks Free
+S84F8CA73B9,d0013244,unblog.fr,13244,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Unblog.fr
+SD1E2BD8BE8,d0086956,pendova.com,86956,9,tail (8-10),negative,,0.05045,19.8214,extension,"Pendova Dating App | Match, Chat & Find Real Love Online"
+SFF884684A9,d0062887,myoas.com,62887,7,body (4-7),negative,,0.050149,19.9405,extension,OPPO 商城
+S76E45BD629,d0007319,adevarul.ro,7319,1,head (deciles 1-3),generic_only,,0.354839,2.8182,original,"Știri, ultima oră, știri locale, video, foto, comunitate | adevarul.ro"
+S628F96EC9B,d0031233,zxinc.org,31233,4,body (4-7),negative,,0.050149,19.9405,extension,ZX的网站----欢迎访问!!!!!!
+SF64E9AF3DD,d0006568,nobroker.in,6568,1,head (deciles 1-3),negative,,0.050761,19.7,original,"Flats, Houses, Apartments for Rent, Buy, Sale Without Brokerage in India"
+S94A4B663F1,d0063098,disneyinternational.net,63098,7,body (4-7),negative,,0.050149,19.9405,extension,Disney - Disney Online International
+S129AD440FC,d0096676,ozforensics.com,96676,10,tail (8-10),vendor,HubSpot,0.360656,2.7727,extension,Oz Forensics | Liveness Detection & Face Matching Solutions
+S8B12B238D2,d0047980,world-nuclear-news.org,47980,5,body (4-7),negative,,0.050149,19.9405,extension,Homepage - World Nuclear News
+SF0C3ABCE8B,d0068709,roh.org.uk,68709,7,body (4-7),generic_only,,0.356481,2.8052,extension,Royal Ballet and Opera
+S74003C3443,d0094209,hygraph.com,94209,10,tail (8-10),generic_only,,0.358491,2.7895,extension,Hygraph: The Headless CMS That’s Fast to Implement and Scale | Hygraph
+S93ECA9F740,d0037644,lancashiretelegraph.co.uk,37644,4,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,"Lancashire Telegraph - Lancashire news, sport, traffic"
+S7AE629AB4D,d0045471,kotaksecurities.com,45471,5,body (4-7),generic_only,,0.356481,2.8052,extension,Online Stock Trading & Investment Platform - Kotak Neo
+S11598FD484,d0099283,anastasiadate.com,99283,10,tail (8-10),negative,,0.05045,19.8214,original,AnastasiaDate offers a thrilling dating experience. Find your perfect match!
+SB2FF31D202,d0065661,theproscloset.com,65661,7,body (4-7),vendor,Gorgias,0.358209,2.7917,extension,"Used Bikes for Sale | Road, Mountain, Gravel Bikes & Ebikes | TPC – The Pro's Closet"
+SC17EAA05C2,d0074875,movieinsider.com,74875,8,tail (8-10),negative,,0.05045,19.8214,extension,Upcoming Movies & Release Dates | New Movies | Movie Insider® – Beyond the Studio Gates
+SF2F9473EBA,d0060155,mightycause.com,60155,7,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Free Nonprofit Software & Fundraising Platform | Mightycause
+SD83565A35A,d0054206,burlington.com,54206,6,body (4-7),generic_only,,0.356481,2.8052,original,Step Out Of The Algorithm | House of Burl
+S04BA066A63,d0041562,eadt.co.uk,41562,5,body (4-7),vendor,HubSpot,0.358209,2.7917,original,"Suffolk News, Sport & Things to do | East Anglian Daily Times"
+SC017DBC76A,d0000126,gravatar.com,126,1,head (deciles 1-3),negative,,0.050761,19.7,extension,"Your Free Avatar, Profile, and Link In Bio | Gravatar"
+S7BEAD3CEAA,d0017343,checkdomain.de,17343,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Domain Check & Domains prüfen! Kostenlos!
+S45B60C3762,d0059807,bittitan.com,59807,6,body (4-7),generic_only,,0.356481,2.8052,extension,"Fast, Easy Cloud Migration Solutions | BitTitan MigrationWiz"
+SCFCC704DC0,d0072839,incrementxserv.com,72839,8,tail (8-10),negative,,0.05045,19.8214,extension,
+S7CDE084E48,d0053177,dropboxforum.com,53177,6,body (4-7),generic_only,,0.356481,2.8052,extension,Home - Dropbox Community
+SA2E15CDDAF,d0047287,jaguarlandrover.com,47287,5,body (4-7),negative,,0.050149,19.9405,extension,JLR Corporate Website
+SCEB61B1C99,d0037945,jozzslots.com,37945,4,body (4-7),negative,,0.050149,19.9405,extension,
+SE5A3D690F3,d0073663,dostup.live,73663,8,tail (8-10),negative,,0.05045,19.8214,original,Phishing Site Blocked
+SBF0668448B,d0067744,delen.be,67744,7,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Delen Private Bank
+SC7081CCFB5,d0070501,inwx.eu,70501,8,tail (8-10),generic_only,,0.358491,2.7895,original,.eu Domain (Europäische Union) kaufen | INWX Deutschland
+S18775491CE,d0041251,gethypr.com,41251,5,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,HYPR: Identity Verification & Passwordless Authentication for Identity Assurance
+S5578A75DE1,d0081182,browntape.com,81182,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Ecommerce Order Management System | Ginesys OMS
+SF31D539326,d0026118,gamenet.ru,26118,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Бесплатные онлайн игры — GameNet.ru
+S74F13B2E32,d0085090,cyberdrop.cr,85090,9,tail (8-10),negative,,0.05045,19.8214,extension,CyberDrop – An Uncensored Filehosting Service
+S880C890D1C,d0031207,wesh.com,31207,4,body (4-7),generic_only,,0.356481,2.8052,extension,"Orlando News, Weather and Sports - Florida News - WESH Channel 2"
+S6C156E28F7,d0055577,regent.edu,55577,6,body (4-7),generic_only,,0.356481,2.8052,extension,Top Christian College in Virginia & Online | Regent University
+S46CA6F8220,d0022243,tapcart.com,22243,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,Tapcart | Mobile Apps for Shopify Stores
+SEF0388F421,d0054809,marfeel.com,54809,6,body (4-7),negative,,0.050149,19.9405,original,Marfeel
+SC65335EDC9,d0061688,hit.ua,61688,7,body (4-7),negative,,0.050149,19.9405,extension,Сайты по тематикам @ HIT.UA
+S85D992AD26,d0033386,home-connect.com,33386,4,body (4-7),negative,,0.050149,19.9405,extension,Connect your household | Home Connect
+S34739A43FB,d0071414,ezfacility.com,71414,8,tail (8-10),vendor,HubSpot,0.360656,2.7727,extension,Fitness & Sports Club Management Software | EZFacility
+S453810137D,d0069623,glamira.com,69623,7,body (4-7),generic_only,,0.356481,2.8052,original,Diamond Jewelry- Customize & shop online | GLAMIRA.com
+S3D67CD35FD,d0084011,askep.net,84011,9,tail (8-10),negative,,0.05045,19.8214,extension,Askep.net - Медична Інформаційна Система
+SF9765A13BF,d0022852,pichau.com.br,22852,3,head (deciles 1-3),vendor,Freshworks/Freshchat,0.361446,2.7667,extension,Pichau - Os Melhores Preços do Brasil
+S8051DFFA62,d0051160,caju.com.br,51160,6,body (4-7),vendor,Intercom,0.358209,2.7917,extension,Caju • Facilite o seu dia a dia e transforme a experiência dos seus colaboradores
+S74DD9D4603,d0082806,ecotel.net,82806,9,tail (8-10),negative,,0.05045,19.8214,extension,Redirector error
+S1B1999C99C,d0066647,nordnet.fi,66647,7,body (4-7),negative,,0.050149,19.9405,extension,Sijoittaminen ja säästäminen | Nordnet
+S4253DE74DA,d0079034,klimg.com,79034,8,tail (8-10),negative,,0.05045,19.8214,extension,Server Maintenance
+SD4BEEA8EB2,d0002978,garant.ru,2978,1,head (deciles 1-3),generic_only,,0.354839,2.8182,original,"ГАРАНТ - Законодательство (кодексы, законы, указы, постановления) РФ, аналитика, комментарии, практика."
+S527389881C,d0018740,lecker.de,18740,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,LECKER – 45.000 Profi-Rezepte | Kochen & Backen | LECKER
+S30D702E5C7,d0059808,jvns.ca,59808,6,body (4-7),negative,,0.050149,19.9405,extension,Julia Evans
+SFF6398F7CA,d0049555,vodacom.co.tz,49555,5,body (4-7),negative,,0.050149,19.9405,original,Welcome to Vodacom Tanzania
+SD87CADCAD0,d0002764,crowdstrike.com,2764,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,CrowdStrike: We Stop Breaches with AI-native Cybersecurity
+S82690F168E,d0051596,lawgazette.co.uk,51596,6,body (4-7),negative,,0.050149,19.9405,extension,The Law Society Gazette
+S3367D72062,d0065577,thirdiron.com,65577,7,body (4-7),generic_only,,0.356481,2.8052,extension,Home - Third Iron
+SD61B4AE359,d0069781,progorodnn.ru,69781,7,body (4-7),negative,,0.050149,19.9405,original,Новости Нижнего Новгорода и Нижегородской области - Про Город
+S3DB14BACCF,d0007085,24.hu,7085,1,head (deciles 1-3),negative,,0.050761,19.7,extension,24.hu - Friss hírek - hiteles tartalom
+S5F7D82650B,d0001061,aparat.com,1061,1,head (deciles 1-3),negative,,0.050761,19.7,extension,آپارات - سرویس اشتراک ویدیو
+S90703ECACC,d0010178,tvmon.site,10178,2,head (deciles 1-3),negative,,0.050761,19.7,extension,DNS resolution error | tvmon.site | Cloudflare
+S590CABB686,d0097034,torealiukzemydr.org,97034,10,tail (8-10),negative,,0.05045,19.8214,extension,torealiukzemydr.org is registered at Namecheap
+SAF87CDC3FF,d0042143,adsmurai.com,42143,5,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Growth-Tech Partner for Digital Marketing | Adsmurai
+S433EA092B2,d0095902,bibliopolis.com,95902,10,tail (8-10),generic_only,,0.358491,2.7895,extension,Bibliopolis | Building the tools of the trade for more than 25 years
+S1CC3599CE5,d0086914,fima-hosting.ch,86914,9,tail (8-10),negative,,0.05045,19.8214,extension,FiMA Informatik AG - www.fima-informatik.ch
+SF221484323,d0059379,opensesame.com,59379,6,body (4-7),vendor,HubSpot,0.358209,2.7917,original,OpenSesame | Online Training Courses & Learning Platform
+S13F4CCCC81,d0059191,mtv.fi,59191,6,body (4-7),generic_only,,0.356481,2.8052,extension,MTV Katsomo
+SB7DD8F83DB,d0024397,egensajt.se,24397,3,head (deciles 1-3),vendor,Tawk.to,0.361446,2.7667,extension,Wordpress & Sidbyggare Hosting från 12kr/mån | Domäner från 29kr
+S289C150F53,d0073813,tekniikanmaailma.fi,73813,8,tail (8-10),generic_only,,0.358491,2.7895,extension,"Tekniikan Maailma – tutkittua tietoa autoista, teknologiasta ja tieteestä"
+SB1A3A2EFE3,d0092732,esprit-turf.fr,92732,10,tail (8-10),negative,,0.05045,19.8214,extension,Esprit Turf (Tof-Turf) – Pronostics Quinté+ 100% gratuit
+S589550F7D4,d0077073,dfs.com,77073,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Home Page | DFS | Okinawa
+S000810C2F8,d0094992,beefree.io,94992,10,tail (8-10),vendor,Intercom,0.360656,2.7727,original,"The Email Builder Behind RGE Studio & 1,100+ Apps | Beefree"
+S7E3590C758,d0066014,footeo.com,66014,7,body (4-7),negative,,0.050149,19.9405,original,Création de site internet gratuit pour club de foot - Footeo - Footeo
+S2BF267AC99,d0005104,levect.com,5104,1,head (deciles 1-3),generic_only,,0.354839,2.8182,original,好看云壁纸 — 展现精彩，看到爱
+SD96B9ADC2B,d0087825,fastbull.com,87825,9,tail (8-10),generic_only,,0.358491,2.7895,extension,"FastBull - Faster Charts, Chat Faster!"
+SD7B9F673BD,d0032480,ebayinc.com,32480,4,body (4-7),negative,,0.050149,19.9405,extension,Error Page | eBay
+S04BB779E2B,d0039562,clevescene.com,39562,4,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Cleveland Scene: Your Guide to City Life - Cleveland Scene
+SD8F43F2009,d0053205,zwhitelabel.com,53205,6,body (4-7),generic_only,,0.356481,2.8052,original,Free Live Adult Webcams | Zwhitelabel
+S10D0E8FF38,d0053041,starlink.ru,53041,6,body (4-7),negative,,0.050149,19.9405,original,Интернет провайдер Starlink в Москве | Скоростной безлимитный домашний интернет - online провайдер Starlink
+S8A64C25A9F,d0002684,rian.ru,2684,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"РИА Новости - события в Москве, России и мире сегодня: темы дня, фото, видео, инфографика, радио"
+S1963E824D2,d0040430,softsurroundings.com,40430,5,body (4-7),generic_only,,0.356481,2.8052,extension,Soft Surroundings | Women's Clothing with Artful Details XS-3X
+S9EEBFEA099,d0078272,proteccion.com,78272,8,tail (8-10),generic_only,,0.358491,2.7895,extension,"Protección: Pensiones, Cesantías, Ahorro e Inversión"
+S0821F5D5C9,d0026278,ipvideotalk.com,26278,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,IPVideoTalk | Home
+SC16AC60F15,d0071132,kickass.ws,71132,8,tail (8-10),negative,,0.05045,19.8214,extension,Just a moment...
+SEFEDB0C7D7,d0018232,inhousedsp.com,18232,2,head (deciles 1-3),negative,,0.050761,19.7,extension,
+S12A6FB1149,d0005974,bell.ca,5974,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Bell | Wireless, Internet and TV Service Provider in Canada"
+SB75A3932A6,d0025695,sichuantuyitech.com,25695,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Short Reels
+SF3B83C30E7,d0053580,bellesdemeures.com,53580,6,body (4-7),generic_only,,0.356481,2.8052,extension,Belles Demeures | Immobilier de luxe | Annonces immobilieres de prestige et d'exception
+SE9353A9F64,d0028493,dhosting.pl,28493,3,head (deciles 1-3),vendor,Freshworks/Freshchat,0.361446,2.7667,extension,dhosting.pl • Niezawodny Hosting • Domeny • Darmowa migracja | dhosting.pl
+S3FC3E9A053,d0054443,skyperfectv.co.jp,54443,6,body (4-7),generic_only,,0.356481,2.8052,original,【公式】スカパー！スポーツ、音楽、アニメ、 映画をTVでもスマホでも視聴可
+SF7FBA6FA92,d0079592,exocad.net,79592,8,tail (8-10),generic_only,,0.358491,2.7895,original,exocad – Your freedom is our passion - exocad
+SF5661C85F9,d0069975,toyota.com.tr,69975,7,body (4-7),generic_only,,0.356481,2.8052,extension,Toyota Modellerini Keşfedin | Toyota Türkiye
+S5110B64D54,d0075729,bestmed.com.au,75729,8,tail (8-10),generic_only,,0.358491,2.7895,extension,BESTMED
+S376DF39082,d0026003,scott-sports.com,26003,3,head (deciles 1-3),vendor,LiveChat,0.361446,2.7667,extension,"SCOTT Sports | The Best in Cycling, Skiing, Running & Moto | Scott"
+S5B57D8AB02,d0018825,dialogue.co,18825,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,Virtual care and well-being programs for organizations | Dialogue
+S835D37A895,d0050295,bharatpe.in,50295,6,body (4-7),negative,,0.050149,19.9405,original,
+SACD83874EB,d0064159,slsp.sk,64159,7,body (4-7),negative,,0.050149,19.9405,original,Banka pre budúcnosť | Slovenská sporiteľňa
+SC5F716B086,d0090421,gcore.lu,90421,10,tail (8-10),vendor,Zendesk,0.360656,2.7727,extension,"Gcore | Global Hosting, CDN, Edge and Cloud Services"
+SF21095D673,d0006760,india.gov.in,6760,1,head (deciles 1-3),negative,,0.050761,19.7,extension,Access Denied
+S769B1880D4,d0042068,elisa.net,42068,5,body (4-7),generic_only,,0.356481,2.8052,extension,Elisa - Suomalaiset tietoliikenne- ja viihtymisen palvelut
+S953024E18B,d0021343,princetonreview.com,21343,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Test Prep Tutoring | Online Test Preparation | The Princeton Review
+SE16DD19F15,d0022518,asilmedia.org,22518,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,"AsilMedia — Tarjima kinolar, seriallar va multfilmlar o'zbek tilida onlayn"
+S5B977E1E49,d0011015,no-ip.org,11015,2,head (deciles 1-3),negative,,0.050761,19.7,extension,No-IP | Smarter DNS Starts Here
+S3FE09DE2D8,d0001191,perplexity.ai,1191,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Perplexity
+S83BBBB59E4,d0029904,utsystem.edu,29904,3,head (deciles 1-3),negative,,0.050761,19.7,original,Home | The University of Texas System
+S2F223699D9,d0080862,shreemaruti.com,80862,9,tail (8-10),generic_only,,0.358491,2.7895,original,"Integrated Logistics, Express delivery, Freight, Courier, Shipping, Supply Chain, eCommerce, Cross Border, Cold-chain"
+S30542A3C23,d0074468,wvnews.com,74468,8,tail (8-10),generic_only,,0.358491,2.7895,extension,"WV News Home | WVNews | Trusted West Virginia News, Sports & Local Coverage"
+SEB1015ED55,d0077386,wibki.com,77386,8,tail (8-10),negative,,0.05045,19.8214,original,Wibki
+SA6A345C730,d0061931,asu.edu.eg,61931,7,body (4-7),generic_only,,0.356481,2.8052,extension,ASU | الرئيسية
+SB025E3DAF5,d0023876,opencorporates.com,23876,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,OpenCorporates
+S7DC3F1E3F4,d0081394,marsello.com,81394,9,tail (8-10),vendor,HubSpot,0.360656,2.7727,extension,Marsello: Loyalty & Marketing Solution for Retail and Hospitality Brands
+SCEE8B4C292,d0030790,reactnative.dev,30790,4,body (4-7),negative,,0.050149,19.9405,extension,"React Native · Learn once, write anywhere"
+S43E42C8A06,d0072558,ellos.fi,72558,8,tail (8-10),generic_only,,0.358491,2.7895,original,"Ellos.fi - Vaatteita, kenkiä, huonekaluja & sisustusta"
+SF5FA91864B,d0014873,post.ch,14873,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Die Schweizerische Post
+S953301A086,d0025978,metro-set.ru,25978,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Интернет-провайдер в Тюмени | Тарифы Интернет и ТВ | Метросеть
+S5C3ED196AC,d0010654,ally.com,10654,2,head (deciles 1-3),negative,,0.050761,19.7,extension,"Banking, Investing & Auto Finance | Ally"
+SAEEF64B3EE,d0094671,hostengines.ng,94671,10,tail (8-10),vendor,Tawk.to,0.360656,2.7727,extension,An easy and affordable hosting platform
+S8F9CEC6061,d0058477,e-albania.al,58477,6,body (4-7),negative,,0.050149,19.9405,extension,Faqja kryesore - eAlbania
+S26433FFA9E,d0087079,directupload.eu,87079,9,tail (8-10),negative,,0.05045,19.8214,original,Kostenlos Bilder hochladen - Dein Upload Service
+S67B9D6A45F,d0028099,jumpdesktop.com,28099,3,head (deciles 1-3),vendor,Zendesk,0.361446,2.7667,extension,"Jump Desktop | Fast, Secure Remote Desktop for Any Computer"
+SF70C8E388D,d0023494,hebe.pl,23494,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Hebe.pl - kosmetyki, zdrowie, piękno | Drogeria internetowa"
+S6CCFB74C78,d0069498,auteco.com.co,69498,7,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Sitio oficial de Auteco
+SED2013A525,d0063318,posten.no,63318,7,body (4-7),generic_only,,0.356481,2.8052,extension,Posten: Post- og frakttjenester i Norge og utlandet
+SBED4555B3A,d0068676,article-city.com,68676,7,body (4-7),negative,,0.050149,19.9405,original,Article City • Online Article Directory
+SAE9681B51B,d0099883,snapsnap.jp,99883,10,tail (8-10),generic_only,,0.358491,2.7895,original,スナップスナップ - 導入施設数No1・スクールフォト販売サイト
+SCB8252F525,d0047127,universal-robots.com,47127,5,body (4-7),negative,,0.050149,19.9405,extension,Collaborative Robots & Cobots | Universal Robots
+S0EFAC6BC30,d0031988,ntnu.edu,31988,4,body (4-7),generic_only,,0.356481,2.8052,extension,Norwegian University of Science and Technology - NTNU
+S257013FBD7,d0071292,sergas.es,71292,8,tail (8-10),negative,,0.05045,19.8214,extension,Inicio - Consellería de Sanidade - Servizo Galego de Saúde
+S57D710954B,d0041150,tickcounter.com,41150,5,body (4-7),negative,,0.050149,19.9405,extension,Make Your Countdown Timer For Free - TickCounter
+SD145F00B26,d0022486,foiz.pro,22486,3,head (deciles 1-3),negative,,0.050761,19.7,original,Сайт знакомств Foiz - Бесплатные знакомства и общение
+S55F19F8973,d0067094,talouselama.fi,67094,7,body (4-7),negative,,0.050149,19.9405,extension,Talouselämä
+SC5CBF3170A,d0030630,kixeye.com,30630,4,body (4-7),generic_only,,0.356481,2.8052,extension,KIXEYE.com
+S2246D1A178,d0060763,starnet.md,60763,7,body (4-7),generic_only,,0.356481,2.8052,extension,"Mai bun, Mai rapid, Mai puternic - StarNet"
+S0564746E88,d0058825,noondaycollection.com,58825,6,body (4-7),generic_only,,0.356481,2.8052,original,Noonday – Noonday
+S81203FBF29,d0024998,speakeasy.net,24998,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,"Fusion Connect - Formerly Speakeasy, Business Phone, Network &amp; Cloud Solutions Provider"
+S40C55ED7D8,d0074638,ti.ch,74638,8,tail (8-10),negative,,0.05045,19.8214,extension,Home | Repubblica e Cantone Ticino
+S0B1FD2EBD2,d0098825,babycenter.hr,98825,10,tail (8-10),negative,,0.05045,19.8214,original,Baby Center internet trgovina | Dobrodošli u obitelj.
+S8277C35ACF,d0084366,japanhub.net,84366,9,tail (8-10),negative,,0.05045,19.8214,extension,"JapanHub - 最新AVと新人AV女優の無料エロ動画を公開しています,皆でシェアする無料アダルト動画 エロビデオ投稿サイト。"
+SF4C02E02BB,d0060172,softonic-id.com,60172,7,body (4-7),negative,,0.050149,19.9405,extension,
+SA1A9DFF0D8,d0038180,toto.com,38180,4,body (4-7),negative,,0.050149,19.9405,extension,TOTO GLOBAL SITE
+S44AA1AE575,d0040692,planetware.com,40692,5,body (4-7),generic_only,,0.356481,2.8052,original,PlanetWare | Travel guides by the experts
+S75E09763D5,d0089853,wcfcourier.com,89853,9,tail (8-10),generic_only,,0.358491,2.7895,extension,"Waterloo-Cedar Falls Courier | Breaking News | Read Cedar Falls, IA and Iowa breaking news. Get latest news, events and information on Iowa sports, weather, entertainment and lifestyles."
+SC45C7DF47E,d0049161,universia.net,49161,5,body (4-7),negative,,0.050149,19.9405,extension,Job Offers and Internships - Universia
+SFB0DF7362B,d0075086,momxl.com,75086,8,tail (8-10),generic_only,,0.358491,2.7895,original,MomXL.com - MILF Videos Added Daily - stunning Content
+S49874A85E5,d0067397,hostgo.com,67397,7,body (4-7),vendor,Tawk.to,0.358209,2.7917,extension,HostGo Hosting / RegisterGo Domains - HostGo Hosting / RegisterGo Domains
+S4E9F6241B1,d0067897,skyscanner.pl,67897,7,body (4-7),negative,,0.050149,19.9405,original,Tanie loty: porównaj i zarezerwuj bilety lotnicze | Skyscanner
+S2D5DA6E70E,d0018650,radiorecord.ru,18650,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Record Dance Radio
+S30AA72B4B4,d0020043,comiko.net,20043,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Xôi Lạc TV – Xem bóng đá trực tuyến full hd, âm thanh sống động"
+S47BAA8743F,d0009621,huyamba.name,9621,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Порно фильмы, смотреть русское порно видео и кино на ХУЯМБА"
+S1109B29F4B,d0082558,netsynergy.com,82558,9,tail (8-10),generic_only,,0.358491,2.7895,original,Managed IT Services & IT Solutions Provider: Secure & Scalable - Talix
+S4CCC1AAC8E,d0027916,kant.ru,27916,3,head (deciles 1-3),negative,,0.050761,19.7,extension,
+S6F1900B0CD,d0018244,subsplash.com,18244,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,"Church Management Software, Giving & Engagement | Subsplash"
+SA82152E21A,d0020441,zmags.com,20441,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,original,Fastr | The Digital Experience Workspace for Modern Commerce Teams
+S7A735806DF,d0000536,bsky.app,536,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Discover — Bluesky
+SDB1D2E25F0,d0068260,lookmovie2.la,68260,7,body (4-7),negative,,0.050149,19.9405,extension,Watch Latest Movies & Shows Episode Online Free
+SB8B455502A,d0064397,urologyhealth.org,64397,7,body (4-7),negative,,0.050149,19.9405,original,Home - Urology Care Foundation
+S0FBE6DABE7,d0021415,al-monitor.com,21415,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,AL-MONITOR: The Middle Eastʼs leading independent news source since 2012
+SE0C8924A3D,d0034089,tnltd.net,34089,4,body (4-7),negative,,0.050149,19.9405,extension,
+S428307178F,d0051497,internet-start.net,51497,6,body (4-7),negative,,0.050149,19.9405,extension,Starting page
+SB004A2A4EA,d0015361,ottvs.com.br,15361,2,head (deciles 1-3),negative,,0.050761,19.7,extension,
+SF996E3BFD6,d0037706,amainhobbies.com,37706,4,body (4-7),generic_only,,0.356481,2.8052,extension,"AMain Hobbies - Shop a huge selection of Toy RC Cars, Planes, Helicopters and more!"
+S4013C6EF57,d0045581,technoavia.ru,45581,5,body (4-7),generic_only,,0.356481,2.8052,extension,Техноавиа - спецодежда и СИЗ от производителя. Продажа оптом и в розницу. Онлайн-заказ в интернет-магазине.
+SE4EBF270FE,d0062489,autointegrate.com,62489,7,body (4-7),negative,,0.050149,19.9405,extension,Web-based fleet maintenance authorization software | Auto Integrate
+SD4EFB4D9BA,d0018184,stanley1913.com,18184,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Stanley 1913 Drinkware & Gear | Bottles, Tumblers, Growlers & More"
+SEC50AD43AF,d0053096,invmed.co,53096,6,body (4-7),negative,,0.050149,19.9405,extension,Site Not Configured | 404 Not Found
+S2D7465615D,d0037753,wlky.com,37753,4,body (4-7),generic_only,,0.356481,2.8052,extension,"Louisville, KY News, Weather and Sports - WLKY Channel 32"
+SD883760A50,d0095071,netatlantic.com,95071,10,tail (8-10),vendor,Tawk.to,0.360656,2.7727,extension,Net Atlantic Email Marketing
+SF22387C2F4,d0025665,kuaidi100.com,25665,3,head (deciles 1-3),negative,,0.050761,19.7,original,"快递100-查快递,寄快递,管快递,上快递100,用百递云"
+S096231452E,d0085470,nung18.com,85470,9,tail (8-10),negative,,0.05045,19.8214,original,nung18.com
+SDC770068FC,d0069633,150m.com,69633,7,body (4-7),negative,,0.050149,19.9405,extension,"Free Web Hosting, Free Website Builder, Make a Website"
+SBAFFDCB5D7,d0091716,globalwarm.io,91716,10,tail (8-10),negative,,0.05045,19.8214,extension,GlobalWarm.io — Understanding & Tackling Global Warming
+SFECC3BF468,d0081189,zanducare.com,81189,9,tail (8-10),generic_only,,0.358491,2.7895,extension,ZanduCare - Shop Authentic Ayurvedic Products Online | Official Zandu
+S1D57D3CF25,d0044083,iitd.ac.in,44083,5,body (4-7),negative,,0.050149,19.9405,extension,Home Page : IIT Delhi
+S02B0A57450,d0024595,yeti.com,24595,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"YETI: Drinkware, Hard Coolers, Soft Coolers, Bags and More"
+SDF3BC38935,d0071964,octopia.com,71964,8,tail (8-10),generic_only,,0.358491,2.7895,original,Octopia | Marketplace Solutions for Retailers & Sellers
+S98A77EEFF7,d0048015,nekto.me,48015,5,body (4-7),negative,,0.050149,19.9405,extension,
+S53D800710C,d0079994,amrita.edu,79994,8,tail (8-10),negative,,0.05045,19.8214,extension,Deemed University - Private University in India | Amrita Vishwa Vidyapeetham
+S0232459E47,d0020428,goodgamestudios.com,20428,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Goodgame Studios
+S15AB08482A,d0075678,g2oo.com,75678,8,tail (8-10),negative,,0.05045,19.8214,extension,DNS resolution error | g2oo.com | Cloudflare
+S6BC424F158,d0089455,upneet.gov.in,89455,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Online Counselling for UP NEET Home Page
+S7191B3EA5E,d0042919,shiphero.com,42919,5,body (4-7),vendor,HubSpot,0.358209,2.7917,extension,Warehouse Management System | ShipHero
+S68A2E52FAE,d0007805,rituals.com,7805,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Rituals Cosmetics Webshop | Country Selector
+S8E4CD232D5,d0024098,nodesource.com,24098,3,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,original,N|Solid DevTools — Node.js VS Code Extension & AI Plugin | NodeSource
+SE20CC284EB,d0005338,pavietnam.net,5338,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"Top Domain, Hosting, Email, Server Service Provider"
+SD1F35E48D2,d0066062,bazoocam.org,66062,7,body (4-7),generic_only,,0.356481,2.8052,extension,"Welcome to Bazoocam, the top international video chat!"
+S4FC3CAFE57,d0069667,farmaciasdirect.es,69667,7,body (4-7),negative,,0.050149,19.9405,original,Farmaciasdirect: Farmacia online y Parafarmacia en España | Farmaciasdirect
+SE2D611203E,d0097973,aisense.com,97973,10,tail (8-10),vendor,Drift,0.360656,2.7727,original,"Otter Meeting Agent - AI Notetaker, Transcription, Insights"
+S25A8684FB6,d0084086,olemovienews.com,84086,9,tail (8-10),negative,,0.05045,19.8214,extension,没有找到站点
+S074047C69C,d0024880,mytel.com.mm,24880,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Mytel
+S94445C9313,d0034786,omanair.com,34786,4,body (4-7),generic_only,,0.356481,2.8052,original,Oman Air
+S4D018DC588,d0031053,it-outsrc.ru,31053,4,body (4-7),negative,,0.050149,19.9405,extension,IT-аутсорсинг для бизнеса — услуги под ключ
+SB9A1EE23D3,d0014361,simplecloud.ru,14361,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Облачный сервер за 150 рублей (512MB RAM и 5GB SSD) за 50 секунд.
+SDC8E1B4458,d0031975,addshoppers.com,31975,4,body (4-7),negative,,0.050149,19.9405,extension,Minty - Your AI-Powered Shopping Companion
+S30619BA65E,d0070369,httpbl.org,70369,8,tail (8-10),negative,,0.05045,19.8214,extension,The Web's Largest Community Tracking Online Fraud & Abuse | Project Honey Pot
+SBED18697FB,d0055430,nn.nl,55430,6,body (4-7),generic_only,,0.356481,2.8052,original,Nationale-Nederlanden : NN
+SD5BE335A5E,d0088101,borlange.se,88101,9,tail (8-10),generic_only,,0.358491,2.7895,original,Borlänge
+S3BFDF32AE0,d0010623,tv-tokyo.co.jp,10623,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,original,テレ東・ＢＳテレ東 7ch(公式)
+S8FF657D1D8,d0008341,googlemail.com,8341,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Gmail
+SB2E0F0E759,d0053210,camcontacts.com,53210,6,body (4-7),generic_only,,0.356481,2.8052,original,Sexy Web Cam Girls in Adult Chat Rooms - CamContacts
+S18A81C94B9,d0073270,bsale.cl,73270,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Sistema de punto de venta para pymes | Bsale Chile
+S0B640AD3E1,d0062936,chemspider.com,62936,7,body (4-7),negative,,0.050149,19.9405,extension,ChemSpider: Search and Share Chemistry - Homepage
+S4F99DA6369,d0063293,ericsson.se,63293,7,body (4-7),generic_only,,0.356481,2.8052,extension,Find out more about our presence in Sweden - Ericsson
+SCF2831C1D4,d0031647,ixirhost.com,31647,4,body (4-7),vendor,Tawk.to,0.358209,2.7917,original,"ixirhost | Hosting, Domain, Cloud, Dedicated Server"
+S1F2D45A8CF,d0078593,transfer.it,78593,8,tail (8-10),negative,,0.05045,19.8214,extension,Transfer.it
+S00FE002504,d0032671,embed.ly,32671,4,body (4-7),generic_only,,0.356481,2.8052,extension,Make content more engaging and easier to share | Embedly
+S680D5761CD,d0026663,1c-edo.ru,26663,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,1С-ЭДО
+SDBF1EBE363,d0081679,goodbuygear.com,81679,9,tail (8-10),vendor,Intercom,0.360656,2.7727,extension,Quality-Checked Open Box and Used Baby & Kid Gear | GoodBuy Gear
+S839DBB8778,d0008537,yummyani.me,8537,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,YummyAnime | Ями Аниме — Смотреть аниме онлайн бесплатно в хорошем качестве
+S46EEDA9CA2,d0032144,onzoom.com,32144,4,body (4-7),generic_only,,0.356481,2.8052,extension,A marketplace for immersive experiences | OnZoom
+SFD402D1476,d0082557,thc.ro,82557,9,tail (8-10),vendor,Tawk.to,0.360656,2.7727,extension,Hosting ✔️Web Hosting ✔️Gazduire Web NVMe in Romania - THC.ro
+S539FC82D18,d0058417,detroitlions.com,58417,6,body (4-7),generic_only,,0.356481,2.8052,extension,Detroit Lions Home | Detroit Lions – DetroitLions.com
+S40D2DEA682,d0009037,chronopost.fr,9037,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Accueil - Chronopost | Chronopost
+SB0D23E3CBB,d0055447,caminteresse.fr,55447,6,body (4-7),generic_only,,0.356481,2.8052,extension,Ça m'intéresse : Curiosités du monde & infos insolites
+SE703573408,d0036654,zitomedia.net,36654,4,body (4-7),vendor,Tawk.to,0.358209,2.7917,original,"Zito Media | Internet, WiFi, TV, Voice & Business Connectivity"
+S07D7F18C2F,d0090363,freshstatus.io,90363,10,tail (8-10),vendor,Freshworks/Freshchat,0.360656,2.7727,extension,404 Page
+S83FBBE1A3C,d0047648,mycarly.com,47648,5,body (4-7),generic_only,,0.356481,2.8052,extension,Diagnose and code your car | Carly OBD
+S87458B64E9,d0038793,thelocal.fr,38793,4,body (4-7),negative,,0.050149,19.9405,original,The Local France - News and practical guides in English
+S4E531AF3DA,d0061220,maxisport.com,61220,7,body (4-7),negative,,0.050149,19.9405,original,MAXI SPORT | Articoli sportivi e abbigliamento sportivo
+S6313F8D4F9,d0087504,cpomagazine.com,87504,9,tail (8-10),generic_only,,0.358491,2.7895,extension,"Data Protection, Privacy and Cyber Security Leaders - CPO Magazine"
+S538DF5AAB5,d0033650,straighttalk.com,33650,4,body (4-7),generic_only,,0.356481,2.8052,extension,"Unlimited Prepaid Plans, Phones & 5G Home Internet- Straight Talk"
+S39657282B3,d0010994,2k.com,10994,2,head (deciles 1-3),negative,,0.050761,19.7,original,2K Games – Official Website for 2K
+S8851F65643,d0042418,blr.com,42418,5,body (4-7),vendor,HubSpot,0.358209,2.7917,original,BLR – Content-powered tech that safeguards and sustains HR and EHS teams
+SC85B6648F9,d0053253,nlr.ru,53253,6,body (4-7),negative,,0.050149,19.9405,extension,"Российская национальная библиотека, Санкт-Петербург"
+SB35D8DD495,d0077819,myhealthatvanderbilt.com,77819,8,tail (8-10),generic_only,,0.358491,2.7895,original,My Health - Login Page
+SEB9BA4BAE5,d0083098,azdailysun.com,83098,9,tail (8-10),generic_only,,0.358491,2.7895,extension,"Arizona Daily Sun | Flagstaff, Arizona News | azda | Serving Flagstaff and Northern Arizona"
+S48E3EDAD46,d0024110,your-objectstorage.com,24110,3,head (deciles 1-3),generic_only,,0.354839,2.8182,original,S3 storage solution: Object Storage by Hetzner
+SCE84A854F9,d0078167,dovendi.eu,78167,8,tail (8-10),negative,,0.05045,19.8214,original,Dovendi - Alles over domeinnamen in één omgeving
+S09B66555B7,d0093773,thedrpartner.com,93773,10,tail (8-10),negative,,0.05045,19.8214,extension,DP | Login
+SD4B5713C15,d0087319,cuadra.com.mx,87319,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Cuadra México
+S782CDC5E62,d0043376,becu.org,43376,5,body (4-7),vendor,LivePerson,0.358209,2.7917,extension,BECU | A Not-for-Profit Credit Union
+SBA2E539F8C,d0046197,pleo.io,46197,5,body (4-7),vendor,HubSpot,0.358209,2.7917,original,Smarter spending for your business - Pleo
+S0FF8F3B1DD,d0018765,nay.sk,18765,2,head (deciles 1-3),negative,,0.050761,19.7,extension,
+SEDBE0178AB,d0075886,yoogiscloset.com,75886,8,tail (8-10),generic_only,,0.358491,2.7895,extension,"Buy, Sell & Consign Used Designer Luxury Items | Yoogi's Closet"
+SB9F382F0D3,d0080430,oltre.com,80430,9,tail (8-10),generic_only,,0.358491,2.7895,extension,"Oltre | Abbigliamento donna elegante, versatile e senza tempo"
+S8BAA0C240B,d0005317,apache-ssl.org,5317,1,head (deciles 1-3),generic_only,,0.354839,2.8182,original,Best Data Recovery Software
+S8DE019019E,d0027599,uteq.edu.ec,27599,3,head (deciles 1-3),negative,,0.050761,19.7,original,UTEQ - Universidad Técnica Estatal de Quevedo
+SACB81ED3BB,d0069783,fox10tv.com,69783,7,body (4-7),negative,,0.050149,19.9405,original,"FOX10 WALA News and Weather for Mobile Alabama, Pensacola Florida, Gulf Coast"
+S47E6BFF833,d0023564,24028-net.jp,23564,3,head (deciles 1-3),negative,,0.050761,19.7,extension,ベビー服や子供用品・マタニティ通販 | 西松屋オンラインストア
+S7846190C72,d0018572,comfortweather.com,18572,2,head (deciles 1-3),negative,,0.050761,19.7,extension,Weather
+SF8581EF3C0,d0086413,aphc.gov.in,86413,9,tail (8-10),generic_only,,0.358491,2.7895,extension,High Court of Andhra Pradesh
+SDCDDB9EB2F,d0095106,jdsports.co.nz,95106,10,tail (8-10),generic_only,,0.358491,2.7895,extension,JD Sports New Zealand - Shop The King of Trainers Online
+SA5DD264087,d0074799,myuofmhealth.org,74799,8,tail (8-10),negative,,0.05045,19.8214,original,MyUofMHealth - Login Page
+S5A3DD42702,d0083015,aconex.com,83015,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Aconex Construction Project Management Software | Oracle
+SD94D97149F,d0037389,elasticemail.com,37389,4,body (4-7),generic_only,,0.356481,2.8052,extension,"Email Communication, Marketing & API | Elastic Email"
+S7C0A9CFC1F,d0081376,hostpc.com,81376,9,tail (8-10),generic_only,,0.358491,2.7895,extension,Hivelocity | Bare Metal Dedicated Servers with Human Support
+SE4EE736DE9,d0043485,greenme.it,43485,5,body (4-7),negative,,0.050149,19.9405,extension,greenMe - Sarò buon* con la Terra
+S518692EC46,d0026485,scanx.trade,26485,3,head (deciles 1-3),negative,,0.050761,19.7,extension,ScanX - Stock Screener & Market Research Platform Built for India
+S2D5DD1F7A3,d0071001,livevox.com,71001,8,tail (8-10),generic_only,,0.358491,2.7895,extension,Outbound Proactive Customer Engagement​ | NiCE
+SF3E174250F,d0025999,gravitel.ru,25999,3,head (deciles 1-3),negative,,0.050761,19.7,extension,Гравител — IP-телефония и голосовые роботы для бизнеса
+S29EB90E8E2,d0029875,munichre.com,29875,3,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,Home | Munich Re
+S8F3131A7E9,d0004217,joinmassive.com,4217,1,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,original,Massive — Real-Time Web Access for AI
+S048FE61B95,d0015987,actionnetwork.com,15987,2,head (deciles 1-3),vendor,HubSpot,0.361446,2.7667,extension,"Action Network: Sports Betting Odds, News & Analysis"
+SC03B7A1FE5,d0061282,houseplans.net,61282,7,body (4-7),vendor,LiveChat,0.358209,2.7917,original,House Plans: The Best Floor Plans & Home Designs | ABHP
+S9194029A3F,d0003194,nextcloud.com,3194,1,head (deciles 1-3),negative,,0.050761,19.7,extension,Nextcloud - Open source content collaboration platform
+S8802F59CE7,d0069832,panduit.com,69832,7,body (4-7),generic_only,,0.356481,2.8052,extension,Network Infrastructure and Industrial Electrical Wiring - Panduit
+S0C8D68C2DC,d0025207,anz.com,25207,3,head (deciles 1-3),vendor,LivePerson,0.361446,2.7667,extension,"ANZ Personal – Bank accounts, home loans, credit cards & more | ANZ"
+S908CECB8B7,d0008369,asp.net,8369,1,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,"ASP.NET Core, an open-source web development framework | .NET"
+S0DAB4D3364,d0010404,trueconf.ru,10404,2,head (deciles 1-3),generic_only,,0.354839,2.8182,extension,ВКС и чат: настоящие видеоконференции и корпоративный мессенджер
+S2A45300AFB,d0002718,siteground.us,2718,1,head (deciles 1-3),generic_only,,0.354839,2.8182,original,Web Hosting Perfected - SiteGround
+SAFD6D6F736,d0044497,digimobil.es,44497,5,body (4-7),generic_only,,0.356481,2.8052,extension,"DIGI | Compañía de telefonía móvil, internet y TV | WEB OFICIAL®"
+SFAC570E8E2,d0048252,petbarn.com.au,48252,5,body (4-7),generic_only,,0.356481,2.8052,extension,Pet Shop & Pet Warehouse | Buy Pet Supplies Online | Petbarn
+SBB94AFF2EF,d0007216,illinois.gov,7216,1,head (deciles 1-3),negative,,0.050761,19.7,original,Illinois
+S359815C4C1,d0046287,jeevansathi.com,46287,5,body (4-7),vendor,Freshworks/Freshchat,0.358209,2.7917,extension,Jeevansathi Matrimony

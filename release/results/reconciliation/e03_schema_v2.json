@@ -1,0 +1,99 @@
+{
+  "schema_version": "webllmassist-evidence-schema/2.0",
+  "run_id": "wwwreviews-2026-12-17",
+  "principle": "Three orthogonal axes. A value on one axis never implies a value on another. In particular deployment_evidence is 'unknown' for all 10,500 rows: this study has no site-level evidence of actual generative-AI deployment, and a vendor's disclosure level is a fact about the vendor, not about the site.",
+  "fields": {
+    "detection_evidence": {
+      "not_observed": "The landing page was never successfully fetched, so the detector never ran. NOT a negative. Applies to robots-skipped, errored and never-attempted domains.",
+      "none": "Page fetched; neither a vendor hostname fingerprint nor a generic DOM selector matched. This is a PREDICTED negative from an unvalidated detector, not an observed absence of a chat widget.",
+      "generic_dom_only": "Page fetched; at least one GENERIC_SELECTORS CSS selector matched and no vendor hostname fingerprint did. The weakest positive evidence we collect; it can fire on a human-staffed live-chat widget, a help launcher, or a hidden/inactive element.",
+      "vendor_fingerprint": "Page fetched; a hostname in the original 20-vendor dictionary appeared in a script[src] or iframe[src] attribute. Evidence that a vendor's resource is referenced, not that a chat UI is live.",
+      "extended_vendor_fingerprint": "A hostname in the 12-vendor post-hoc extended dictionary matched during the offline rescan. Recorded separately because it was never part of the pipeline that produced the headline estimate."
+    },
+    "vendor_disclosure": {
+      "not_applicable": "No vendor was attributed to this page, so there is no vendor to ask.",
+      "model_family_named": "legacy A -- the vendor's own public materials name a specific model family (GPT / Claude / Gemini / Llama).",
+      "generative_claim": "legacy C -- the vendor says 'generative AI' / 'AI agent' without naming a model family.",
+      "non_committal": "legacy D -- AI-adjacent but non-committal vendor language. No vendor in the registry currently sits here.",
+      "no_ai_claim": "legacy F -- the vendor explicitly presents a rule-based product or makes no generative-AI claim (Chatra).",
+      "no_evidence_found": "legacy G -- no clear public vendor evidence was found. No vendor in the registry currently sits here."
+    },
+    "deployment_evidence": {
+      "unknown": "This study collected NO site-level evidence that the detected widget is running a generative-AI tier, is enabled for visitors, or is even a chat UI. Every row carries this value. It is never upgraded by the attributed vendor's disclosure level, and never downgraded to 'absent' by a non-detection."
+    }
+  },
+  "migration": {
+    "row_level": {
+      "D": {
+        "detection_evidence": "vendor_fingerprint",
+        "legacy_meaning": "technical vendor fingerprint, no first-party verification"
+      },
+      "E": {
+        "detection_evidence": "generic_dom_only",
+        "legacy_meaning": "structural/behavioural DOM signal only (UNDEFINED in the vendor hierarchy -- the source of the 'Level E' confusion)"
+      },
+      "F": {
+        "detection_evidence": "none",
+        "legacy_meaning": "no signal found; the submitted text calls this 'traditional/no-widget', which overstates it"
+      },
+      "None": {
+        "detection_evidence": "not_observed",
+        "legacy_meaning": "field absent because the page was never fetched"
+      }
+    },
+    "vendor_level": {
+      "A": "model_family_named",
+      "C": "generative_claim",
+      "D": "non_committal",
+      "F": "no_ai_claim",
+      "G": "no_evidence_found"
+    }
+  },
+  "label_collisions_in_submitted_artifacts": [
+    {
+      "letter": "D",
+      "row_namespace": "row: vendor fingerprint matched",
+      "vendor_namespace": "vendor: AI-adjacent but non-committal",
+      "problem": "same letter, unrelated constructs"
+    },
+    {
+      "letter": "F",
+      "row_namespace": "row: no detector signal",
+      "vendor_namespace": "vendor: explicitly no generative-AI claim",
+      "problem": "same letter, opposite polarity (one is 'we saw nothing', the other is 'they say there is nothing')"
+    },
+    {
+      "letter": "E",
+      "row_namespace": "row: generic DOM selector only",
+      "vendor_namespace": "vendor: no such level exists",
+      "problem": "cited in Section 8 as a vendor level; it has no definition there"
+    },
+    {
+      "letter": "A/C/G",
+      "row_namespace": "row: never used",
+      "vendor_namespace": "vendor: disclosure levels",
+      "problem": "the summary JSON reports A and C as if they were row-level categories alongside E_generic_only and F_no_signal, mixing the two namespaces in one distribution"
+    }
+  ],
+  "level_E_resolution": "Row-level 'E' = generic_dom_only. It was never a vendor-hierarchy level. Section 8's reference to 'Level E' must either be removed or rewritten as 'generic DOM-selector evidence'; we take the latter.",
+  "counts": {
+    "detection_evidence": {
+      "generic_dom_only": 561,
+      "not_observed": 5694,
+      "none": 3967,
+      "vendor_fingerprint": 278
+    },
+    "vendor_disclosure": {
+      "not_applicable": 10222,
+      "model_family_named": 224,
+      "generative_claim": 54
+    },
+    "legacy_row_labels": {
+      "E": 561,
+      "None": 5499,
+      "F": 3967,
+      "D": 278
+    }
+  },
+  "distinction_no_evidence_vs_non_generative": "'none' (detector saw nothing) and 'no_ai_claim' (vendor says its product is not generative) are different findings and are now on different axes. The submitted summary JSON reported both under the letter F."
+}

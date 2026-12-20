@@ -1,0 +1,131 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "RECOVERY CRAWL COMPLETE",
+  "snapshot": "2026-12-19",
+  "cohort_rule": "This is a SEPARATE, LATER cohort. It is never merged into the October snapshot and the two are always reported with their dates.",
+  "queue": {
+    "total": 300,
+    "attempted": 300,
+    "never_attempted": 0,
+    "by_cohort": {
+      "browser_crash": 105,
+      "never_attempted": 195
+    }
+  },
+  "outcomes": {
+    "ok": 197,
+    "skipped_robots_unreachable": 80,
+    "skipped_robots_explicit_disallow": 9,
+    "skipped_robots_access_denied": 8,
+    "skipped_robots_5xx": 3,
+    "error: Error": 2,
+    "error: TimeoutError": 1
+  },
+  "observed": {
+    "n": 197,
+    "pct_of_queue": 65.7
+  },
+  "not_observed": {
+    "n": 103,
+    "rule": "These remain not_observed. They are NOT negatives in any table.",
+    "by_reason": {
+      "skipped_robots_unreachable": 80,
+      "skipped_robots_explicit_disallow": 9,
+      "skipped_robots_access_denied": 8,
+      "skipped_robots_5xx": 3,
+      "error: Error": 2,
+      "error: TimeoutError": 1
+    }
+  },
+  "detection": {
+    "positives": 44,
+    "rate_pct": 22.34,
+    "ci": [
+      16.75,
+      27.92
+    ],
+    "october_rate_pct": 17.46,
+    "october_ci": [
+      16.38,
+      18.58
+    ],
+    "vendor_mix": {
+      "HubSpot": 10,
+      "Intercom": 4,
+      "Freshworks/Freshchat": 1,
+      "LivePerson": 1,
+      "Crisp": 1
+    },
+    "branch_mix": {
+      "generic_only": 27,
+      "vendor": 17
+    },
+    "POOLED_COMPARISON_IS_INVALID": "The recovery cohort is the decile-10 truncation tail plus the decile-2 crash burst -- not a random slice of the frame. Its pooled rate and October's pooled rate are over different stratum mixes and must not be compared directly. Use per_decile_comparison.",
+    "per_decile_comparison": {
+      "2": {
+        "october": {
+          "k": 73,
+          "n": 435,
+          "pct": 16.78,
+          "ci": [
+            13.56,
+            20.23
+          ]
+        },
+        "recovery": {
+          "k": 18,
+          "n": 67,
+          "pct": 26.87,
+          "ci": [
+            16.42,
+            37.31
+          ]
+        }
+      },
+      "10": {
+        "october": {
+          "k": 60,
+          "n": 386,
+          "pct": 15.54,
+          "ci": [
+            12.18,
+            19.17
+          ]
+        },
+        "recovery": {
+          "k": 26,
+          "n": 130,
+          "pct": 20.0,
+          "ci": [
+            13.85,
+            26.92
+          ]
+        }
+      }
+    }
+  },
+  "robots_named_group_measurement": {
+    "why": "M06 found the October client reduced our User-Agent to the token `mozilla`, so a robots.txt group naming our bot was silently ignored. It could not be quantified because robots bodies were never stored. The recovery client matches on the product token and records whether a named group changed the decision, so these 300 domains give the first direct measurement.",
+    "robots_files_parsed": 179,
+    "where_a_named_group_changed_the_decision": 0,
+    "domains": [],
+    "reading": "No sampled domain addressed our crawler by name, so for THIS cohort the October defect would have changed nothing. That bounds the defect on 300 domains; it does not clear it for the 10,500, and the ethical disclosure stands regardless of how often it bit."
+  },
+  "coverage": {
+    "frame": 10500,
+    "october_fetched": 4806,
+    "october_coverage_pct": 45.77,
+    "combined_fetched": 5003,
+    "combined_coverage_pct": 47.65,
+    "attempt_coverage_pct": 100.0,
+    "by_decile": "results/m05c_coverage_by_decile.csv",
+    "note": "ATTEMPT coverage is now complete: every one of the 10,500 sampled domains has a recorded outcome. FETCH coverage rises only by what was actually observable."
+  },
+  "what_this_does_and_does_not_settle": [
+    "SETTLES: the 195 never-attempted and 105 crashed domains now have documented, domain-level outcomes. The paper can stop saying 195 domains have no recorded outcome.",
+    "SETTLES: decile 10's truncation is repaired to the extent those domains were observable at all; see the per-decile coverage table for the exact gain.",
+    "DOES NOT SETTLE: the detector is still unvalidated (M01/M02), so the recovery's detection rate is a detector-positive rate on a later snapshot, not a prevalence.",
+    "DOES NOT SETTLE: the robots-skipped and errored strata (H02's 5,394) remain unobserved, so the frame-level rate stays non-identified.",
+    "CAUTION: the recovery ran two months after the October crawl with a different browser build, so a difference between cohorts confounds time, site change and detector environment. We report the cohorts separately for exactly this reason."
+  ]
+}

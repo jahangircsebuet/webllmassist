@@ -1,0 +1,257 @@
+check_id,table,quantity,denominator,submitted,recomputed,status,note,run_id,snapshot
+E01.1,T1 prevalence,candidate domains (manifest rows),--,10500,10500,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.2,T1 prevalence,attempted (unique domain_id with a crawl row),"10,500",10305,10305,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.3,T1 prevalence,fetched successfully,"10,500",4806,4806,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.4,T1 prevalence,skipped (robots.txt disallow),"10,500",3412,3412,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.5,T1 prevalence,errored,"10,500",2087,2087,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.6,T1 prevalence,no recorded outcome,"10,500",195,195,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.7,T1 prevalence,IDENTITY 4806+3412+2087+195 == 10500,--,10500,10500,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.8,T1 prevalence,no-outcome rows all in decile 10,195,True,True,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.9,T1 prevalence,widget present (of fetched),"4,806",839,839,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.10,T1 prevalence,vendor-fingerprint positives,839,278,278,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.11,T1 prevalence,generic-only positives,839,561,561,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.12,T1 prevalence,IDENTITY 278+561 == 839,--,839,839,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.13,T1 prevalence,predicted negatives,"4,806",3967,3967,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.14,T1 prevalence,prevalence point estimate (%),"4,806",17.5,17.5,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.15,T1 prevalence,prevalence CI low (%),"4,806",16.5,16.5,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.16,T1 prevalence,prevalence CI high (%),"4,806",18.5,18.5,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.17,T1 prevalence,Level A rows (of fetched),"4,806",224,224,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.18,T1 prevalence,Level C rows (of fetched),"4,806",54,54,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.19,T1 prevalence,Level D/F/G rows (of fetched),"4,806",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.1,T2 decile,decile 1 N fetched,"4,806",529,529,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.1,T2 decile,decile 1 prevalence (%),529,18.1,18.1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.2,T2 decile,decile 2 N fetched,"4,806",435,435,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.2,T2 decile,decile 2 prevalence (%),435,16.8,16.8,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.3,T2 decile,decile 3 N fetched,"4,806",487,487,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.3,T2 decile,decile 3 prevalence (%),487,20.5,20.5,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.4,T2 decile,decile 4 N fetched,"4,806",494,494,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.4,T2 decile,decile 4 prevalence (%),494,18.4,18.4,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.5,T2 decile,decile 5 N fetched,"4,806",496,496,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.5,T2 decile,decile 5 prevalence (%),496,15.7,15.7,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.6,T2 decile,decile 6 N fetched,"4,806",524,524,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.6,T2 decile,decile 6 prevalence (%),524,17.4,17.4,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.7,T2 decile,decile 7 N fetched,"4,806",511,511,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.7,T2 decile,decile 7 prevalence (%),511,17.6,17.6,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.8,T2 decile,decile 8 N fetched,"4,806",501,501,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.8,T2 decile,decile 8 prevalence (%),501,17.6,17.6,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.9,T2 decile,decile 9 N fetched,"4,806",443,443,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.9,T2 decile,decile 9 prevalence (%),443,16.3,16.3,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.20.10,T2 decile,decile 10 N fetched,"4,806",386,386,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.21.10,T2 decile,decile 10 prevalence (%),386,15.5,15.5,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.1.fetched,T3 fetchxdecile,decile 1 fetched,"1,050",529,529,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.1.robots_skip,T3 fetchxdecile,decile 1 robots_skip,"1,050",299,299,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.1.errored,T3 fetchxdecile,decile 1 errored,"1,050",222,222,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.1.no_outcome,T3 fetchxdecile,decile 1 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.1,T3 fetchxdecile,decile 1 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.2.fetched,T3 fetchxdecile,decile 2 fetched,"1,050",435,435,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.2.robots_skip,T3 fetchxdecile,decile 2 robots_skip,"1,050",323,323,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.2.errored,T3 fetchxdecile,decile 2 errored,"1,050",292,292,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.2.no_outcome,T3 fetchxdecile,decile 2 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.2,T3 fetchxdecile,decile 2 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.3.fetched,T3 fetchxdecile,decile 3 fetched,"1,050",487,487,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.3.robots_skip,T3 fetchxdecile,decile 3 robots_skip,"1,050",334,334,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.3.errored,T3 fetchxdecile,decile 3 errored,"1,050",229,229,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.3.no_outcome,T3 fetchxdecile,decile 3 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.3,T3 fetchxdecile,decile 3 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.4.fetched,T3 fetchxdecile,decile 4 fetched,"1,050",494,494,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.4.robots_skip,T3 fetchxdecile,decile 4 robots_skip,"1,050",335,335,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.4.errored,T3 fetchxdecile,decile 4 errored,"1,050",221,221,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.4.no_outcome,T3 fetchxdecile,decile 4 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.4,T3 fetchxdecile,decile 4 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.5.fetched,T3 fetchxdecile,decile 5 fetched,"1,050",496,496,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.5.robots_skip,T3 fetchxdecile,decile 5 robots_skip,"1,050",346,346,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.5.errored,T3 fetchxdecile,decile 5 errored,"1,050",208,208,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.5.no_outcome,T3 fetchxdecile,decile 5 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.5,T3 fetchxdecile,decile 5 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.6.fetched,T3 fetchxdecile,decile 6 fetched,"1,050",524,524,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.6.robots_skip,T3 fetchxdecile,decile 6 robots_skip,"1,050",328,328,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.6.errored,T3 fetchxdecile,decile 6 errored,"1,050",198,198,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.6.no_outcome,T3 fetchxdecile,decile 6 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.6,T3 fetchxdecile,decile 6 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.7.fetched,T3 fetchxdecile,decile 7 fetched,"1,050",511,511,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.7.robots_skip,T3 fetchxdecile,decile 7 robots_skip,"1,050",340,340,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.7.errored,T3 fetchxdecile,decile 7 errored,"1,050",199,199,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.7.no_outcome,T3 fetchxdecile,decile 7 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.7,T3 fetchxdecile,decile 7 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.8.fetched,T3 fetchxdecile,decile 8 fetched,"1,050",501,501,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.8.robots_skip,T3 fetchxdecile,decile 8 robots_skip,"1,050",390,390,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.8.errored,T3 fetchxdecile,decile 8 errored,"1,050",159,159,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.8.no_outcome,T3 fetchxdecile,decile 8 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.8,T3 fetchxdecile,decile 8 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.9.fetched,T3 fetchxdecile,decile 9 fetched,"1,050",443,443,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.9.robots_skip,T3 fetchxdecile,decile 9 robots_skip,"1,050",423,423,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.9.errored,T3 fetchxdecile,decile 9 errored,"1,050",184,184,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.9.no_outcome,T3 fetchxdecile,decile 9 no_outcome,"1,050",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.9,T3 fetchxdecile,decile 9 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.10.fetched,T3 fetchxdecile,decile 10 fetched,"1,050",386,386,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.10.robots_skip,T3 fetchxdecile,decile 10 robots_skip,"1,050",294,294,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.10.errored,T3 fetchxdecile,decile 10 errored,"1,050",175,175,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.22.10.no_outcome,T3 fetchxdecile,decile 10 no_outcome,"1,050",195,195,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.23.10,T3 fetchxdecile,decile 10 row total,--,1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.1.n,T4 trancodecile,decile 1 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.1.min,T4 trancodecile,decile 1 min rank,"10,500",3,3,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.1.median,T4 trancodecile,decile 1 median rank,"10,500",5065,5065,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.1.max,T4 trancodecile,decile 1 max rank,"10,500",9992,9992,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.2.n,T4 trancodecile,decile 2 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.2.min,T4 trancodecile,decile 2 min rank,"10,500",10013,10013,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.2.median,T4 trancodecile,decile 2 median rank,"10,500",15080,15080,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.2.max,T4 trancodecile,decile 2 max rank,"10,500",19994,19994,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.3.n,T4 trancodecile,decile 3 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.3.min,T4 trancodecile,decile 3 min rank,"10,500",20002,20002,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.3.median,T4 trancodecile,decile 3 median rank,"10,500",25141,25141,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.3.max,T4 trancodecile,decile 3 max rank,"10,500",29998,29998,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.4.n,T4 trancodecile,decile 4 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.4.min,T4 trancodecile,decile 4 min rank,"10,500",30013,30013,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.4.median,T4 trancodecile,decile 4 median rank,"10,500",34890,34890,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.4.max,T4 trancodecile,decile 4 max rank,"10,500",39999,39999,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.5.n,T4 trancodecile,decile 5 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.5.min,T4 trancodecile,decile 5 min rank,"10,500",40038,40038,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.5.median,T4 trancodecile,decile 5 median rank,"10,500",45223,45223,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.5.max,T4 trancodecile,decile 5 max rank,"10,500",49994,49994,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.6.n,T4 trancodecile,decile 6 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.6.min,T4 trancodecile,decile 6 min rank,"10,500",50001,50001,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.6.median,T4 trancodecile,decile 6 median rank,"10,500",54687,54687,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.6.max,T4 trancodecile,decile 6 max rank,"10,500",59978,59978,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.7.n,T4 trancodecile,decile 7 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.7.min,T4 trancodecile,decile 7 min rank,"10,500",60003,60003,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.7.median,T4 trancodecile,decile 7 median rank,"10,500",65105,65105,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.7.max,T4 trancodecile,decile 7 max rank,"10,500",69986,69986,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.8.n,T4 trancodecile,decile 8 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.8.min,T4 trancodecile,decile 8 min rank,"10,500",70006,70006,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.8.median,T4 trancodecile,decile 8 median rank,"10,500",74877,74877,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.8.max,T4 trancodecile,decile 8 max rank,"10,500",79994,79994,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.9.n,T4 trancodecile,decile 9 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.9.min,T4 trancodecile,decile 9 min rank,"10,500",80049,80049,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.9.median,T4 trancodecile,decile 9 median rank,"10,500",84881,84881,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.9.max,T4 trancodecile,decile 9 max rank,"10,500",89997,89997,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.10.n,T4 trancodecile,decile 10 n rank,"10,500",1050,1050,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.10.min,T4 trancodecile,decile 10 min rank,"10,500",90001,90001,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.10.median,T4 trancodecile,decile 10 median rank,"10,500",95071,95071,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.24.10.max,T4 trancodecile,decile 10 max rank,"10,500",99981,99981,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.25.Generic navigation,T5 errortypes,Generic navigation error (DNS/TLS/refused) total,"2,087",1570,1570,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.25.Page-load timeout ,T5 errortypes,Page-load timeout (15s) total,"2,087",396,396,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.25.Browser target cra,T5 errortypes,Browser target crashed total,"2,087",105,105,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+"E01.25.Permanent hang, au",T5 errortypes,"Permanent hang, auto-skipped total","2,087",8,8,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.25.Hard per-domain wa,T5 errortypes,Hard per-domain watchdog (25s) total,"2,087",6,6,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.25.Other uncaught exc,T5 errortypes,Other uncaught exception total,"2,087",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+"E01.25.Permanent hang, ma",T5 errortypes,"Permanent hang, manually skipped total","2,087",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.26,T5 errortypes,browser crashes all in decile 2,105,True,True,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.1.vendor,T6 detmethod,decile 1 vendor positives,529,15,15,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.1.generic,T6 detmethod,decile 1 generic-only positives,529,81,81,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.2.vendor,T6 detmethod,decile 2 vendor positives,435,32,32,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.2.generic,T6 detmethod,decile 2 generic-only positives,435,41,41,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.3.vendor,T6 detmethod,decile 3 vendor positives,487,36,36,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.3.generic,T6 detmethod,decile 3 generic-only positives,487,64,64,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.4.vendor,T6 detmethod,decile 4 vendor positives,494,31,31,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.4.generic,T6 detmethod,decile 4 generic-only positives,494,60,60,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.5.vendor,T6 detmethod,decile 5 vendor positives,496,28,28,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.5.generic,T6 detmethod,decile 5 generic-only positives,496,50,50,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.6.vendor,T6 detmethod,decile 6 vendor positives,524,38,38,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.6.generic,T6 detmethod,decile 6 generic-only positives,524,53,53,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.7.vendor,T6 detmethod,decile 7 vendor positives,511,37,37,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.7.generic,T6 detmethod,decile 7 generic-only positives,511,53,53,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.8.vendor,T6 detmethod,decile 8 vendor positives,501,21,21,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.8.generic,T6 detmethod,decile 8 generic-only positives,501,67,67,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.9.vendor,T6 detmethod,decile 9 vendor positives,443,20,20,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.9.generic,T6 detmethod,decile 9 generic-only positives,443,52,52,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.10.vendor,T6 detmethod,decile 10 vendor positives,386,20,20,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.27.10.generic,T6 detmethod,decile 10 generic-only positives,386,40,40,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.28,T6 detmethod,vendor share of all positives (%),839,33.1,33.1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.29,T7 robotsaudit,replay sample size,"3,412",300,300,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.30,T7 robotsaudit,waf_401_403,300,263,263,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.31,T7 robotsaudit,genuine_disallow,300,21,21,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.32,T7 robotsaudit,other_now_allowed,300,10,10,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.33,T7 robotsaudit,other_4xx_5xx,300,6,6,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.34,T7 robotsaudit,401 responses observed,300,0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.35,T8 recrawl,recrawl rows,300,300,300,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.36,T8 recrawl,waf_401_403 at re-fetch stage,300,262,262,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.37,T8 recrawl,other_now_allowed at re-fetch stage,300,11,11,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.38,T8 recrawl,judged fetchable (waf + now_allowed),300,273,273,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.39,T8 recrawl,successfully re-fetched,273,266,266,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.40,T8 recrawl,widget positives among re-fetched,266,38,38,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.HubSpot,T9/T11 vendors,HubSpot sites,"4,806",143,143,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Intercom,T9/T11 vendors,Intercom sites,"4,806",28,28,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Zendesk,T9/T11 vendors,Zendesk sites,"4,806",22,22,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Freshworks/Fre,T9/T11 vendors,Freshworks/Freshchat sites,"4,806",16,16,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.LiveChat,T9/T11 vendors,LiveChat sites,"4,806",15,15,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Tawk.to,T9/T11 vendors,Tawk.to sites,"4,806",14,14,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Gorgias,T9/T11 vendors,Gorgias sites,"4,806",14,14,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.LivePerson,T9/T11 vendors,LivePerson sites,"4,806",12,12,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Crisp,T9/T11 vendors,Crisp sites,"4,806",4,4,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Genesys,T9/T11 vendors,Genesys sites,"4,806",3,3,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Drift,T9/T11 vendors,Drift sites,"4,806",3,3,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Ada,T9/T11 vendors,Ada sites,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.41.Salesforce (Ag,T9/T11 vendors,Salesforce (Agentforce/LiveAgent) sites,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.42,T9/T11 vendors,distinct vendors detected,20 in dictionary,13,13,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.43,T9/T11 vendors,undetected dictionary vendors,20,7,7,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.44,T11 vendorfull,all fingerprinted share of fetched (%),"4,806",5.78,5.78,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.www.googletagmanager,T10 tophosts,www.googletagmanager.com pages,839,592,592,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.connect.facebook.net,T10 tophosts,connect.facebook.net pages,839,328,328,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.googleads.g.doublecl,T10 tophosts,googleads.g.doubleclick.net pages,839,280,280,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.scripts.clarity.ms,T10 tophosts,scripts.clarity.ms pages,839,162,162,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.www.clarity.ms,T10 tophosts,www.clarity.ms pages,839,154,154,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.snap.licdn.com,T10 tophosts,snap.licdn.com pages,839,151,151,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.www.google.com,T10 tophosts,www.google.com pages,839,147,147,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.cdn.jsdelivr.net,T10 tophosts,cdn.jsdelivr.net pages,839,142,142,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.bat.bing.com,T10 tophosts,bat.bing.com pages,839,135,135,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.js.hs-banner.com,T10 tophosts,js.hs-banner.com pages,839,104,104,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.js.hs-analytics.net,T10 tophosts,js.hs-analytics.net pages,839,102,102,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.cdn.cookielaw.org,T10 tophosts,cdn.cookielaw.org pages,839,99,99,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.www.gstatic.com,T10 tophosts,www.gstatic.com pages,839,99,99,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.cdnjs.cloudflare.com,T10 tophosts,cdnjs.cloudflare.com pages,839,83,83,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.45.js.hubspot.com,T10 tophosts,js.hubspot.com pages,839,83,83,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.46,T10 tophosts,bzrcdn.openai.com on widget-positive pages,839,59,59,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.47,T10 tophosts,bzrcdn.openai.com on all fetched pages,"4,806",121,121,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.48,T12 evidencedist,registry size,--,32,32,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.49,T12 evidencedist,Level A vendors in registry,32,17,17,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.50,T12 evidencedist,Level C vendors in registry,32,14,14,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.51,T12 evidencedist,Level F vendors in registry,32,1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.52,T12 evidencedist,Level A vendors detected,17,9,9,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.53,T12 evidencedist,Level C vendors detected,14,4,4,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.54,T12 evidencedist,Level A sites,278,224,224,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.55,T12 evidencedist,Level C sites,278,54,54,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.56,T12 evidencedist,original-20 Level A count,20,11,11,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.57,T12 evidencedist,original-20 Level C count,20,9,9,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Zoho SalesIQ.hits,T13 rescan,Zoho SalesIQ hostname hits,"4,806",21,21,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Zoho SalesIQ.hosts,T13 rescan,Zoho SalesIQ distinct hosts,--,10,10,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Zoho SalesIQ.doms,T13 rescan,Zoho SalesIQ distinct domains,"4,806",10,10,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Zoho SalesIQ.rec,T13 rescan,Zoho SalesIQ reclassified negatives,"3,967",4,4,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Brevo.hits,T13 rescan,Brevo hostname hits,"4,806",6,6,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Brevo.hosts,T13 rescan,Brevo distinct hosts,--,2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Brevo.doms,T13 rescan,Brevo distinct domains,"4,806",6,6,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Brevo.rec,T13 rescan,Brevo reclassified negatives,"3,967",5,5,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Re:amaze.hits,T13 rescan,Re:amaze hostname hits,"4,806",3,3,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Re:amaze.hosts,T13 rescan,Re:amaze distinct hosts,--,1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Re:amaze.doms,T13 rescan,Re:amaze distinct domains,"4,806",3,3,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Re:amaze.rec,T13 rescan,Re:amaze reclassified negatives,"3,967",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatbase.hits,T13 rescan,Chatbase hostname hits,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatbase.hosts,T13 rescan,Chatbase distinct hosts,--,1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatbase.doms,T13 rescan,Chatbase distinct domains,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatbase.rec,T13 rescan,Chatbase reclassified negatives,"3,967",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatwoot.hits,T13 rescan,Chatwoot hostname hits,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatwoot.hosts,T13 rescan,Chatwoot distinct hosts,--,1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatwoot.doms,T13 rescan,Chatwoot distinct domains,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatwoot.rec,T13 rescan,Chatwoot reclassified negatives,"3,967",0,0,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Botpress.hits,T13 rescan,Botpress hostname hits,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Botpress.hosts,T13 rescan,Botpress distinct hosts,--,2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Botpress.doms,T13 rescan,Botpress distinct domains,"4,806",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Botpress.rec,T13 rescan,Botpress reclassified negatives,"3,967",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatra.hits,T13 rescan,Chatra hostname hits,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatra.hosts,T13 rescan,Chatra distinct hosts,--,1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatra.doms,T13 rescan,Chatra distinct domains,"4,806",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.Chatra.rec,T13 rescan,Chatra reclassified negatives,"3,967",2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.HelpCrunch.hits,T13 rescan,HelpCrunch hostname hits,"4,806",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.HelpCrunch.hosts,T13 rescan,HelpCrunch distinct hosts,--,1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.HelpCrunch.doms,T13 rescan,HelpCrunch distinct domains,"4,806",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.58.HelpCrunch.rec,T13 rescan,HelpCrunch reclassified negatives,"3,967",1,1,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.59,T13 rescan,total hostname hits,"4,806",39,39,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.60,T13 rescan,distinct matching hostnames,--,19,19,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.61,T13 rescan,distinct domains with an extended hit,"4,806",27,27,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.62,T13 rescan,unique reclassified negatives,"3,967",15,15,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.63,T13 rescan,extended vendors with >=1 hit,12,8,8,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.64,T14 dupagree,duplicated domains,"10,305",928,928,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.65,T14 dupagree,identical fetch_status on all rows,928,903,903,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.66,T14 dupagree,identical status AND widget_present,928,901,901,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.67,T14 dupagree,ok/ok rows disagreeing on widget_present,928,2,2,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.68,dedup policy,first_ok_wins positives (paper's policy),"4,806",839,839,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19
+E01.69,dedup policy,last_ok_wins positives,"4,806",837,837,MATCH,,wwwreviews-2026-12-17,2026-10-14/2026-10-15 + 2026-10-18/2026-10-19

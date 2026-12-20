@@ -1,0 +1,90 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "checks": [
+    {
+      "check": "manifest has 10,500 unique domain_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "manifest has 10,500 unique canonical domains",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "every crawl row's domain_id is in the manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "every fetched row carries the detector fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "no non-fetched row carries widget_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_level is only ever D, E or F on a row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "every provider_candidate is in the 32-vendor registry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "host lists never exceed the 25-entry storage cap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "popularity_decile is 1..10 everywhere",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "tranco_rank is within the top-100k frame",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "each decile holds exactly 1,050 manifest rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "schema v2 covers all 10,500 sampled domains",
+      "pass": true,
+      "detail": "n=10500"
+    },
+    {
+      "check": "schema v2 deployment_evidence is unknown everywhere",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "schema v2 never carries a disclosure without an attribution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "E01 reconciliation has no MISMATCH",
+      "pass": true,
+      "detail": "256 checks"
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "failures": [],
+  "raw_file_hashes": {
+    "widgets.jsonl": "d8a37feed6709afe",
+    "widgets_extended.jsonl": "47a887a89561230b",
+    "domain_manifest.jsonl": "c88f3fe10f2bdaf1",
+    "domain_manifest_extended.jsonl": "03f8a9b19865502a",
+    "vendor_evidence.json": "9c71e9b9a5caf9b7"
+  }
+}

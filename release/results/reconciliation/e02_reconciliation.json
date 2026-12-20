@@ -1,0 +1,130 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "sample": {
+    "n": 300,
+    "frame": "domains recorded skipped_robots_disallow",
+    "seed": 42,
+    "sampler": "random.sample after dedup"
+  },
+  "stage_1_preliminary_requests_UA": {
+    "tool": "requests.get with the crawler's research User-Agent header",
+    "date": "2026-10-24 (output/robots_audit_sample.jsonl)",
+    "categories": {
+      "other_now_allowed": 209,
+      "waf_401_403": 50,
+      "genuine_disallow": 23,
+      "other_unreachable": 3,
+      "other": 15
+    },
+    "status_codes": {
+      "200": 232,
+      "403": 50,
+      "null": 3,
+      "404": 7,
+      "503": 2,
+      "520": 2,
+      "202": 1,
+      "418": 1,
+      "513": 1,
+      "500": 1
+    },
+    "role": "INTERNAL PRELIMINARY CHECK -- not a replay of the crawl's own request; it sends a different User-Agent through a different HTTP library than robots_allowed() ever did, so its 50/209 split measures how WAFs treat the research UA, not how the crawl was actually excluded."
+  },
+  "stage_2_true_code_path_replay": {
+    "tool": "bare urllib.request.urlopen (Python-urllib/3.x), i.e. the request urllib.robotparser.read() actually issues",
+    "date": "2026-10-24 15:51 (output/robots_audit_urllib_replay.jsonl)",
+    "categories": {
+      "waf_401_403": 263,
+      "genuine_disallow": 21,
+      "other_now_allowed": 10,
+      "other_4xx_5xx": 6
+    },
+    "status_codes": {
+      "403": 263,
+      "200": 31,
+      "503": 3,
+      "513": 1,
+      "500": 1,
+      "502": 1
+    },
+    "n_401": 0,
+    "n_403": 263
+  },
+  "stage_3_recheck_before_refetch": {
+    "date": "2026-10-24 17:49-18:21 (output/recrawl_skipped_corrected.jsonl)",
+    "categories": {
+      "waf_401_403": 262,
+      "genuine_disallow": 21,
+      "other_now_allowed": 11,
+      "other_4xx_5xx": 6
+    },
+    "judged_fetchable": 273,
+    "refetched_ok": 266,
+    "refetch_failures": {
+      "error: TimeoutError": 3,
+      "error: Error": 4
+    },
+    "widget_positives": 38
+  },
+  "transition_263_10_to_262_11": {
+    "resolved": true,
+    "explanation": "Not a contradiction between two tables. 07_recrawl_skipped_corrected.py re-runs the replay classifier immediately before each re-fetch, so each domain is classified twice, ~2.5 hours apart. Exactly one domain moved.",
+    "domains_changed": [
+      {
+        "domain": "pickaweb.co.uk",
+        "replay_category": "waf_401_403",
+        "recheck_category": "other_now_allowed",
+        "replay_status": 403,
+        "refetch_outcome": "error: Error"
+      }
+    ],
+    "unchanged": 299,
+    "note": "The one moved domain (pickaweb.co.uk) returned 403 to the replay and 200 with a non-blocking file 2.5h later; its landing-page fetch then failed anyway, so it contributes to neither the 266 successful re-fetches nor the 38 detections. 273 judged fetchable, 266 re-fetched and 38 positives are identical under either stage's categorisation."
+  },
+  "sampling_frame_discrepancy": {
+    "paper_analysis_dedup": "first_ok_wins",
+    "audit_script_dedup": "first_row_wins (load_skipped() in 05/06/07)",
+    "frame_size_paper": 3412,
+    "frame_size_audit": 3413,
+    "domains_only_in_audit_frame": [
+      "d0026261"
+    ],
+    "sampled_domains_affected": [],
+    "impact": "The audit scripts build their sampling frame with a different dedup rule than the headline analysis. The two frames differ by 1 domain(s); 0 of the 300 sampled domains come from the difference, so the audit's conclusions are unaffected, but the two scripts should be made to share one dedup function."
+  },
+  "measurement_semantics": {
+    "what_skipped_robots_disallow_actually_means": "can_fetch() returned False after RobotFileParser.read(). That happens via THREE different mechanisms, only one of which is a publisher opt-out:",
+    "mechanisms": {
+      "explicit_disallow": "200 OK and a Disallow rule matching '/' -- a genuine opt-out.",
+      "401_403_conflation": "read() sets disallow_all=True for 401/403 regardless of file content. 263/300 of the sample. A 403 is an access-control response, NOT permission information either way.",
+      "5xx_fail_closed": "for 5xx, read() sets NEITHER flag and never sets last_checked, so can_fetch() hits its 'not self.last_checked -> return False' guard. 6/300 of the sample. The submitted paper attributes this to disallow_all; the mechanism is the last_checked guard, and this script verifies that empirically against a local server."
+    },
+    "other_4xx_are_allowed": "404/410/418/429 set allow_all=True -> the page IS fetched. A 429 rate-limit response therefore does NOT stop this crawler, which is a policy gap we disclose rather than a conflation.",
+    "network_errors_default_allow": "DNS/TLS/timeout failures escape read(), robots_allowed() tries http, then returns True -- fail-OPEN, the opposite of the 5xx path's fail-closed behaviour.",
+    "verified_against": "CPython 3.14.6 urllib.robotparser, local mock server",
+    "status_decision_map": {
+      "200": "FETCH",
+      "401": "SKIP as skipped_robots_disallow",
+      "403": "SKIP as skipped_robots_disallow",
+      "404": "FETCH",
+      "418": "FETCH",
+      "429": "FETCH",
+      "500": "SKIP as skipped_robots_disallow",
+      "502": "SKIP as skipped_robots_disallow",
+      "503": "SKIP as skipped_robots_disallow",
+      "513": "SKIP as skipped_robots_disallow",
+      "302": "FETCH"
+    }
+  },
+  "rfc9309_conformance": {
+    "source": "RFC 9309 Sec. 2.3.1 (Robots Exclusion Protocol, Sep 2022)",
+    "rfc_4xx": "Sec. 2.3.1.3 Unavailable Status: for HTTP 400-499, 'the crawler MAY access any resources on the server'.",
+    "rfc_5xx": "Sec. 2.3.1.4 Unreachable Status: for HTTP 500-599, 'the crawler MUST assume complete disallow'.",
+    "findings": {
+      "401_403_skip": "NON-CONFORMANT but conservative. RFC 9309 places 401/403 in the 4xx 'unavailable' class, where a crawler MAY fetch. The stdlib parser instead disallows. So the 263/300 exclusions are not a publisher opt-out AND not required by the protocol -- they are a library default that is stricter than RFC 9309. We therefore describe this as a conservative deviation with a measurable coverage cost, not simply as a 'bug', and we do not claim the 403 responses granted or withheld permission.",
+      "5xx_skip": "CONFORMANT and in fact mandatory: RFC 9309 requires complete disallow on 5xx. The submitted paper lists these 6 domains alongside the 403s as a second 'conflation'; they are not -- excluding them is the RFC-specified behaviour. Only the mechanism (the last_checked guard rather than disallow_all) was misdescribed.",
+      "404_429_fetch": "CONFORMANT with RFC 9309 (4xx -> MAY fetch), but a 429 is a server asking us to slow down, and this crawler fetches the landing page anyway. We disclose that as a politeness gap in our own policy, separate from protocol conformance.",
+      "network_error_fetch": "NON-CONFORMANT in the permissive direction: a DNS/TLS/timeout failure makes robots.txt unreachable, which RFC 9309 treats as complete disallow, but robots_allowed() returns True. The crawl is therefore fail-open on unreachable robots and fail-closed on 5xx -- two different answers to the same question, which we now report as a known inconsistency."
+    }
+  }
+}

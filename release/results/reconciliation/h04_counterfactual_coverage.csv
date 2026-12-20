@@ -1,0 +1,5 @@
+policy,pct_of_skipped_it_would_fetch,extra_domains_eligible,extra_domains_fetched,extra_detections,total_fetched,total_detections,projected_rate_pct,frame_coverage_pct
+stdlib_as_run,3.3,0,0,0,4806,839,17.46,45.8
+rfc9309_reference,91.0,3105,3025,432,7831,1271,16.23,74.6
+conservative_200_only,3.3,114,111,16,4917,855,17.39,46.8
+explicit_disallow_only,93.0,3173,3092,442,7898,1281,16.22,75.2

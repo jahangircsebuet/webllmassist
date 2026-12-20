@@ -1,0 +1,72 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "QUEUE AND TOOLING BUILT. RECOVERY CRAWL NOT RUN.",
+  "cohorts": {
+    "never_attempted": {
+      "n": 195,
+      "deciles": {
+        "10": 195
+      },
+      "rank_profile": {
+        "n": 195,
+        "min": 97236,
+        "median": 98678,
+        "max": 99976
+      },
+      "they_are_the_manifest_tail": true,
+      "cause": "The watchdog's progress check compared the OUTPUT LINE COUNT against the target. 928 domains were written twice, so the line count reached the target while 195 unique domains had never been dequeued. Because the manifest is decile-sorted and decile 10 is written last, every one of them is a decile-10 domain -- the truncation is perfectly confounded with the stratum.",
+      "consequence_for_the_paper": "Decile 10 is both the lowest-prevalence stratum (15.5%) and the only incompletely-sampled one. The submitted Table 2 footnote says so; what it cannot say is which way the missing 195 would move it."
+    },
+    "browser_crash": {
+      "n": 105,
+      "deciles": {
+        "2": 105
+      },
+      "rank_profile": {
+        "n": 105,
+        "min": 12279,
+        "median": 14737,
+        "max": 17053
+      },
+      "robots_allowed_at_crawl_time": {
+        "True": 105
+      },
+      "cause": "A contiguous Chromium target-crash burst during one stretch of the extension run. These domains passed the robots check and then lost their browser; nothing about the domains caused it.",
+      "consequence_for_the_paper": "Decile 2 carries the highest error count of any stratum purely because of this burst."
+    }
+  },
+  "total_recoverable": 300,
+  "what_is_NOT_in_this_queue": "The 3,412 robots-skipped and 2,087 other errored domains. Those are H02's queue and need a separate robots re-evaluation; mixing them in here would double-attempt domains and muddle two different exclusion reasons.",
+  "recovery_crawl": {
+    "status": "NOT ATTEMPTED",
+    "reason": "Fetching 300 third-party sites is a collection action, not an analysis. It needs the project's data-collection protocol and the same identifying UA, rate limit and robots evaluation as the original crawl -- which is exactly what m05_corrected_crawler.py implements and what M06's suite tests. We ship the queue and the tool and log the fetch as not run.",
+    "when_run_it_must": [
+      "perform a fresh robots evaluation per domain (none exists for the 195)",
+      "record the snapshot date and present results as a SEPARATE cohort, never merged into the October snapshot",
+      "leave any domain it cannot fetch as not_observed, never as a negative"
+    ]
+  },
+  "termination_fix": {
+    "defect": "progress measured as `sum(1 for _ in open(OUT))`, i.e. output lines",
+    "fix": "measure `len({json.loads(l)['domain_id'] for l in open(OUT)})`, i.e. unique domain outcomes, and make the writer idempotent per domain_id",
+    "also_fixed": [
+      "a single-instance lock, so two workers cannot append to the same file (the mechanism that produced 928 duplicates in the first place)",
+      "an explicit retry budget per domain with a terminal status, so a domain is never silently abandoned",
+      "append-safe resume that skips a truncated final line and re-runs that domain"
+    ],
+    "tests": "wwwreviews/tests/test_robots_policy.py::test_termination_counts_unique_domains_not_lines and ::test_resume_skips_a_truncated_final_line"
+  },
+  "coverage_if_recovered": {
+    "current": {
+      "attempted": 10305,
+      "of": 10500,
+      "pct": 98.14
+    },
+    "after_queue_attempted": {
+      "attempted": 10500,
+      "of": 10500,
+      "pct": 100.0
+    },
+    "note": "Attempting all 300 raises ATTEMPT coverage to 100%. It does not raise FETCH coverage to anything in particular: the 195 have never had a robots check, and the base fetch-success rate is 46.6% among attempted domains."
+  }
+}

@@ -1,0 +1,14 @@
+robots.txt response,status,disallow_all,allow_all,last_checked_set,exception,can_fetch('/'),crawler decision,mechanism
+200 + blocking Disallow rule,200,False,False,True,,False,SKIP as skipped_robots_disallow,"file parsed, blocking rule matched"
+200 + permissive file,200,False,False,True,,True,FETCH,"file parsed, no blocking rule"
+200 + empty file,200,False,False,True,,True,FETCH,"file parsed, no blocking rule"
+401 Unauthorized,401,True,False,False,,False,SKIP as skipped_robots_disallow,disallow_all=True (401/403 branch)
+403 Forbidden,403,True,False,False,,False,SKIP as skipped_robots_disallow,disallow_all=True (401/403 branch)
+404 Not Found,404,False,True,False,,True,FETCH,allow_all=True
+418 I'm a teapot,418,False,True,False,,True,FETCH,allow_all=True
+429 Too Many Requests,429,False,True,False,,True,FETCH,allow_all=True
+500 Internal Server Error,500,False,False,False,,False,SKIP as skipped_robots_disallow,last_checked never set -> can_fetch() fail-closed guard
+502 Bad Gateway,502,False,False,False,,False,SKIP as skipped_robots_disallow,last_checked never set -> can_fetch() fail-closed guard
+503 Service Unavailable,503,False,False,False,,False,SKIP as skipped_robots_disallow,last_checked never set -> can_fetch() fail-closed guard
+513 (non-standard 5xx),513,False,False,False,,False,SKIP as skipped_robots_disallow,last_checked never set -> can_fetch() fail-closed guard
+302 redirect to a 200 page,302,False,False,True,,True,FETCH,"file parsed, no blocking rule"

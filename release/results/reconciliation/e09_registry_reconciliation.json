@@ -1,0 +1,149 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "registry_methodology": "Vendor-level evidence of public generative-AI disclosure, researched once per vendor (not per site) via first-party vendor marketing/docs/press pages, Oct 2026. Levels: A = names a specific model family (GPT/Claude/Gemini/Llama/etc.); C = explicitly says 'generative AI' / 'AI agent' without naming a model family; D = AI-adjacent but non-committal language; F = explicitly rule-based/no AI claim; G = no clear public evidence found. IMPORTANT CAVEAT: this reflects the vendor's CURRENT flagship product disclosure, not proof that any individual fingerprint-detected site is running the AI-enabled tier/version of that vendor's widget (older/legacy/free-tier embeds may predate the vendor's generative-AI rollout).",
+  "dictionaries": {
+    "original_20": {
+      "vendors": 20,
+      "detected": 13,
+      "undetected": [
+        "Chatbot.com",
+        "Decagon",
+        "Forethought",
+        "Kustomer",
+        "Olark",
+        "Sierra",
+        "Tidio"
+      ],
+      "sites": 278,
+      "in_the_pipeline_that_produced_the_headline": true
+    },
+    "extended_12": {
+      "vendors": 12,
+      "detected": 8,
+      "undetected": [
+        "CustomGPT.ai",
+        "Dify.ai",
+        "SiteGPT",
+        "Voiceflow"
+      ],
+      "hostname_hits": 39,
+      "distinct_hostnames_matched": 19,
+      "distinct_domains": 27,
+      "in_the_pipeline_that_produced_the_headline": false,
+      "method": "offline rescan of stored script_hosts/iframe_hosts; no new crawling; EXACT hostname equality, not the substring test the live detector uses"
+    },
+    "combined_32": {
+      "vendors": 32,
+      "detected": 21
+    },
+    "disjoint": true,
+    "extended_hostnames_already_matchable_by_the_original_substring_rule": null
+  },
+  "arithmetic_checks": {
+    "20 + 12 == 32": true,
+    "13 original detected": true,
+    "8 extended detected": true,
+    "13 + 8 == 21 vendors detected in total (NOT 13 of 32)": 21,
+    "39 hostname hits on 27 domains": [
+      39,
+      27
+    ],
+    "15 reclassified negatives": 15,
+    "839 + 15 == 854": true
+  },
+  "multiple_vendor_handling": {
+    "extended_domains_matching_more_than_one_extended_vendor": {},
+    "why_hits_exceed_domains": "A domain can carry several regional hostnames for the same vendor (Zoho SalesIQ ships 10), so 39 hostname hits fall on 27 distinct domains. The submitted Table 13's 'Hits' column is hostname-level and its 'Domains' column is domain-level; neither sums to the other and the caption now says so.",
+    "domains_with_an_original_attribution_AND_an_extended_match": [
+      "d0024098",
+      "d0056910",
+      "d0060339"
+    ],
+    "domains_generic_only_plus_extended_match": [
+      "d0011996",
+      "d0019459",
+      "d0025915",
+      "d0062287",
+      "d0067486",
+      "d0070282",
+      "d0075729",
+      "d0095902",
+      "d0096440"
+    ],
+    "note": "The 12 already-positive domains are NOT double-counted in the 854 figure: only the 15 previously-negative ones are added."
+  },
+  "evidence_level_by_dictionary": {
+    "original_20": {
+      "vendors": {
+        "C": 9,
+        "A": 11
+      },
+      "detected": {
+        "C": 4,
+        "A": 9
+      },
+      "sites": {
+        "C": 54,
+        "A": 224
+      }
+    },
+    "extended_12": {
+      "vendors": {
+        "C": 5,
+        "F": 1,
+        "A": 6
+      },
+      "detected": {
+        "C": 5,
+        "F": 1,
+        "A": 2
+      },
+      "hostname_hits": {
+        "C": 33,
+        "F": 2,
+        "A": 4
+      }
+    },
+    "combined_32": {
+      "vendors": {
+        "C": 14,
+        "F": 1,
+        "A": 17
+      },
+      "detected": {
+        "C": 9,
+        "F": 1,
+        "A": 11
+      }
+    },
+    "warning": "The submitted Table 12 reports 32 registry vendors against 278 SITES. Those 278 sites come from the original 20 only -- the extended 12 contributed no site to the headline estimate. Mixing a 32-vendor numerator with a 20-vendor site count in one table is the denominator error this task fixes."
+  },
+  "rates": {
+    "original_pipeline": {
+      "k": 839,
+      "n": 4806,
+      "pct": 17.46,
+      "ci": {
+        "mean": 0.17457344985434872,
+        "lo": 0.16375364128173117,
+        "hi": 0.1858094049105285,
+        "n": 4806
+      },
+      "label": "headline (estimand E1)"
+    },
+    "with_extended_rescan": {
+      "k": 854,
+      "n": 4806,
+      "pct": 17.77,
+      "ci": {
+        "mean": 0.17769454848106533,
+        "lo": 0.16707761131918436,
+        "hi": 0.18851435705368288,
+        "n": 4806
+      },
+      "label": "ALTERNATIVE detector, post-hoc; reported as a sensitivity analysis, never as the headline"
+    },
+    "absolute_difference_pp": 0.31,
+    "interpretation": "Adding 12 independently-documented vendor fingerprints to an already-collected corpus moves the rate by 0.31 pp. That is a measurement of dictionary incompleteness, not of the web: a curated hostname dictionary of any size has unbounded false-negative exposure to self-hosted and bespoke widgets, which is why we do not present 854/4,806 as a better estimate than 839/4,806."
+  }
+}

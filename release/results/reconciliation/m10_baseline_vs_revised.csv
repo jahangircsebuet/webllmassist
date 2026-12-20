@@ -1,0 +1,18 @@
+quantity,as_submitted,as_revised,task,basis
+Headline detector-positive rate,17.5% (95% CI 16.5-18.5),"unchanged: 839/4,806 = 17.46%",E01,reproduced exactly; 256/256 checks
+What that rate is called,chat-widget prevalence,observed detector-positive prevalence among fetched landing pages,E05,"estimand E1; detector unvalidated, denominator is 45.8% of the frame"
+Vendor-fingerprint rate,"5.78%, read as a floor","5.78%, a second unvalidated detector",E05,estimand E2
+HubSpot attributions,"143, all counted as chat",44 carry a chat-specific host; 94 are platform/tracking only,M03,HubSpot's own docs: the tracking code does not install chat
+"Vendor branch, strict",not reported,"171/4,806 = 3.56%",M03,"alternative configuration, not a correction"
+Level A attributions,224,117 under strict fingerprinting,M03,the disclosure mix is substantially one vendor's marketing tag
+bzrcdn.openai.com,"unexplained, 121 pages","classified: advertising/conversion-tracking class, not a chat resource",M04,detection OR 4.764 -> 1.137 when ad-tech load is controlled
+Robots skips,87.7% a stdlib bug,"263/300 a 403 the parser maps to disallow, stricter than RFC 9309; 6 are RFC-mandated 5xx; 21 genuine",E02/M06,6 of 29 policy cases non-conformant
+Named-bot robots rules,not reported,"NOT HONOURED: the UA token matched is 'mozilla', so a group naming our bot was silently ignored",M06,compliance disclosure; impact unquantifiable from stored data
+Popularity association,no clear effect,"OR 0.9017 per decade [0.7691, 1.0573]",M09,interval bounds a hidden effect; no quadratic improvement
+Missingness handling,narrative caveat,IPW moves it 0.034 pp; fetch-model AUC 0.5228,M09,covariates cannot detect whether missingness is ignorable
+Frame-level rate,implied by the headline,"non-identified in [7.99, 62.22]%",E10/M09,Manski bounds + tipping-point analysis
+Vendors detected,13 of 32,21 across both dictionaries; 13 of the in-crawl 20,E09,the submitted Table 12 paired a 32-vendor numerator with a 20-vendor site count
+Sampling frame,Tranco top-100k,"93,761 eligible after two name regexes removed 6,239",E04/M08,"97 removals indefensible from the name alone, incl. every *clinic.* domain"
+Detector precision / recall,not reported,STILL not reported,M01/M02,BLOCKED on two human annotators; estimator built and self-validated
+Site-level deployment,implied by Level A/C rows,"unknown for all 10,500",E03,enforced by schema and test
+Bibliography,31 references,8 of 16 arXiv-checkable entries have wrong author given names,E07,corrected .bib emitted; 15 non-arXiv entries unverified

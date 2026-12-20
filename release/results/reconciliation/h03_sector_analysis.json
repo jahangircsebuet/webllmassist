@@ -1,0 +1,209 @@
+{
+  "run_id": "wwwreviews-2026-12-17",
+  "status": "SECTOR COVERAGE REPORTED. SECTOR-SPECIFIC ADOPTION RATES NOT REPORTED.",
+  "sectors_defined_before_analysis": [
+    "ecommerce",
+    "finance",
+    "healthcare",
+    "education",
+    "government",
+    "media_news",
+    "technology",
+    "travel_hospitality",
+    "unknown"
+  ],
+  "provisional_labelling_instrument": {
+    "method": "regex over the domain name, TLD and the stored page title",
+    "assigned": 661,
+    "unknown": 9839,
+    "unknown_pct": 93.7,
+    "multi_sector_matches": 3,
+    "multi_sector_pct": 0.03,
+    "input": "DOMAIN NAME AND TLD ONLY -- deliberately not the page title, which exists only for fetched pages and made the first version of this labeller confounded with fetch success. See `deconfounding`.",
+    "coverage_problem": "Deconfounding costs coverage: name-only labelling reaches 661 of 10,500 domains (6.3%). The cells that result (healthcare n=5, finance n=10) cannot support any rate. This is the honest state of sector analysis on this corpus WITHOUT human labels.",
+    "VALIDATION": "NONE. These labels have not been checked by a human and must not be used for a reported rate. The sample and codebook for validating them are in annotation/h03_sector_*."
+  },
+  "coverage_table": "results/h03_sector_coverage.csv",
+  "deconfounding": {
+    "name_only_labeller": {
+      "ecommerce": {
+        "fetch_rate_pct": 45.5,
+        "n": 22
+      },
+      "education": {
+        "fetch_rate_pct": 63.9,
+        "n": 119
+      },
+      "finance": {
+        "fetch_rate_pct": 20.0,
+        "n": 10
+      },
+      "government": {
+        "fetch_rate_pct": 43.1,
+        "n": 197
+      },
+      "healthcare": {
+        "fetch_rate_pct": 80.0,
+        "n": 5
+      },
+      "media_news": {
+        "fetch_rate_pct": 50.6,
+        "n": 83
+      },
+      "technology": {
+        "fetch_rate_pct": 37.5,
+        "n": 216
+      },
+      "travel_hospitality": {
+        "fetch_rate_pct": 55.6,
+        "n": 9
+      },
+      "unknown": {
+        "fetch_rate_pct": 45.7,
+        "n": 9839
+      }
+    },
+    "old_title_aware_labeller": {
+      "ecommerce": {
+        "fetch_rate_pct": 93.0,
+        "n": 171
+      },
+      "education": {
+        "fetch_rate_pct": 78.9,
+        "n": 204
+      },
+      "finance": {
+        "fetch_rate_pct": 92.5,
+        "n": 106
+      },
+      "government": {
+        "fetch_rate_pct": 47.4,
+        "n": 213
+      },
+      "healthcare": {
+        "fetch_rate_pct": 97.8,
+        "n": 46
+      },
+      "media_news": {
+        "fetch_rate_pct": 87.3,
+        "n": 322
+      },
+      "technology": {
+        "fetch_rate_pct": 79.4,
+        "n": 656
+      },
+      "travel_hospitality": {
+        "fetch_rate_pct": 88.6,
+        "n": 35
+      },
+      "unknown": {
+        "fetch_rate_pct": 39.0,
+        "n": 8747
+      }
+    },
+    "directional_test": {
+      "old_title_aware": {
+        "unknown_fetch_rate_pct": 39.0,
+        "assigned_sectors_above_unknown": "8/8",
+        "n_weighted_mean_fetch_rate_of_assigned_pct": 79.7,
+        "gap_vs_unknown_pp": 40.7
+      },
+      "name_only": {
+        "unknown_fetch_rate_pct": 45.7,
+        "assigned_sectors_above_unknown": "4/8",
+        "n_weighted_mean_fetch_rate_of_assigned_pct": 46.1,
+        "gap_vs_unknown_pp": 0.4
+      }
+    },
+    "reading": "The title-aware labeller put EVERY assigned sector above 'unknown' (8/8), with an n-weighted mean fetch rate ~42 pp higher -- because a page title only exists for a page that was fetched, so having a sector label and having been fetched were the same event. The name-only labeller uses an input available for all 10,500 sampled domains, and its assigned sectors now scatter on both sides of 'unknown' (4/8 above), with 'unknown' sitting at the corpus-wide fetch rate. The confound is removed. What it leaves behind is a different limitation, stated plainly below: labelling from the domain name alone reaches only 6.3% of the frame, so the cells are far too small to report rates from."
+  },
+  "CIRCULARITY_IN_OUR_OWN_LABELLER": {
+    "what": "The provisional labeller reads the domain name AND the stored page title. A page title exists only if the page was fetched. So a domain that was never fetched can only be labelled from its name, and falls to 'unknown' far more often.",
+    "evidence": "Fetch rate is 39.0% among 'unknown' and 79-98% in every assigned sector. That gap is the instrument, not the web.",
+    "consequence": "Any sector-level fetch rate, coverage figure or adoption rate computed from these labels is confounded with fetch success by construction. It would make every sector look well-covered and dump the missingness into 'unknown'. This is the sharpest reason not to report sector rates from provisional labels, and it is a mistake a reader of the coverage table could easily make, so we flag it on the table itself.",
+    "fix": "Human labels assigned from the domain and public metadata for ALL sampled domains, fetched or not -- which is what annotation/h03_sector_worksheet.csv is for. Note that the worksheet as drawn samples only FETCHED domains, so a second worksheet covering the robots-skipped, errored and never-attempted domains is required before any coverage claim."
+  },
+  "why_no_adoption_rates_are_reported": [
+    "Our own labeller is confounded with fetch success: it reads the page title, which exists only for fetched pages. See CIRCULARITY_IN_OUR_OWN_LABELLER.",
+    "The labels are unvalidated and assign 'unknown' to 93.7% of the frame, with 0.0% matching more than one sector. An adoption rate on these labels would substantially be a measurement of the keyword list.",
+    "The frame is not sector-neutral: the exclusion filters removed domains unevenly across sectors before any crawl (see frame_distortion). Post-stratification cannot repair a frame, only a denominator.",
+    "The detector itself is unvalidated (M01/M02), so a sector difference in detector-positive rate could be a sector difference in page construction rather than in adoption -- an e-commerce site is more likely to use a recognised widget vendor than a government site is, independently of whether either has a chat.",
+    "Subgroup sizes after splitting 4,806 fetched pages ten ways invite over-reading, and any such comparison needs multiple-comparison discipline that a confirmatory pre-specification does not yet exist for."
+  ],
+  "frame_distortion": {
+    "by_sector": {
+      "ecommerce": {
+        "in_top100k": 240,
+        "removed_by_filters": 7,
+        "removed_pct": 2.92
+      },
+      "education": {
+        "in_top100k": 1075,
+        "removed_by_filters": 9,
+        "removed_pct": 0.84
+      },
+      "finance": {
+        "in_top100k": 125,
+        "removed_by_filters": 9,
+        "removed_pct": 7.2
+      },
+      "government": {
+        "in_top100k": 1729,
+        "removed_by_filters": 11,
+        "removed_pct": 0.64
+      },
+      "healthcare": {
+        "in_top100k": 84,
+        "removed_by_filters": 9,
+        "removed_pct": 10.71
+      },
+      "media_news": {
+        "in_top100k": 851,
+        "removed_by_filters": 70,
+        "removed_pct": 8.23
+      },
+      "technology": {
+        "in_top100k": 1923,
+        "removed_by_filters": 97,
+        "removed_pct": 5.04
+      },
+      "travel_hospitality": {
+        "in_top100k": 47,
+        "removed_by_filters": 2,
+        "removed_pct": 4.26
+      },
+      "unknown": {
+        "in_top100k": 93926,
+        "removed_by_filters": 6025,
+        "removed_pct": 6.41
+      }
+    },
+    "healthcare_specifically": {
+      "clinic_domains_removed": 16,
+      "examples": [
+        "carilionclinic.org",
+        "clevelandclinic.org",
+        "delta-clinic.ru",
+        "eclinic.id",
+        "iclinic.com.br",
+        "mayoclinic.com",
+        "mayoclinic.org",
+        "onclinic.ua",
+        "ottoclinic.ru",
+        "premium-clinic.com"
+      ],
+      "mechanism": "IB-001 contains the escaped literal 'nic.', which matches the substring inside 'clinic.<tld>'.",
+      "consequence": "Every *clinic.* domain in the Tranco top-100k was removed from the sampling frame before any crawl. EEEn's sector question cannot be answered for healthcare on this corpus, and a rate computed anyway would be computed on a frame with a large part of healthcare deleted."
+    }
+  },
+  "what_IS_safe_to_report": [
+    "Sector representation among fetched and missing domains (the coverage table), explicitly labelled as provisional.",
+    "The frame distortion itself, which is a finding about our sampling and does not depend on the labels being right.",
+    "That the sector question is answerable in principle from this design, and what it would take: validated labels (the package here) plus H01's site-level evidence."
+  ],
+  "annotation_sample": {
+    "n": 362,
+    "seed": 20261217,
+    "stratified_by": "provisional sector, floor of 15 per sector"
+  }
+}

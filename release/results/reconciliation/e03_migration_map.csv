@@ -1,0 +1,14 @@
+namespace,legacy_label,legacy_meaning,v2_field,v2_value,n_rows
+row,D,"technical vendor fingerprint, no first-party verification",detection_evidence,vendor_fingerprint,278
+row,E,structural/behavioural DOM signal only (UNDEFINED in the vendor hierarchy -- the source of the 'Level E' confusion),detection_evidence,generic_dom_only,561
+row,F,"no signal found; the submitted text calls this 'traditional/no-widget', which overstates it",detection_evidence,none,3967
+row,None,field absent because the page was never fetched,detection_evidence,not_observed,5499
+vendor,A,names a specific model family,vendor_disclosure,model_family_named,224
+vendor,C,generic generative-AI claim,vendor_disclosure,generative_claim,54
+vendor,D,"AI-adjacent, non-committal",vendor_disclosure,non_committal,0
+vendor,F,explicitly no AI claim,vendor_disclosure,no_ai_claim,0
+vendor,G,no public evidence found,vendor_disclosure,no_evidence_found,0
+both,D,row: vendor fingerprint matched || vendor: AI-adjacent but non-committal,COLLISION,"same letter, unrelated constructs",
+both,F,row: no detector signal || vendor: explicitly no generative-AI claim,COLLISION,"same letter, opposite polarity (one is 'we saw nothing', the other is 'they say there is nothing')",
+both,E,row: generic DOM selector only || vendor: no such level exists,COLLISION,cited in Section 8 as a vendor level; it has no definition there,
+both,A/C/G,row: never used || vendor: disclosure levels,COLLISION,"the summary JSON reports A and C as if they were row-level categories alongside E_generic_only and F_no_signal, mixing the two namespaces in one distribution",
